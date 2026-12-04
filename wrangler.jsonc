@@ -1,0 +1,10 @@
+{
+  // Cloudflare settings for the Golok Vani website.
+  // Publishes everything in the "public" folder as the website.
+  "name": "golokvani-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
