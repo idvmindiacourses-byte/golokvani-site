@@ -1,0 +1,8 @@
+{
+  "name": "golokvani-site",
+  "private": true,
+  "description": "Golok Vani website (golokvani.com)",
+  "devDependencies": {
+    "wrangler": "^4.135.0"
+  }
+}
