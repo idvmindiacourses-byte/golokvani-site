@@ -673,7 +673,10 @@ def home_page():
 <h2 class="sect">{L3({'en': 'Stay connected', 'te': 'మాతో కలిసి ఉండండి', 'hi': 'जुड़े रहें'})}</h2>
 {channel_tiles()}
 {L3({'en': 'May the mercy of Śrī Śrī Rādhā-Kṛṣṇa always be upon you.', 'te': 'శ్రీ శ్రీ రాధాకృష్ణుల కృప మీపై ఎల్లప్పుడూ ఉండాలి.', 'hi': 'श्री श्री राधा-कृष्ण की कृपा आप पर सदा बनी रहे।'}, 'p', 'blessing')}"""
-    return shell('Home', 'The teachings of our ācāryas, as presented by HG Venu Gopal Prabhuji', body, root='.', wide=True, has_hi=True).replace('<title>Home · Golok Vani</title>', '<title>Golok Vani</title>')
+    T = 'Golok Vani · HG Venu Gopal Prabhuji'
+    return (shell('Home', 'The teachings of our ācāryas, as presented by HG Venu Gopal Prabhuji', body, root='.', wide=True, has_hi=True)
+            .replace('<title>Home · Golok Vani</title>', f'<title>{T}</title>')
+            .replace('<meta property="og:title" content="Home · Golok Vani">', f'<meta property="og:title" content="{T}">'))
 
 def connect_page():
     k = json.load(open('content/site/links.json', encoding='utf-8'))
