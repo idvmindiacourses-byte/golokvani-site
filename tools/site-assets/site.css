@@ -545,3 +545,18 @@ h2.sect.ytgroup { margin-top: 34px; font-size: 13px; font-family: Inter, "Noto S
 .dedication img { width: 150px; height: 150px; border-radius: 16px; }
 .about-text p + p { margin-top: 14px; }
 .ytsecond { margin: 0 0 10px; font-size: 14px; color: var(--muted, #6b6670); } .wide > .ytsecond { max-width: 1040px; margin-left: auto; margin-right: auto; }
+/* icon + word on buttons (📖 Read, ⬇ Download, ▶ Watch): keep a small gap */
+.btn { gap: .4em; }
+/* Study material covers on phones: long titles stay inside the cover */
+.mcover { overflow: hidden; }
+.mcover .mct { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
+.mcover .mcgv { white-space: nowrap; }
+@media (max-width: 600px) {
+  .mcover { padding: 10px 6px 7px; }
+  .mcover .mct { font-size: 10.5px; line-height: 1.2; }
+  .mcover .mcgv { font-size: 7px; letter-spacing: .08em; }
+}
+@media (max-width: 600px) {
+  .mcover { width: 84px; height: 114px; padding: 10px 6px 7px 9px; }
+  .mcover .mct { font-size: 10px; }
+}
