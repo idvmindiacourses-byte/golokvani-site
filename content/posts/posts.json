@@ -1,0 +1,14 @@
+{
+ "_help": "The Posts page (WhatsApp channel posts). Images: content/posts/<date>-<te|en|hi>.jpg (about 1080 px wide). A series: a folder content/posts/<name>/ with <lang>-01.jpg, <lang>-02.jpg … and <name>-bhakti-<lang>.pdf (or any .pdf ending in -<lang>.pdf). Sections and items show in the order written here.",
+ "sections": [
+  {"title": {"en": "Bhakti-prakāra · Types of bhakti", "te": "భక్తి ప్రకారాలు · భక్తి రకాలు", "hi": "भक्ति-प्रकार · भक्ति के प्रकार"},
+   "items": [
+    {"date": "2026-09-06"},
+    {"series": "aropa-siddha", "title": {"en": "Āropa-siddhā-bhakti", "te": "ఆరోప-సిద్ధా-భక్తి", "hi": "आरोप-सिद्धा-भक्ति"}}
+   ]},
+  {"title": {"en": "Earlier posts", "te": "మునుపటి పోస్ట్‌లు", "hi": "पिछली पोस्ट"},
+   "items": [
+    {"date": "2026-09-03"}, {"date": "2026-09-02"}, {"date": "2026-09-01"}, {"date": "2026-08-31"}, {"date": "2026-08-30"}
+   ]}
+ ]
+}

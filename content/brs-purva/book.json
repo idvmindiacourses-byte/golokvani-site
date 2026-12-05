@@ -1,0 +1,41 @@
+{
+ "_help": "Settings for this course/book. publish: true = built into the website; false = kept in the repository but not on the site. presentations: PDFs named <file>-te.pdf / <file>-en.pdf in pdfs/; day = also show on that day's page (optional).",
+ "publish": true,
+ "slug": "brs",
+ "title": {
+  "en": "Bhakti-rasāmṛta-sindhu",
+  "te": "భక్తిరసామృతసింధు",
+  "hi": "भक्तिरसामृतसिन्धु"
+ },
+ "part": {
+  "en": "Pūrva-vibhāga",
+  "te": "పూర్వ విభాగం",
+  "hi": "पूर्व-विभाग"
+ },
+ "playlist": "https://youtube.com/playlist?list=PLEUhySrnL3E0",
+ "course_dates": {
+  "en": "4–20 November 2026",
+  "te": "4–20 నవంబర్ 2026"
+ },
+ "quiz_note": {
+  "en": "These quizzes were used during the live course – you are welcome to attempt them for self-study. Name and phone number are optional.",
+  "te": "ఈ క్విజ్‌లు ప్రత్యక్ష కోర్సు సమయంలో ఉపయోగించబడ్డాయి – స్వీయ అధ్యయనం కోసం మీరు వీటిని ప్రయత్నించవచ్చు. పేరు, ఫోన్ నంబర్ ఇవ్వడం ఐచ్ఛికం."
+ },
+ "presentations": [
+  {
+   "file": "ppt-suddha-bhakti-1-1-11",
+   "day": 2,
+   "title": {
+    "en": "Śuddha-bhakti — the definition of uttamā bhakti (BRS 1.1.11)",
+    "te": "శుద్ధ భక్తి — ఉత్తమా భక్తి లక్షణం (BRS 1.1.11)"
+   }
+  },
+  {
+   "file": "ppt-faults-of-a-definition",
+   "title": {
+    "en": "Faults of a definition — ativyāpti, avyāpti, asambhava",
+    "te": "లక్షణ దోషాలు — అతివ్యాప్తి, అవ్యాప్తి, అసంభవం"
+   }
+  }
+ ]
+}

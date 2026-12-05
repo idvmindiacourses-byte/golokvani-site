@@ -1,10 +1,10 @@
-# Golok Vani website
+# Golok Vani website — golokvani.com
 
-The source of golokvani.com.
+The teachings of our ācāryas, as presented by HG Venu Gopal Prabhuji: courses, class notes and translated texts, in Telugu, English and Hindi.
 
-- `public/` holds the files that are published to the website.
-- Hosting: Cloudflare Pages, connected to this repository. Every change saved to the `main` branch is published automatically within a minute or two.
+- **Updating the site (no programming):** read [`UPDATING.md`](UPDATING.md)
+- **How it is built (developers):** read [`DEVELOPERS.md`](DEVELOPERS.md)
 
-This repository is **private**, so prepared but unpublished course material stays hidden until a course is complete.
+In one line: edit files in `content/` → Cloudflare runs `python3 tools/build_all.py` → the site in `public/` goes live on golokvani.com.
 
-More folders (content, build scripts, the full guide) will be added as the full site is built.
+This repository is **private**: it also holds translations that are not yet published. Keep it that way.

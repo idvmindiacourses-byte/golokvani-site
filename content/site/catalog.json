@@ -1,0 +1,402 @@
+{
+ "_help": "status: public = shown with buttons | upcoming = shown as 'Coming soon', no buttons | hidden = not shown. Order here = order on the page. langs: languages of the material.",
+ "courses": [
+  {
+   "id": "brs-purva-2026",
+   "status": "public",
+   "title": {
+    "en": "Bhakti-rasāmṛta-sindhu · Pūrva-vibhāga",
+    "te": "భక్తిరసామృతసింధు · పూర్వ విభాగం",
+    "hi": "भक्तिरसामृतसिन्धु · पूर्व-विभाग"
+   },
+   "when": {
+    "en": "4–20 November 2026 · 17 classes",
+    "te": "4–20 నవంబర్ 2026 · 17 తరగతులు",
+    "hi": "4–20 नवंबर 2026 · 17 कक्षाएँ"
+   },
+   "taught_in": {
+    "en": "Taught in Telugu · notes in Telugu and English",
+    "te": "తెలుగులో బోధన · నోట్స్ తెలుగు, ఇంగ్లీష్‌లో",
+    "hi": "तेलुगु में पढ़ाया गया · नोट्स तेलुगु और अंग्रेज़ी में"
+   },
+   "about": {
+    "en": "Śrīla Rūpa Gosvāmī's ocean of the nectar of bhakti – the Eastern division: bhakti in general, sādhana-bhakti, bhāva and prema. Class notes for all 17 days, and the full text with Śrīla Viśvanātha Cakravartī Ṭhākura's commentary.",
+    "te": "శ్రీల రూప గోస్వామి భక్తి రసామృత సముద్రం – తూర్పు విభాగం: సామాన్య భక్తి, సాధన భక్తి, భావం, ప్రేమ. 17 రోజుల తరగతి నోట్స్, శ్రీల విశ్వనాథ చక్రవర్తి ఠాకుర వ్యాఖ్యతో పూర్తి మూల గ్రంథం.",
+    "hi": "श्रील रूप गोस्वामी का भक्ति-रस का अमृत-सागर – पूर्व विभाग: सामान्य भक्ति, साधन-भक्ति, भाव और प्रेम। सभी 17 दिनों के कक्षा नोट्स, और श्रील विश्वनाथ चक्रवर्ती ठाकुर की टीका सहित पूर्ण ग्रंथ।"
+   },
+   "links": [
+    {
+     "href": "brs/index.html#notes",
+     "label": {
+      "en": "Class notes",
+      "te": "తరగతి నోట్స్",
+      "hi": "कक्षा नोट्स"
+     },
+     "main": true
+    },
+    {
+     "href": "brs/index.html#text",
+     "label": {
+      "en": "Read the text",
+      "te": "మూల గ్రంథం చదవండి",
+      "hi": "मूल ग्रंथ पढ़ें"
+     }
+    }
+   ],
+   "author": {
+    "en": "Śrīla Rūpa Gosvāmī",
+    "te": "శ్రీల రూప గోస్వామి",
+    "hi": "श्रील रूप गोस्वामी"
+   },
+   "langs": [
+    "te",
+    "en"
+   ],
+   "offered_by": {
+    "en": "Offered by ISKCON Daiva Varṇāśrama Ministry – India",
+    "te": "నిర్వహణ: ఇస్కాన్ దైవ వర్ణాశ్రమ మినిస్ట్రీ – ఇండియా",
+    "hi": "प्रस्तुति: इस्कॉन दैव वर्णाश्रम मंत्रालय – भारत"
+   },
+   "certificate": {
+    "en": "Certificates were awarded to participants on completing the course.",
+    "te": "కోర్సు పూర్తి చేసిన వారికి సర్టిఫికెట్లు అందజేయబడ్డాయి.",
+    "hi": "पाठ्यक्रम पूरा करने वाले प्रतिभागियों को प्रमाणपत्र दिए गए।"
+   }
+  },
+  {
+   "id": "bg-1-6",
+   "status": "upcoming",
+   "title": {
+    "en": "Bhagavad-gītā · Chapters 1–6",
+    "te": "భగవద్గీత · 1–6 అధ్యాయాలు",
+    "hi": "भगवद्गीता · अध्याय 1–6"
+   },
+   "when": {
+    "en": "Coming soon",
+    "te": "త్వరలో",
+    "hi": "जल्द ही"
+   },
+   "taught_in": {
+    "en": "",
+    "te": "",
+    "hi": ""
+   },
+   "about": {
+    "en": "",
+    "te": "",
+    "hi": ""
+   },
+   "links": [],
+   "author": {
+    "en": "",
+    "te": "",
+    "hi": ""
+   },
+   "langs": [
+    "te",
+    "en",
+    "hi"
+   ],
+   "offered_by": {
+    "en": "Offered by ISKCON Daiva Varṇāśrama Ministry – India",
+    "te": "నిర్వహణ: ఇస్కాన్ దైవ వర్ణాశ్రమ మినిస్ట్రీ – ఇండియా",
+    "hi": "प्रस्तुति: इस्कॉन दैव वर्णाश्रम मंत्रालय – भारत"
+   }
+  },
+  {
+   "id": "madhurya-kadambini",
+   "status": "upcoming",
+   "title": {
+    "en": "Mādhurya Kādambinī",
+    "te": "మాధుర్య కాదంబిని",
+    "hi": "माधुर्य कादम्बिनी"
+   },
+   "when": {
+    "en": "Coming soon",
+    "te": "త్వరలో",
+    "hi": "जल्द ही"
+   },
+   "taught_in": {
+    "en": "",
+    "te": "",
+    "hi": ""
+   },
+   "about": {
+    "en": "",
+    "te": "",
+    "hi": ""
+   },
+   "links": [],
+   "author": {
+    "en": "Śrīla Viśvanātha Cakravartī Ṭhākura",
+    "te": "శ్రీల విశ్వనాథ చక్రవర్తి ఠాకుర",
+    "hi": "श्रील विश्वनाथ चक्रवर्ती ठाकुर"
+   },
+   "langs": [
+    "te",
+    "en",
+    "hi"
+   ],
+   "offered_by": {
+    "en": "Offered by ISKCON Daiva Varṇāśrama Ministry – India",
+    "te": "నిర్వహణ: ఇస్కాన్ దైవ వర్ణాశ్రమ మినిస్ట్రీ – ఇండియా",
+    "hi": "प्रस्तुति: इस्कॉन दैव वर्णाश्रम मंत्रालय – भारत"
+   }
+  }
+ ],
+ "_help_youtube": "youtube_courses = the Videos page. One block per topic/course. playlists: one link per language that exists (te / en / hi). status: ongoing | completed. notes: link to a course page on this site, or \"\". material: files to download – put the PDFs in content/site/material/ and list them here: {\"title\": {\"en\": \"…\", \"te\": \"…\"}, \"file\": \"name.pdf\", \"language\": \"te\"}.",
+ "youtube_courses": [
+  {
+   "title": {
+    "en": "Bhakti-rasāmṛta-sindhu · Pūrva-vibhāga",
+    "te": "భక్తిరసామృతసింధు · పూర్వ విభాగం",
+    "hi": "भक्तिरसामृतसिन्धु · पूर्व-विभाग"
+   },
+   "status": "completed",
+   "playlists": {
+    "te": "https://youtube.com/playlist?list=PLEUhySrnL3E0"
+   },
+   "notes": "brs/index.html#notes",
+   "material": []
+  }
+ ],
+ "_help_material": "material = the Study material page. One block per book or course. Put the PDFs in content/site/material/ (names like topic-part-en.pdf) and list them under files: {\"title\": {\"en\": \"…\"}, \"file\": \"….pdf\", \"language\": \"en\", \"pages\": 44}. A course can have many files. playlist: link to the related YouTube classes, or \"\". A file can use \"href\" instead of \"file\" to point to a PDF elsewhere on the site. page: optional link to a course page on this site.",
+ "material": [
+  {
+   "title": {
+    "en": "Bhakti-rasāmṛta-sindhu · Pūrva-vibhāga",
+    "te": "భక్తిరసామృతసింధు · పూర్వ విభాగం",
+    "hi": "भक्तिरसामृतसिन्धु · पूर्व-विभाग"
+   },
+   "subtitle": {
+    "en": "Online course · November 2026",
+    "te": "ఆన్‌లైన్ కోర్సు · నవంబర్ 2026",
+    "hi": "ऑनलाइन पाठ्यक्रम · नवंबर 2026"
+   },
+   "source": {
+    "en": "The text, class notes of all 17 days, Q&A with glossary, and presentations",
+    "te": "మూల గ్రంథం, 17 రోజుల తరగతి నోట్స్, ప్రశ్నోత్తరాలు, పదకోశం, ప్రజెంటేషన్లు",
+    "hi": "मूल ग्रंथ, सभी 17 दिनों के कक्षा नोट्स, प्रश्नोत्तर व शब्दावली, और प्रस्तुतियाँ"
+   },
+   "playlist": "https://youtube.com/playlist?list=PLEUhySrnL3E0",
+   "page": "brs/index.html#notes",
+   "files": [
+    {
+     "title": {
+      "en": "The text – verses, translation and VCT commentary",
+      "te": "మూల గ్రంథం – శ్లోకాలు, అనువాదం, విశ్వనాథ చక్రవర్తి ఠాకుర వ్యాఖ్య"
+     },
+     "href": "brs/files/text-te.pdf",
+     "language": "te",
+     "pages": 134
+    },
+    {
+     "title": {
+      "en": "Complete class notes · Days 1–17",
+      "te": "పూర్తి తరగతి నోట్స్ · 1–17 రోజులు"
+     },
+     "href": "brs/files/class-notes-complete-te.pdf",
+     "language": "te",
+     "pages": 283
+    },
+    {
+     "title": {
+      "en": "Questions & answers, and glossary",
+      "te": "ప్రశ్నోత్తరాలు, పదకోశం"
+     },
+     "href": "brs/files/qa-glossary-te.pdf",
+     "language": "te",
+     "pages": 60
+    },
+    {
+     "title": {
+      "en": "Presentation · Śuddha-bhakti — the definition of uttamā bhakti (BRS 1.1.11)",
+      "te": "ప్రజెంటేషన్ · శుద్ధ భక్తి — ఉత్తమా భక్తి లక్షణం (BRS 1.1.11)"
+     },
+     "href": "brs/files/ppt-suddha-bhakti-1-1-11-te.pdf",
+     "language": "te",
+     "pages": 17
+    },
+    {
+     "title": {
+      "en": "Presentation · Faults of a definition — ativyāpti, avyāpti, asambhava",
+      "te": "ప్రజెంటేషన్ · లక్షణ దోషాలు — అతివ్యాప్తి, అవ్యాప్తి, అసంభవం"
+     },
+     "href": "brs/files/ppt-faults-of-a-definition-te.pdf",
+     "language": "te",
+     "pages": 15
+    },
+    {
+     "title": {
+      "en": "The text – verses, translation and VCT commentary"
+     },
+     "href": "brs/files/text-en.pdf",
+     "language": "en",
+     "pages": 120
+    },
+    {
+     "title": {
+      "en": "Complete class notes · Days 1–17"
+     },
+     "href": "brs/files/class-notes-complete-en.pdf",
+     "language": "en",
+     "pages": 299
+    },
+    {
+     "title": {
+      "en": "Questions & answers, and glossary"
+     },
+     "href": "brs/files/qa-glossary-en.pdf",
+     "language": "en",
+     "pages": 61
+    },
+    {
+     "title": {
+      "en": "Presentation · Śuddha-bhakti — the definition of uttamā bhakti (BRS 1.1.11)"
+     },
+     "href": "brs/files/ppt-suddha-bhakti-1-1-11-en.pdf",
+     "language": "en",
+     "pages": 17
+    },
+    {
+     "title": {
+      "en": "Presentation · Faults of a definition — ativyāpti, avyāpti, asambhava"
+     },
+     "href": "brs/files/ppt-faults-of-a-definition-en.pdf",
+     "language": "en",
+     "pages": 15
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Bhakti Prakāra",
+    "te": "భక్తి ప్రకార"
+   },
+   "subtitle": {
+    "en": "Types of Bhakti",
+    "te": "భక్తి రకాలు"
+   },
+   "source": {
+    "en": "From Bhakti Sandarbha, anucchedas 216–234",
+    "te": "భక్తి సందర్భం, అనుచ్ఛేదాలు 216–234"
+   },
+   "playlist": "",
+   "files": [
+    {
+     "title": {
+      "en": "Book",
+      "te": "పుస్తకం"
+     },
+     "file": "bhakti-prakara-te.pdf",
+     "language": "te",
+     "pages": 156
+    },
+    {
+     "title": {
+      "en": "Book"
+     },
+     "file": "bhakti-prakara-en.pdf",
+     "language": "en",
+     "pages": 130
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Śrī Rāgānugā Sādhanā-bhakti"
+   },
+   "subtitle": {
+    "en": "Course booklet"
+   },
+   "source": {
+    "en": "Based on Bhakti-rasāmṛta-sindhu, Bhakti Sandarbha and Rāga-vartma-candrikā"
+   },
+   "playlist": "",
+   "files": [
+    {
+     "title": {
+      "en": "Book"
+     },
+     "file": "raganuga-sadhana-bhakti-en.pdf",
+     "language": "en",
+     "pages": 114
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Śāstra Pramāṇa"
+   },
+   "subtitle": {
+    "en": "Scripture is the Evidence of All Knowledge"
+   },
+   "source": {
+    "en": "From the Sarva-saṁvādinī on Tattva Sandarbha, anucchedas 1–3"
+   },
+   "playlist": "",
+   "files": [
+    {
+     "title": {
+      "en": "Book"
+     },
+     "file": "sastra-pramana-en.pdf",
+     "language": "en",
+     "pages": 115
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Transcendental Diagram"
+   },
+   "subtitle": {
+    "en": "After knowing this, nothing remains to be known"
+   },
+   "source": {
+    "en": "From Bhakti Sandarbha"
+   },
+   "playlist": "https://www.youtube.com/playlist?list=PLcV-SllwAbfc9JdKwaEknjWB8japzuTXX",
+   "files": [
+    {
+     "title": {
+      "en": "Book"
+     },
+     "file": "transcendental-diagram-en.pdf",
+     "language": "en",
+     "pages": 89
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Śrīmad-Bhāgavatam 10.86–87"
+   },
+   "subtitle": {
+    "en": "Bhakti Vedanta, Pune · March 2025"
+   },
+   "source": {
+    "en": "Class notes"
+   },
+   "playlist": "",
+   "files": [
+    {
+     "title": {
+      "en": "Session 1 · SB 10.86.1–14"
+     },
+     "file": "sb-10-86-87-pune-2025-part-1-en.pdf",
+     "language": "en",
+     "pages": 44
+    },
+    {
+     "title": {
+      "en": "Brahmacārī class · karma, jñāna and bhakti"
+     },
+     "file": "sb-10-86-87-pune-2025-brahmacari-class-en.pdf",
+     "language": "en",
+     "pages": 18
+    }
+   ]
+  }
+ ]
+}

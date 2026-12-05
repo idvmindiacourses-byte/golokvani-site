@@ -1,0 +1,90 @@
+// Golok Vani · language and theme switches (remembered on this device)
+(function () {
+  var root = document.documentElement;
+  function setLang(l) {
+    root.setAttribute('data-lang', l);
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+      if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === l ? 'true' : 'false');
+    });
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+    b.addEventListener('click', function (ev) { ev.preventDefault(); setLang(b.getAttribute('data-set-lang')); });
+  });
+  setLang(root.getAttribute('data-lang') || 'te');
+  function setView(w) {
+    root.setAttribute('data-view', w);
+    document.querySelectorAll('[data-set-view]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set-view') === w ? 'true' : 'false'); });
+    try { localStorage.setItem('view', w); } catch (e) {}
+  }
+  document.querySelectorAll('[data-set-view]').forEach(function (b) {
+    b.addEventListener('click', function () { setView(b.getAttribute('data-set-view')); });
+  });
+  setView(root.getAttribute('data-view') || 'default');
+  var hidden = [];
+  try { hidden = JSON.parse(localStorage.getItem('hide') || '[]'); } catch (e) {}
+  function applyHidden() {
+    ['verse','mula','meaning','comm'].forEach(function (k) { root.classList.toggle('hide-' + k, hidden.indexOf(k) >= 0); });
+    document.querySelectorAll('[data-show]').forEach(function (c) { c.checked = hidden.indexOf(c.getAttribute('data-show')) < 0; });
+  }
+  document.querySelectorAll('[data-show]').forEach(function (c) {
+    c.addEventListener('change', function () {
+      var k = c.getAttribute('data-show');
+      hidden = hidden.filter(function (x) { return x !== k; });
+      if (!c.checked) hidden.push(k);
+      try { localStorage.setItem('hide', JSON.stringify(hidden)); } catch (e) {}
+      applyHidden();
+    });
+  });
+  applyHidden();
+  var t = document.getElementById('theme');
+  if (t) {
+    var sync = function () { t.setAttribute('aria-pressed', root.getAttribute('data-theme') === 'dark' ? 'true' : 'false'); };
+    sync();
+    t.addEventListener('click', function () {
+      var dark = root.getAttribute('data-theme') === 'dark';
+      if (dark) root.removeAttribute('data-theme'); else root.setAttribute('data-theme', 'dark');
+      try { localStorage.setItem('theme', dark ? 'light' : 'dark'); } catch (e) {}
+      sync();
+    });
+  }
+})();
+// tappable verse references in class notes
+(function () {
+  var panel = document.getElementById('vpanel'), dataEl = document.getElementById('vdata');
+  if (!panel || !dataEl) return;
+  var data = {}; try { data = JSON.parse(dataEl.textContent); } catch (e) {}
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }).replace(/\n/g, '<br>'); }
+  function open(id) {
+    var v = data[id]; if (!v) return false;
+    panel.querySelector('.vp-id').textContent = 'ŚLOKA ' + id;
+    panel.querySelector('.vp-body').innerHTML =
+      '<p lang="te" class="te-verse te">' + esc(v.te) + '</p><p class="iast en">' + esc(v.iast) + '</p>' +
+      '<div lang="te" class="te">' + v.mte.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' +
+      '<div lang="en" class="en">' + v.men.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>';
+    panel.querySelector('.vp-open').setAttribute('href', '../' + id + '.html');
+    panel.hidden = false; panel.scrollTop = 0;
+    return true;
+  }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a.vref');
+    if (a && open(a.getAttribute('data-v'))) { ev.preventDefault(); return; }
+    if (!panel.hidden && !panel.contains(ev.target)) panel.hidden = true;
+  });
+  panel.querySelector('.vp-close').addEventListener('click', function () { panel.hidden = true; });
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') panel.hidden = true; });
+})();
+
+
+/* ☰ menu on phones */
+(function () {
+  var b = document.getElementById('menubtn'), root = document.documentElement;
+  if (!b) return;
+  function set(open) { root.classList.toggle('menu-open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  b.addEventListener('click', function (e) { e.stopPropagation(); set(!root.classList.contains('menu-open')); });
+  document.addEventListener('click', function (e) {
+    if (root.classList.contains('menu-open') && !e.target.closest('#menu')) set(false);
+  });
+  document.querySelectorAll('#menu a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+})();
