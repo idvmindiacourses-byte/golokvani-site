@@ -1,0 +1,11 @@
+{
+ "_help": "Channel links and the feedback form. Leave feedback_form empty to hide the feedback button.",
+ "youtube": "https://www.youtube.com/@golokvani1159",
+ "playlist_brs": "https://youtube.com/playlist?list=PLEUhySrnL3E0",
+ "whatsapp": {
+  "en": "https://whatsapp.com/channel/0029Va9ha0e0rGiF7Z7Wpw2r",
+  "te": "https://whatsapp.com/channel/0029VbDItZp4SpkPp2tLfX19",
+  "hi": "https://whatsapp.com/channel/0029VbDY4Yq3GJOrSwh6C302"
+ },
+ "feedback_form": ""
+}
