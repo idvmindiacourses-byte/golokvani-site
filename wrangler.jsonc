@@ -3,6 +3,10 @@
   // Publishes everything in the "public" folder as the website.
   "name": "golokvani-site",
   "compatibility_date": "2026-12-01",
+  // Before publishing, build the site from content/ into public/.
+  "build": {
+    "command": "python3 tools/build_all.py"
+  },
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
