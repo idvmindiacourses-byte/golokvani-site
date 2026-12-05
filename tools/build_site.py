@@ -47,6 +47,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <meta name="theme-color" content="#232642">
 <link rel="icon" href="{root}/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="{root}/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{root}/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="{root}/assets/icons/icon-180.png">
 <link rel="manifest" href="{root}/manifest.webmanifest">
 <script>try{{var d=document.documentElement,s=localStorage;if(s.getItem('theme')==='dark')d.setAttribute('data-theme','dark');var q=location.search.match(/[?&]lang=(te|en|hi)\\b/);if(q){{d.setAttribute('data-lang',q[1]);s.setItem('lang',q[1]);}}else if(s.getItem('lang'))d.setAttribute('data-lang',s.getItem('lang'));if(s.getItem('view'))d.setAttribute('data-view',s.getItem('view'));JSON.parse(s.getItem('hide')||'[]').forEach(function(k){{d.classList.add('hide-'+k)}});}}catch(e){{}}</script>
