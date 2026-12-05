@@ -88,3 +88,16 @@
   document.querySelectorAll('#menu a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
 })();
+// "Read" buttons: open the PDF in the site's own reader (view.html), which works on every phone.
+// Without JavaScript the button simply opens the PDF file.
+(function () {
+  var s = document.querySelector('script[src$="assets/site.js"]'); if (!s) return;
+  var root = new URL('../', s.src), rp = decodeURIComponent(root.pathname);
+  document.querySelectorAll('a[data-reader]').forEach(function (a) {
+    var u = new URL(a.getAttribute('href'), location.href), path = decodeURIComponent(u.pathname);
+    if (u.origin !== root.origin || path.indexOf(rp) !== 0) return;
+    var t = a.getAttribute('data-title');
+    a.href = root.href + 'view.html?f=' + encodeURIComponent(path.slice(rp.length)) + (t ? '&t=' + encodeURIComponent(t) : '') + u.hash;
+    a.removeAttribute('target');
+  });
+})();

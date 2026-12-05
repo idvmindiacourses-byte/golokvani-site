@@ -521,3 +521,27 @@ h2.sect.ytgroup { margin-top: 34px; font-size: 13px; font-family: Inter, "Noto S
 .roman { display: none; font-size: 13px; color: var(--muted); font-style: italic; margin: 1px 0 3px; }
 [data-lang="te"] .roman.te, [data-lang="hi"] .has-hi .roman.hi { display: block; }
 .mbody .roman { margin-top: -4px; margin-bottom: 6px; }
+/* Study material: groups, long file lists scroll inside the card */
+[data-lang="te"] .mgroup:not(.has-te), [data-lang="en"] .mgroup:not(.has-en), [data-lang="hi"] .mgroup:not(.has-hi) { display: none; }
+.wide > .mgroup, .wide > .mempty { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.mgroup .mgrid { margin: 12px 0 34px; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); }
+.mfiles { max-height: 330px; overflow-y: auto; padding-right: 4px; }
+@media (max-width: 600px) { .mgroup .mgrid { grid-template-columns: 1fr; } }
+/* Videos: scripture sections */
+.wide > .ytsec, .wide > .mempty { max-width: 960px; margin-left: auto; margin-right: auto; }
+.ytsec .ytlist { margin-bottom: 30px; }
+.ongoing-tag { display: inline-block; margin-left: 8px; padding: 2px 9px; border-radius: 99px; background: #e3f2e7; color: #2f8a4c; font-family: Inter, sans-serif; font-size: 11.5px; font-weight: 600; vertical-align: middle; }
+.mcard:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* one column edge for the wide listing pages (Videos, Study material, Posts) */
+.wide > .eyebrow, .wide > .page-title, .wide > .subtitle, .wide > .cbtns,
+.wide > .ytsec, .wide > .mgroup, .wide > .mempty, .wide > .postgrid, .wide > h2.sect { max-width: 1040px; margin-left: auto; margin-right: auto; }
+.wide > .cbtns { margin-bottom: 10px; }
+.wide > .hero ~ h2.sect, .wide > .hero ~ .chanalso, .wide > .hero ~ .morelink { max-width: 860px; margin-left: auto; margin-right: auto; }
+/* PDF: Read + Download side by side */
+.mfiles li { display: flex; gap: 6px; align-items: stretch; }
+.mfiles li > a[data-view] { flex: 1; min-width: 0; }
+.mfiles a.mdl { flex: 0 0 auto; flex-direction: row; align-items: center; justify-content: center; width: 44px; padding: 0; font-size: 18px; }
+/* Prabhupāda with Rādhā-Kṛṣṇa (same picture as the YouTube and WhatsApp channels): a rounded square so Rādhā-Kṛṣṇa are not cut off */
+.dedication img { width: 150px; height: 150px; border-radius: 16px; }
+.about-text p + p { margin-top: 14px; }
+.ytsecond { margin: 0 0 10px; font-size: 14px; color: var(--muted, #6b6670); } .wide > .ytsecond { max-width: 1040px; margin-left: auto; margin-right: auto; }

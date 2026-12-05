@@ -1,6 +1,10 @@
 {
- "_help": "Channel links and the feedback form. Leave feedback_form empty to hide the feedback button.",
+ "_help": "Channel links and the feedback form. Leave feedback_form empty to hide the feedback button. youtube_second: the secondary YouTube channel (shorts and other content from the main channel); remove it to hide.",
  "youtube": "https://www.youtube.com/@golokvani1159",
+ "youtube_second": {
+  "name": "Golok Vani Spiritual Reality",
+  "url": "https://www.youtube.com/@golokvani-telugu"
+ },
  "playlist_brs": "https://youtube.com/playlist?list=PLEUhySrnL3E0",
  "whatsapp": {
   "en": "https://whatsapp.com/channel/0029Va9ha0e0rGiF7Z7Wpw2r",

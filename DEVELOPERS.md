@@ -28,7 +28,7 @@ Cloudflare **Workers Builds** is connected to this GitHub repo:
 
 Every push to `main` deploys to golokvani.com. Every pull request gets a preview URL posted as a comment.
 
-`wrangler.jsonc` serves `./public` as static assets with `not_found_handling: "404-page"` (uses `public/404.html`). Custom domains `golokvani.com` and `www.golokvani.com` are attached in the Worker's **Domains & Routes**.
+`wrangler.jsonc` also has `"build": {"command": "python3 tools/build_all.py"}`, so Wrangler builds the site before every deploy or preview even if the dashboard build command is missing (the dashboard deploy command is `python3 tools/build_all.py && npx wrangler deploy` as a second safety). It serves `./public` as static assets with `not_found_handling: "404-page"` (uses `public/404.html`). Custom domains `golokvani.com` and `www.golokvani.com` are attached in the Worker's **Domains & Routes**.
 
 ## Repository layout
 
@@ -135,3 +135,12 @@ Client-side: `search.html` loads `assets/search-<slug>.json` for each published 
 - Domain: golokvani.com at Cloudflare Registrar, renew yearly (November).
 - Photos: Rādhā-Mādhava (Mayapur.com) and Śrīla Prabhupāda (BBT) need permission from their owners.
 - Keep the repo private; don't commit secrets (none are needed).
+
+## PDF reader (view.html)
+Every PDF on the site has two buttons: **Read** and **Download**.
+- **Read** opens `view.html?f=<path from the site root>&t=<title>`, the site's own reader. It draws the pages with pdf.js (Mozilla, Apache 2.0 licence, `tools/site-assets/pdfjs/`), so PDFs open inside the site on every phone, including Android, where Chrome would otherwise only download them.
+- In the builder, `read_dl()` makes the pair of buttons. `site.js` turns each `a[data-reader]` link into a view.html link; without JavaScript the button simply opens the PDF.
+- To update pdf.js: copy `legacy/build/pdf.min.mjs` and `pdf.worker.min.mjs` from a new `pdfjs-dist` release (renamed to `.js`), plus its `cmaps`, `standard_fonts` and `wasm` folders.
+
+## Google (search)
+The builder writes `sitemap.xml` (every page) and `robots.txt` on each build. The About page carries a schema.org "Person" profile with the names people search for (Venu Gopal Das, Venugopal Das…). In Google Search Console, submit `https://golokvani.com/sitemap.xml` once; after that Google re-reads it by itself.
