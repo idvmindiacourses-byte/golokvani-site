@@ -306,8 +306,8 @@ main.has-hi > .lgrid:last-child { margin-bottom: 56px; }
 .chan .cname { font-weight: 600; color: var(--ink); }
 .chan .cdesc { font-size: 13.5px; color: var(--muted); line-height: 1.5; flex: 1; }
 .chan .cgo { font-size: 14px; font-weight: 600; color: var(--accent); }
-.chan.yt .cname::before { content: "▶ "; color: #c4302b; }
-.chan.wa .cname::before { content: "● "; color: #25a35a; }
+.chan.yt .cname::before { content: ""; display: inline-block; width: 1.43em; height: 1em; margin-right: .4em; vertical-align: -.12em; background: url("icons/youtube.png") center / contain no-repeat; }
+.chan.wa .cname::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .35em; vertical-align: -.12em; background: url("icons/whatsapp.svg") center / contain no-repeat; }
 /* Footer */
 .footrow { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 .footrow nav { display: flex; gap: 16px; }
@@ -560,3 +560,24 @@ h2.sect.ytgroup { margin-top: 34px; font-size: 13px; font-family: Inter, "Noto S
   .mcover { width: 84px; height: 114px; padding: 10px 6px 7px 9px; }
   .mcover .mct { font-size: 10px; }
 }
+/* teaching line, videos notes line, contact cards */
+.teach { font-family: "Noto Serif", serif; font-style: italic; font-size: 16px; color: var(--accent, #b5652a); margin: 6px 0 14px; }
+.wide > .teach { max-width: 1040px; margin-left: auto; margin-right: auto; }
+.wide > .hero ~ .teach { max-width: 860px; text-align: center; margin-top: 22px; }
+.endteach { text-align: center; margin: 28px auto 8px; max-width: 720px; }
+.vnote { font-size: 13.5px; opacity: .8; margin: 0 0 12px; }
+.wide > .vnote { max-width: 1040px; margin-left: auto; margin-right: auto; }
+.contacts { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; margin: 10px 0 20px; }
+.contact { border: 1px solid var(--line, #e6dccb); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.contact .cname { font-weight: 600; margin: 0; }
+.contact .crole { margin: 0 0 8px; font-size: 14px; opacity: .8; }
+#contact { scroll-margin-top: 80px; }
+/* Study material: jump links to the sections */
+.mjump { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
+.wide > .mjump { max-width: 1040px; margin-left: auto; margin-right: auto; }
+.mjump a { display: none; padding: 7px 14px; border: 1px solid var(--line, #e6dccb); border-radius: 999px; text-decoration: none; font-size: 14px; color: inherit; }
+[data-lang="te"] .mjump a.has-te, [data-lang="en"] .mjump a.has-en, [data-lang="hi"] .mjump a.has-hi { display: inline-flex; }
+.mgroup { scroll-margin-top: 80px; }
+.contact .cphone { margin: 0 0 8px; font-size: 17px; font-weight: 600; letter-spacing: .02em; user-select: all; }
+
+.btn .ico { flex: none; display: block; }
