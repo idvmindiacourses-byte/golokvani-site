@@ -688,3 +688,15 @@ main.wrap { padding-bottom: 64px; }   /* .wrap padding shorthand had removed the
   .ctlist .cbtns2 { justify-content: flex-start; margin-top: 4px; }
 }
 .waonly { margin: 4px 0 8px; font-weight: 600; font-size: 14.5px; }
+/* phones: footer bottom row centred like the logos above */
+@media (max-width: 600px) {
+  .footrow { flex-direction: column; align-items: center; text-align: center; }
+  .footrow nav { justify-content: center; }
+}
+/* Videos: title block takes the full width on phones, buttons always on their own line */
+.ytmain { flex: 1 1 260px; min-width: 0; }
+@media (max-width: 600px) { .ytmain { flex-basis: 100%; } .ytbtns { padding-top: 0; } }
+/* Other recordings: one per line, tight */
+details.others ul { list-style: none; margin: 4px 0 0; padding: 0 0 0 14px; }
+details.others li { margin: 2px 0; }
+details.others a { margin: 0; }
