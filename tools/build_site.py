@@ -50,7 +50,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <link rel="icon" type="image/png" sizes="192x192" href="{root}/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="{root}/assets/icons/icon-180.png">
 <link rel="manifest" href="{root}/manifest.webmanifest">
-<script>try{{var d=document.documentElement,s=localStorage;if(s.getItem('theme')==='dark')d.setAttribute('data-theme','dark');var q=location.search.match(/[?&]lang=(te|en|hi)\\b/);if(q){{d.setAttribute('data-lang',q[1]);s.setItem('lang',q[1]);}}else if(s.getItem('lang'))d.setAttribute('data-lang',s.getItem('lang'));if(s.getItem('view'))d.setAttribute('data-view',s.getItem('view'));JSON.parse(s.getItem('hide')||'[]').forEach(function(k){{d.classList.add('hide-'+k)}});}}catch(e){{}}</script>
+<script>try{{var d=document.documentElement,s=localStorage;if(s.getItem('theme')==='dark')d.setAttribute('data-theme','dark');var q=location.search.match(/[?&]lang=(te|en|hi)\\b/);if(q){{d.setAttribute('data-lang',q[1]);s.setItem('lang',q[1]);}}else if(s.getItem('lang'))d.setAttribute('data-lang',s.getItem('lang'));else d.setAttribute('data-first','1');if(s.getItem('view'))d.setAttribute('data-view',s.getItem('view'));JSON.parse(s.getItem('hide')||'[]').forEach(function(k){{d.classList.add('hide-'+k)}});}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;1,400&family=Noto+Serif+Telugu:wght@400;500&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}/assets/site.css">
@@ -60,27 +60,33 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{root}/index.html"><span class="dot"></span>Golok Vani</a>
-    <nav class="menu" id="menu"><div class="mseg"><div class="seg seg-menu" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="te" class="tefont">తె</button><button type="button" data-set-lang="hi" class="hifont">हि</button></div></div><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">पाठ्यक्रम</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">సామగ్రి</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">सामग्री</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">परिचय</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
+    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">पाठ्यक्रम</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">సామగ్రి</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">सामग्री</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">परिचय</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
     <div class="tools">
-      <div class="seg" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="te" class="tefont">తె</button><button type="button" data-set-lang="hi" class="hifont">हि</button></div>
+      <a class="icon" href="{root}/help.html" aria-label="How to use this site" title="How to use this site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.4-2.7 4.1"/><circle cx="12" cy="17.6" r=".6" fill="currentColor"/></svg></a>
       <a class="icon" href="{root}/search.html" aria-label="Search" title="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
       <button type="button" class="icon" id="theme" aria-label="Dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
       <button type="button" class="icon menubtn" id="menubtn" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="mb-open" d="M4 7h16M4 12h16M4 17h16"/><path class="mb-close" d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
   </div>
+  <div class="langbar"><div class="wrap"><div class="seg langseg" role="group" aria-label="Language · భాష · भाषा"><button type="button" data-set-lang="te" class="tefont" lang="te">తెలుగు</button><button type="button" data-set-lang="en" lang="en">English</button><button type="button" data-set-lang="hi" class="hifont" lang="hi">हिन्दी</button></div></div></div>
 </header>
 <main class="wrap {'wide' if wide else 'narrow'}{' has-hi' if has_hi else ''}">
 <div class="hi-note" lang="hi"><p>यह सामग्री अभी तेलुगु और अंग्रेज़ी में उपलब्ध है।</p><div class="matbtns"><a class="btn solid" href="#" data-set-lang="te">తెలుగు</a><a class="btn ghost" href="#" data-set-lang="en">English</a></div></div>
 {body}
 </main>
+<div class="firstlang" role="dialog" aria-modal="true" aria-label="Choose your language"><div class="fl-box">
+  <p class="fl-hk">Hare Kṛṣṇa · <span lang="te">హరే కృష్ణ</span> · <span lang="hi">हरे कृष्ण</span></p>
+  <p class="fl-q"><span lang="te">మీ భాషను ఎంచుకోండి</span><br>Choose your language<br><span lang="hi">अपनी भाषा चुनें</span></p>
+  <div class="fl-btns"><button type="button" data-set-lang="te" lang="te" class="tefont">తెలుగు</button><button type="button" data-set-lang="en" lang="en">English</button><button type="button" data-set-lang="hi" lang="hi" class="hifont">हिन्दी</button></div>
+  <p class="fl-note">You can change it any time at the top of every page.<br><a href="{root}/help.html" data-fl-help>How to use this site →</a></p>
+</div></div>
 <div class="band-strip" aria-hidden="true"></div>
 <footer class="foot"><div class="wrap">
   <div class="footorg">
     <img src="{root}/assets/iskcon-logo.png" alt="ISKCON" width="86" height="70">
-    <img src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="71">
     <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span>Courses offered by ISKCON Daiva Varṇāśrama Ministry – India</span></p>
   </div>
-  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">पाठ्यक्रम</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">సామగ్రి</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">सामग्री</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">परिचय</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav></div>
+  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">पाठ्यक्रम</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">సామగ్రి</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">सामग्री</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">परिचय</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a></nav></div>
 </div></footer>
 <script src="{root}/assets/site.js"></script>
 </body>
@@ -379,6 +385,10 @@ def load_videos():
         mn = re.match(r'^(te|en|hi):(.+)$', nv)   # "en:material.html#x" = notes exist only in English
         if mn: e['notes'], e['notes_langs'], e['notes_only'] = mn.group(2).strip(), [mn.group(1)], mn.group(1)
         elif nv: e['notes'] = nv
+        for it in (r.get('others') or '').split(';;'):   # older recordings of the same topic, this language: "label|link;;label|link"
+            if '|' in it:
+                lab, u = it.split('|', 1)
+                e.setdefault('others', {}).setdefault(lg, []).append((lab.strip(), u.strip()))
         for f in (r.get('material') or '').split(';'):
             f = f.strip()
             if f:
@@ -389,6 +399,7 @@ def load_videos():
         if mm:
             d = (int(mm.group(2)), MON.get(mm.group(1).lower(), 0))
             if d > e['date']: e['date'], e['month'] = d, f'{mm.group(1).title()} {mm.group(2)}'
+            e.setdefault('dates', {})[lg] = d          # each language tab shows its own recording's month
     items = list(out.values())
     items.sort(key=lambda x: x['date'], reverse=True)      # newest first
     return items
@@ -439,6 +450,11 @@ def youtube_list(items):
                     notes += f'<a class="btn ghost small {lg}" lang="{lg}" href="{x["notes"]}">{word[lg]}</a>'
                 else:   # deliberate exception: no notes in this tab's language, so the button says which language they are in
                     notes += f'<a class="btn ghost small {lg}" lang="{lg}" href="{href_other}">{cross[lg]}</a>'
+        oth = x.get('others') or {}
+        OR = {'en': 'Other recordings', 'te': 'ఇతర రికార్డింగ్‌లు', 'hi': 'अन्य रिकॉर्डिंग'}
+        others = ''.join(f'<details class="others {lg}" lang="{lg}"><summary>{OR[lg]} ({len(oth[lg])})</summary>'
+                         + ' · '.join(f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(lab)}</a>' for lab, u in oth[lg])
+                         + '</details>' for lg in langs if oth.get(lg))
         mats = x.get('material') or []
         files = ''
         if mats:
@@ -449,7 +465,7 @@ def youtube_list(items):
             files = (f'<details class="ytmat"><summary>{L3({"en": "Material", "te": "మెటీరియల్", "hi": "सामग्री"})}</summary>'
                      f'<ul>{"".join(item(m) for m in mats)}</ul></details>')
         return f"""<div class="ytrow {" ".join("has-" + lg for lg in langs)}">
-  <div class="ytmain"><span class="yttitle">{L3(x['title'])}{f' <span class="ongoing-tag">{L3(YT_STATUS["ongoing"])}</span>' if x.get('status') == 'ongoing' else ''}</span>{roman_sub(x['title'])}{f'<span class="ytmeta">{month_label(x["date"])}</span>' if x.get('date', (0, 0))[0] else ''}{files}</div>
+  <div class="ytmain"><span class="yttitle">{L3(x['title'])}{f' <span class="ongoing-tag">{L3(YT_STATUS["ongoing"])}</span>' if x.get('status') == 'ongoing' else ''}</span>{roman_sub(x['title'])}{''.join(f'<span class="ytmeta {lg}" lang="{lg}">{MONTHS[lg][x["dates"][lg][1] - 1] + " " if x["dates"][lg][1] else ""}{x["dates"][lg][0]}</span>' for lg in langs if (x.get('dates') or {}).get(lg))}{files}{others}</div>
   <div class="ytbtns">{watch}{notes}</div>
 </div>"""
     out = ''
@@ -497,11 +513,15 @@ def material_page():
                            f'<div class="cbtns">{read_dl(url(f), m["title"].get("en", ""), "📖 " + L3(READW), cls="btn solid", small=True)}{rel}</div></div>'
                            for f in files)
         else:
-            items = ''.join(f'<li class="{" ".join("fl-" + lg for lg in flangs(f))}"><a href="{url(f)}" data-reader data-title="{html.escape(m["title"].get("en", "") + " · " + f["title"].get("en", ""))}" target="_blank" rel="noopener">'
-                            f'<span class="mfn">📖 {L3(f["title"])}</span><span class="mfm">PDF · {LANG_NAMES.get(f.get("language", ""), "")}{pg(f)}</span></a>'
-                            f'<a class="mdl" href="{url(f)}" download aria-label="Download" title="Download">⬇</a></li>'
+            items = ''.join(f'<li class="{" ".join("fl-" + lg for lg in flangs(f))}"><div class="mfinfo"><span class="mfn">{L3(f["title"])}</span>'
+                            f'<span class="mfm">PDF · {LANG_NAMES.get(f.get("language", ""), "")}{pg(f)}</span></div>'
+                            f'<div class="mfbtns">{read_dl(url(f), m["title"].get("en", "") + " · " + f["title"].get("en", ""), "📖 " + L3(READW), small=True)}</div></li>'
                             for f in files)
-            body = f'<ul class="mfiles">{items}</ul>' + (f'<div class="cbtns">{rel}</div>' if rel else '')
+            ul = f'<ul class="mfiles">{items}</ul>'
+            nlg = {lg: sum(1 for f in files if lg in flangs(f)) for lg in ('te', 'en', 'hi')}   # files visible in each tab
+            if max(nlg.values()) > 6:   # long session lists stay folded so the page stays short
+                ul = (f'<details class="mfold"><summary>{L3({"en": "All " + str(nlg["en"]) + " files", "te": "అన్ని " + str(nlg["te"]) + " ఫైళ్లు", "hi": "सभी " + str(nlg["hi"]) + " फ़ाइलें"})}</summary>{ul}</details>')
+            body = ul + (f'<div class="cbtns">{rel}</div>' if rel else '')
         return f"""<article class="mcard {" ".join("has-" + lg for lg in langs)}"{f' id="{m["id"]}"' if m.get("id") else ''}>
   <div class="mcover" aria-hidden="true"><span class="mct">{esc(m['title'].get('en', ''))}</span><span class="mcorn">◆</span><span class="mcgv">Golok Vani</span></div>
   <div class="mbody">
@@ -680,6 +700,7 @@ def home_page():
   {L3({'en': 'Hare Kṛṣṇa! Here you will find Prabhuji’s courses – class notes, the translated texts with the ācāryas’ commentaries, and the class videos. For new classes and articles, follow the WhatsApp channel in your language.',
        'te': 'హరే కృష్ణ! ఇక్కడ ప్రభుజీ కోర్సులు – తరగతి నోట్స్, ఆచార్యుల వ్యాఖ్యలతో అనువదించిన మూల గ్రంథాలు, తరగతి వీడియోలు – అన్నీ లభిస్తాయి. కొత్త తరగతులు, వ్యాసాల కోసం మీ భాషలోని వాట్సాప్ చానెల్‌ను ఫాలో అవ్వండి.',
        'hi': 'हरे कृष्ण! यहाँ प्रभुजी के पाठ्यक्रम मिलेंगे – कक्षा नोट्स, आचार्यों की टीकाओं सहित अनूदित ग्रंथ, और कक्षाओं के वीडियो। नई कक्षाओं और लेखों के लिए अपनी भाषा का व्हाट्सऐप चैनल फ़ॉलो करें।'}, 'p', 'hero-intro')}
+  <p class="newhere"><a href="help.html">{L3({"en": "New here? See how to use this site →", "te": "కొత్తగా వచ్చారా? ఈ సైట్‌ను ఎలా వాడాలో చూడండి →", "hi": "पहली बार आए हैं? देखें इस साइट का उपयोग कैसे करें →"})}</a></p>
 </section>
 <div class="orn" aria-hidden="true"><span></span>◆<span></span></div>
 <section class="dedication">
@@ -723,6 +744,53 @@ def contact_section(k):
     return (f'<h2 class="sect" id="contact">{L3({"en": "Contact us", "te": "మమ్మల్ని సంప్రదించండి", "hi": "हमसे संपर्क करें"})}</h2>'
             f'<p class="sect-note">{L3({"en": "For course enquiries and questions, please message us on WhatsApp. Calls may not always be answered.", "te": "కోర్సు వివరాలు, సందేహాల కోసం దయచేసి వాట్సాప్‌లో సందేశం పంపండి. కాల్స్‌కు ఎల్లప్పుడూ సమాధానం ఇవ్వలేకపోవచ్చు.", "hi": "पाठ्यक्रम की जानकारी और प्रश्नों के लिए कृपया व्हाट्सऐप पर संदेश भेजें। कॉल का उत्तर हमेशा संभव न हो।"})}</p>'
             f'<div class="contacts">{cards}{mail}</div>')
+
+def help_page():
+    """How to use this site – short steps in Telugu, English and Hindi, with pictures of the real buttons."""
+    B = lambda t, cls='ghost': f'<span class="btn {cls} small demo">{t}</span>'
+    LB = '<span class="seg langseg demo"><button type="button" tabindex="-1" class="tefont">తెలుగు</button><button type="button" tabindex="-1" aria-pressed="true">English</button><button type="button" tabindex="-1" class="hifont">हिन्दी</button></span>'
+    steps = [
+        ({'en': 'Change the language', 'te': 'భాష మార్చుకోండి', 'hi': 'भाषा बदलें'},
+         {'en': 'At the top of every page, tap తెలుగు, English or हिन्दी. The site remembers your choice on this phone.',
+          'te': 'ప్రతి పేజీ పైభాగంలో తెలుగు, English లేదా हिन्दी నొక్కండి. మీ ఎంపికను ఈ ఫోన్ గుర్తుంచుకుంటుంది.',
+          'hi': 'हर पेज के ऊपर తెలుగు, English या हिन्दी दबाएँ। आपकी पसंद इस फ़ोन पर याद रहती है।'}, LB),
+        ({'en': 'Find classes', 'te': 'తరగతులు చూడండి', 'hi': 'कक्षाएँ देखें'},
+         {'en': 'Courses lists the courses with notes. Videos lists all class recordings, grouped by scripture. Tap Watch to open the playlist on YouTube.',
+          'te': 'కోర్సులు పేజీలో నోట్స్‌తో ఉన్న కోర్సులు ఉంటాయి. వీడియోలు పేజీలో అన్ని తరగతుల రికార్డింగ్‌లు గ్రంథాల వారీగా ఉంటాయి. యూట్యూబ్‌లో చూడటానికి చూడండి నొక్కండి.',
+          'hi': 'पाठ्यक्रम पेज पर नोट्स सहित पाठ्यक्रम हैं। वीडियो पेज पर सभी कक्षाओं की रिकॉर्डिंग ग्रंथ के अनुसार हैं। यूट्यूब पर देखने के लिए देखें दबाएँ।'},
+         B('▶ ' + L3({'en': 'Watch', 'te': 'చూడండి', 'hi': 'देखें'}), 'solid')),
+        ({'en': 'Read or download notes', 'te': 'నోట్స్ చదవండి లేదా డౌన్‌లోడ్ చేసుకోండి', 'hi': 'नोट्स पढ़ें या डाउनलोड करें'},
+         {'en': 'Read opens the PDF inside the site, on any phone. Download saves it to your phone so you can read it offline.',
+          'te': 'చదవండి నొక్కితే PDF ఈ సైట్‌లోనే తెరుచుకుంటుంది. డౌన్‌లోడ్ నొక్కితే అది మీ ఫోన్‌లో సేవ్ అవుతుంది – ఇంటర్నెట్ లేకుండానూ చదవవచ్చు.',
+          'hi': 'पढ़ें दबाने पर PDF इसी साइट में खुलती है। डाउनलोड दबाने पर वह आपके फ़ोन में सेव हो जाती है – बिना इंटरनेट भी पढ़ सकते हैं।'},
+         B('📖 ' + L3(READW), 'solid') + ' ' + B('⬇ ' + L3(DLW))),
+        ({'en': 'Class notes and quizzes', 'te': 'తరగతి నోట్స్, క్విజ్‌లు', 'hi': 'कक्षा नोट्स और क्विज़'},
+         {'en': 'On a course page, each class day has its notes, the video and a short quiz. Please attempt the quiz first; the answers are kept for revision.',
+          'te': 'కోర్సు పేజీలో ప్రతి తరగతి రోజుకు నోట్స్, వీడియో, చిన్న క్విజ్ ఉంటాయి. ముందుగా క్విజ్ ప్రయత్నించండి; జవాబులు పునశ్చరణ కోసం ఉన్నాయి.',
+          'hi': 'पाठ्यक्रम पेज पर हर कक्षा दिवस के नोट्स, वीडियो और एक छोटा क्विज़ है। पहले क्विज़ हल करें; उत्तर दोहराने के लिए दिए गए हैं।'}, ''),
+        ({'en': 'Search', 'te': 'వెతకండి', 'hi': 'खोजें'},
+         {'en': 'Tap the magnifying glass at the top to find a verse, a topic or a class.',
+          'te': 'శ్లోకం, అంశం లేదా తరగతి కోసం పైభాగంలోని భూతద్దం గుర్తు నొక్కండి.',
+          'hi': 'कोई श्लोक, विषय या कक्षा खोजने के लिए ऊपर आवर्धक काँच का चिह्न दबाएँ।'}, B('🔍')),
+        ({'en': 'Share a page', 'te': 'పేజీని పంచుకోండి', 'hi': 'पेज साझा करें'},
+         {'en': 'Share the page from your browser. The link opens in the same language you are reading in. Short links: golokvani.com/te (Telugu) and golokvani.com/hi (Hindi).',
+          'te': 'బ్రౌజర్‌లోని షేర్ ద్వారా పేజీని పంపండి. మీరు చదువుతున్న భాషలోనే ఆ లింక్ తెరుచుకుంటుంది. తెలుగుకు చిన్న లింక్: golokvani.com/te',
+          'hi': 'ब्राउज़र के शेयर से पेज भेजें। लिंक उसी भाषा में खुलेगा जिसमें आप पढ़ रहे हैं। हिंदी के लिए छोटा लिंक: golokvani.com/hi'}, ''),
+        ({'en': 'Keep the site on your phone', 'te': 'సైట్‌ను ఫోన్‌లో ఉంచుకోండి', 'hi': 'साइट को फ़ोन पर रखें'},
+         {'en': 'In Chrome, tap ⋮ and choose "Add to home screen". On iPhone, tap Share and "Add to Home Screen". Golok Vani then opens like an app.',
+          'te': 'Chromeలో ⋮ నొక్కి "Add to home screen" ఎంచుకోండి. iPhoneలో Share నొక్కి "Add to Home Screen" ఎంచుకోండి. అప్పుడు గోలోక్ వాణి యాప్‌లా తెరుచుకుంటుంది.',
+          'hi': 'Chrome में ⋮ दबाकर "Add to home screen" चुनें। iPhone में Share दबाकर "Add to Home Screen" चुनें। फिर गोलोक वाणी ऐप की तरह खुलेगी।'}, ''),
+        ({'en': 'Questions?', 'te': 'సందేహాలా?', 'hi': 'कोई प्रश्न?'},
+         {'en': 'The Connect page has WhatsApp contacts and the IDVM email.',
+          'te': 'సంప్రదించండి పేజీలో వాట్సాప్ నంబర్లు, IDVM ఈమెయిల్ ఉన్నాయి.',
+          'hi': 'जुड़ें पेज पर व्हाट्सऐप संपर्क और IDVM ईमेल हैं।'},
+         f'<a class="btn ghost small" href="connect.html#contact">{L3({"en": "Contact us →", "te": "మమ్మల్ని సంప్రదించండి →", "hi": "हमसे संपर्क करें →"})}</a>'),
+    ]
+    items = ''.join(f'<li class="hstep"><h2>{L3(t)}</h2>{L3(d, "p")}{f"<div class=hdemo>{x}</div>" if x else ""}</li>' for t, d, x in steps)
+    body = f"""<p class="eyebrow">{L3({'en': 'Help', 'te': 'సహాయం', 'hi': 'सहायता'})}</p>
+<h1 class="page-title">{L3({'en': 'How to use this site', 'te': 'ఈ సైట్‌ను ఎలా వాడాలి', 'hi': 'इस साइट का उपयोग कैसे करें'})}</h1>
+<ol class="hsteps">{items}</ol>"""
+    return shell('How to use this site', 'How to use golokvani.com: languages, classes, notes, quizzes, search and sharing.', body, root='.', has_hi=True)
 
 def connect_page():
     k = json.load(open('content/site/links.json', encoding='utf-8'))
@@ -895,6 +963,7 @@ def site_pages(out_root='public', slugs=('brs',)):
     open(os.path.join(out_root, 'about.html'), 'w', encoding='utf-8').write(about_page())
     open(os.path.join(out_root, 'courses.html'), 'w', encoding='utf-8').write(courses_page())
     open(os.path.join(out_root, 'connect.html'), 'w', encoding='utf-8').write(connect_page())
+    open(os.path.join(out_root, 'help.html'), 'w', encoding='utf-8').write(help_page())
     open(os.path.join(out_root, 'videos.html'), 'w', encoding='utf-8').write(videos_page())
     site_search_index(out_root)
     open(os.path.join(out_root, 'material.html'), 'w', encoding='utf-8').write(material_page())
@@ -930,6 +999,21 @@ def sitemap(out_root):
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + ''.join(f'<url><loc>{html.escape(u)}</loc></url>\n' for u in urls) + '</urlset>\n')
     open(os.path.join(out_root, 'sitemap.xml'), 'w', encoding='utf-8').write(xml)
+    # one canonical address per page, so ?lang=te / ?lang=hi links count as the same page for Google
+    for u in urls:
+        rel = u[len(SITE):] or 'index.html'
+        fp = os.path.join(out_root, rel)
+        t = open(fp, encoding='utf-8').read()
+        if 'rel="canonical"' not in t:
+            open(fp, 'w', encoding='utf-8').write(t.replace('</head>', f'<link rel="canonical" href="{u}">\n</head>', 1))
+    # short links for channel descriptions: golokvani.com/te and golokvani.com/hi open the site in that language
+    for lg in ('te', 'hi'):
+        os.makedirs(os.path.join(out_root, lg), exist_ok=True)
+        open(os.path.join(out_root, lg, 'index.html'), 'w', encoding='utf-8').write(
+            f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{SITE}"><meta http-equiv="refresh" content="0; url=../index.html?lang={lg}">'
+            f'<script>location.replace("../index.html?lang={lg}")</script><title>Golok Vani</title></head>'
+            f'<body><a href="../index.html?lang={lg}">Golok Vani</a></body></html>')
     open(os.path.join(out_root, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n')
 
 if __name__ == '__main__':

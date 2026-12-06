@@ -470,7 +470,7 @@ h2.sect.ytgroup { margin-top: 34px; font-size: 13px; font-family: Inter, "Noto S
 /* phone header: name + ☰ + search + moon; ☰ opens the full menu (with the language switch) */
 .menubtn, .mseg { display: none; }
 .menubtn .mb-close { display: none; }
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
   .top { position: relative; }
   .top .bar { flex-wrap: nowrap; justify-content: space-between; gap: 8px; padding-top: 10px; padding-bottom: 10px; }
   .top .brand { font-size: 19px; }
@@ -581,3 +581,68 @@ h2.sect.ytgroup { margin-top: 34px; font-size: 13px; font-family: Inter, "Noto S
 .contact .cphone { margin: 0 0 8px; font-size: 17px; font-weight: 600; letter-spacing: .02em; user-select: all; }
 
 .btn .ico { flex: none; display: block; }
+/* Videos: older recordings of the same topic (closed by default) */
+details.others { margin-top: 4px; font-size: 13.5px; }
+details.others summary { cursor: pointer; color: var(--muted, #6b6670); list-style: none; }
+details.others summary::-webkit-details-marker { display: none; }
+details.others summary::before { content: "▸ "; }
+details.others[open] summary::before { content: "▾ "; }
+details.others a { display: inline-block; margin: 4px 0 0; }
+/* ---- Language: always-visible switch under the header ---- */
+.langbar { border-top: 1px solid var(--line); background: var(--bg); }
+.langbar .wrap { display: flex; justify-content: flex-end; padding-top: 6px; padding-bottom: 6px; }
+.langseg button { min-width: 0; padding: 0 16px; font-size: 15px; color: var(--ink); }
+.langseg button[lang="te"] { font-family: "Noto Sans Telugu", sans-serif; }
+.langseg button[lang="hi"] { font-family: "Noto Sans Devanagari", sans-serif; }
+@media (max-width: 600px) { .langbar .wrap { justify-content: center; } .langseg { width: 100%; } .langseg button { flex: 1; min-height: 40px; font-size: 16px; } }
+/* ---- First visit: ask the language once ---- */
+.firstlang { display: none; }
+html[data-first] .firstlang { display: flex; position: fixed; inset: 0; z-index: 100; align-items: center; justify-content: center;
+  background: rgba(20, 20, 30, .55); padding: 18px; }
+html[data-first] body { overflow: hidden; }
+.fl-box { background: var(--bg); color: var(--ink); border-radius: 18px; padding: 26px 22px 20px; width: 100%; max-width: 380px; text-align: center; box-shadow: 0 12px 40px rgba(0,0,0,.3); }
+.fl-hk { margin: 0 0 6px; color: var(--accent, #b5652a); font-weight: 600; }
+.fl-q { margin: 0 0 16px; font-size: 17px; line-height: 1.6; }
+.fl-btns { display: flex; flex-direction: column; gap: 10px; }
+.fl-btns button { min-height: 56px; border-radius: 12px; border: 1px solid var(--line); background: var(--card, #fffdf8); color: var(--ink); font-size: 21px; cursor: pointer; }
+.fl-btns button[lang="te"] { font-family: "Noto Sans Telugu", sans-serif; }
+.fl-btns button[lang="hi"] { font-family: "Noto Sans Devanagari", sans-serif; }
+.fl-btns button:hover, .fl-btns button:focus-visible { border-color: var(--accent, #b5652a); }
+.fl-note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+/* ---- Study material: compact list (no covers), clear Read / Download buttons ---- */
+.mgrid { display: block; }
+.mcard { display: block; padding: 16px 4px; margin: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none; }
+.mgroup .mcard:last-child { border-bottom: 0; }
+.mcover { display: none !important; }
+.mcard .ctitle { font-size: 18px; margin: 0 0 2px; }
+.mcard .msub { font-size: 14px; margin: 0; }
+.mcard .cmeta { font-size: 13px; margin: 2px 0 0; }
+.mcard .cbtns { margin-top: 10px; }
+.mcard:target { background: rgba(224,164,88,.12); border-radius: 10px; }
+.mfiles { list-style: none; padding: 0; margin: 10px 0 0; max-height: none; overflow: visible; }
+.mfiles li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 10px 0; border-top: 1px dashed var(--line); }
+.mfiles li .mfinfo { display: flex; flex-direction: column; min-width: 0; flex: 1 1 220px; }
+.mfiles li .mfn { font-weight: 500; }
+.mfiles li .mfm { font-size: 13px; color: var(--muted); }
+.mfiles li .mfbtns { display: flex; gap: 8px; flex: none; }
+.mfiles .mfbtns a { flex-direction: row; align-items: center; gap: .4em; padding: 6px 14px; min-height: 36px; border-radius: 999px; }
+.mfiles .mfbtns a[data-reader] { background: var(--accent); color: #fff; border-color: var(--accent); }
+[data-theme="dark"] .mfiles .mfbtns a[data-reader] { color: #1b1b1f; }
+details.mfold { margin-top: 10px; }
+details.mfold > summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; font-weight: 500; list-style: none; }
+details.mfold > summary::-webkit-details-marker { display: none; }
+details.mfold > summary::before { content: "▸"; margin-right: .5em; }
+details.mfold[open] > summary::before { content: "▾"; }
+/* ---- How to use this site ---- */
+.hsteps { list-style: none; counter-reset: h; padding: 0; margin: 18px 0 0; }
+.hstep { counter-increment: h; position: relative; padding: 4px 0 20px 46px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+.hstep::before { content: counter(h); position: absolute; left: 0; top: 2px; width: 32px; height: 32px; border-radius: 50%; background: var(--accent, #b5652a); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600; }
+.hstep h2 { font-size: 19px; margin: 4px 0 6px; }
+.hstep p { margin: 0 0 10px; }
+.hdemo { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.demo { pointer-events: none; }
+.langseg.demo { display: inline-flex; width: auto; }
+.fl-note a { color: var(--accent, #b5652a); }
+main.wrap { padding-bottom: 64px; }   /* .wrap padding shorthand had removed the space above the footer */
+.newhere { margin: 14px 0 0; text-align: center; }
+.newhere a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border: 1px solid var(--accent, #b5652a); border-radius: 999px; color: var(--accent, #b5652a); text-decoration: none; font-weight: 500; }

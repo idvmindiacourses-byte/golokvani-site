@@ -1,17 +1,28 @@
 // Golok Vani · language and theme switches (remembered on this device)
 (function () {
   var root = document.documentElement;
-  function setLang(l) {
+  // The address follows the language (?lang=te), so a shared link opens in the same language.
+  function setUrl(l) {
+    try {
+      var u = new URL(location.href);
+      if (u.searchParams.get('lang') !== l) { u.searchParams.set('lang', l); history.replaceState(history.state, '', u.toString()); }
+    } catch (e) {}
+  }
+  function setLang(l, save) {
     root.setAttribute('data-lang', l);
     document.querySelectorAll('[data-set-lang]').forEach(function (b) {
       if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === l ? 'true' : 'false');
     });
-    try { localStorage.setItem('lang', l); } catch (e) {}
+    if (save) {
+      try { localStorage.setItem('lang', l); } catch (e) {}
+      root.removeAttribute('data-first');            // the first-visit question is answered
+    }
+    if (!root.hasAttribute('data-first')) setUrl(l);
   }
   document.querySelectorAll('[data-set-lang]').forEach(function (b) {
-    b.addEventListener('click', function (ev) { ev.preventDefault(); setLang(b.getAttribute('data-set-lang')); });
+    b.addEventListener('click', function (ev) { ev.preventDefault(); setLang(b.getAttribute('data-set-lang'), true); });
   });
-  setLang(root.getAttribute('data-lang') || 'te');
+  setLang(root.getAttribute('data-lang') || 'te', false);
   function setView(w) {
     root.setAttribute('data-view', w);
     document.querySelectorAll('[data-set-view]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set-view') === w ? 'true' : 'false'); });
