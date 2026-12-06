@@ -454,7 +454,7 @@ def youtube_list(items):
         oth = x.get('others') or {}
         OR = {'en': 'Other recordings', 'te': 'ఇతర రికార్డింగ్‌లు', 'hi': 'अन्य रिकॉर्डिंग'}
         others = ''.join(f'<details class="others {lg}" lang="{lg}"><summary>{OR[lg]} ({len(oth[lg])})</summary>'
-                         + ' · '.join(f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(lab)}</a>' for lab, u in oth[lg])
+                         + '<ul>' + ''.join(f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(lab)}</a></li>' for lab, u in oth[lg]) + '</ul>'
                          + '</details>' for lg in langs if oth.get(lg))
         mats = x.get('material') or []
         files = ''
@@ -721,7 +721,7 @@ def home_page():
 <p class="morelink"><a href="connect.html#contact">{L3({'en': 'Questions? Contact us →', 'te': 'సందేహాలా? మమ్మల్ని సంప్రదించండి →', 'hi': 'कोई प्रश्न? हमसे संपर्क करें →'})}</a></p>
 {L3(TEACH, 'p', 'teach')}
 {L3({'en': 'May the mercy of Śrī Śrī Rādhā-Kṛṣṇa always be upon you.', 'te': 'శ్రీ శ్రీ రాధాకృష్ణుల కృప మీపై ఎల్లప్పుడూ ఉండాలి.', 'hi': 'श्री श्री राधा-कृष्ण की कृपा आप पर सदा बनी रहे।'}, 'p', 'blessing')}"""
-    T = 'Golok Vani · HG Venu Gopal Prabhuji'
+    T = 'Golok Vani · Venu Gopal Das'
     return (shell('Home', 'The teachings of our ācāryas, as presented by HG Venu Gopal Prabhuji', body, root='.', wide=True, has_hi=True)
             .replace('<title>Home · Golok Vani</title>', f'<title>{T}</title>')
             .replace('<meta property="og:title" content="Home · Golok Vani">', f'<meta property="og:title" content="{T}">'))
