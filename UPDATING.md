@@ -169,3 +169,8 @@ Until `"publish": true`, the course is not built into the website at all, even t
 | golokvani.com does not open at all | domain expired or DNS changed | Cloudflare → Domain Registration / DNS |
 
 If stuck: revert the last change (§2) — the site goes back to how it was — and ask a developer with this repository and `DEVELOPERS.md`.
+
+## All channel playlists (internal record)
+`content/site/playlists-all.csv` lists every playlist on the Golok Vani channel (from Google Takeout, 6 Dec 2026) and what the site does with it: **On site**, **Other recordings** (an older batch of a topic, shown under "▸ Other recordings" on the Videos page) or **Not on site** (with the reason). The site does not read this file; it is for the team.
+
+Rule: one playlist per topic per language on the Videos page — Prabhuji's choice first, otherwise the newest complete batch. Older batches go in the `others` column of `videos.csv` as `label|link;;label|link` (label = place · month).

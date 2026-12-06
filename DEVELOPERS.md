@@ -144,3 +144,9 @@ Every PDF on the site has two buttons: **Read** and **Download**.
 
 ## Google (search)
 The builder writes `sitemap.xml` (every page) and `robots.txt` on each build. The About page carries a schema.org "Person" profile with the names people search for (Venu Gopal Das, Venugopal Das…). In Google Search Console, submit `https://golokvani.com/sitemap.xml` once; after that Google re-reads it by itself.
+
+## Languages
+- The switch under the header (తెలుగు · English · हिन्दी) is in `shell()`; `site.js` remembers the choice (localStorage) and puts `?lang=xx` in the address, so shared links open in the same language.
+- First visit: if the site does not know the language (no `?lang=` and nothing saved), the head script sets `data-first` on `<html>` and the "Choose your language" box shows once.
+- `golokvani.com/te` and `/hi` are small redirect pages written by `sitemap()`, which also adds a canonical link to every page (so `?lang=` versions count as one page for Google).
+- "How to use this site" is `help_page()` → `help.html` (linked in the footer and the first-visit box).
