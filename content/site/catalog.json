@@ -1582,7 +1582,7 @@
      },
      "file": "bhakti-prakara-te.pdf",
      "language": "te",
-     "pages": 156
+     "pages": 201
     },
     {
      "title": {
@@ -1672,7 +1672,8 @@
   },
   {
    "title": {
-    "en": "Śāstra Pramāṇa"
+    "en": "Śāstra Pramāṇa",
+    "te": "శాస్త్ర ప్రమాణం"
    },
    "subtitle": {
     "en": "Scripture is the Evidence of All Knowledge"
@@ -1682,6 +1683,15 @@
    },
    "playlist": "",
    "files": [
+    {
+     "title": {
+      "en": "Book",
+      "te": "పుస్తకం"
+     },
+     "file": "sastra-pramana-te.pdf",
+     "language": "te",
+     "pages": 137
+    },
     {
      "title": {
       "en": "Book"
@@ -1696,7 +1706,8 @@
   },
   {
    "title": {
-    "en": "The Transcendental Diagram"
+    "en": "The Transcendental Diagram",
+    "te": "దివ్య చిత్రపటము"
    },
    "subtitle": {
     "en": "After knowing this, nothing remains to be known"
@@ -1706,6 +1717,15 @@
    },
    "playlist": "https://www.youtube.com/playlist?list=PLcV-SllwAbfc9JdKwaEknjWB8japzuTXX",
    "files": [
+    {
+     "title": {
+      "en": "Book",
+      "te": "పుస్తకం"
+     },
+     "file": "transcendental-diagram-te.pdf",
+     "language": "te",
+     "pages": 234
+    },
     {
      "title": {
       "en": "Book"

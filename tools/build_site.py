@@ -319,7 +319,8 @@ def book_index(book, laharis, course=None, ndays=None):
     {text_pdf}
     <div class="lgrid side">{cards}</div>
   </aside>
-</div>'''
+</div>
+<p class="teach endteach">{tl(TEACH['te'], TEACH['en'])}</p>'''
     return shell(b['en'], b['part_en'], body, wide=True)
 
 def L3(d, tag='span', cls=''):
@@ -401,6 +402,17 @@ def month_label(d):
     y, m = d
     return L3({lg: (f'{MONTHS[lg][m - 1]} {y}' if m else str(y)) for lg in ('en', 'te', 'hi')})
 
+_MLANGS = None
+def material_langs():
+    """{card id: [languages its files are in]} from content/site/catalog.json, for the Videos page notes buttons."""
+    global _MLANGS
+    if _MLANGS is None:
+        _MLANGS = {}
+        for m in json.load(open('content/site/catalog.json', encoding='utf-8')).get('material', []):
+            ls = {f.get('language') for f in (m.get('files') or [m]) if f.get('language')}
+            _MLANGS[m.get('id')] = [lg for lg in ('te', 'en', 'hi') if lg in ls]
+    return _MLANGS
+
 def youtube_list(items):
     """Videos page: one row per topic. Each language tab shows only topics with a playlist in that language,
     and only that language's ▶ button. Rows grouped: ongoing first, then completed."""
@@ -410,18 +422,23 @@ def youtube_list(items):
         langs = [lg for lg in ALL if pls.get(lg)]
         watch = ''.join(f'<a class="btn solid small {lg}" lang="{lg}" href="{pls[lg]}" target="_blank" rel="noopener">▶ {L3({"en": "Watch", "te": "చూడండి", "hi": "देखें"})}</a>'
                         for lg in langs)
-        nl = x.get('notes_langs', ['te', 'en'])
         word = {'en': 'Class notes', 'te': 'తరగతి నోట్స్', 'hi': 'कक्षा नोट्स'}
-        notes = ''.join(f'<a class="btn ghost small {lg}" lang="{lg}" href="{x["notes"]}">{word[lg]}</a>' for lg in nl if lg in langs) if x.get('notes') else ''
-        on = x.get('notes_only')
-        if x.get('notes') and on:
-            # deliberate exception: notes exist only in one language, so other tabs get a button that says so
+        notes = ''
+        if x.get('notes'):
+            # Which languages are the notes in? From the "en:" prefix, else from the Study material card, else Telugu + English (BRS).
+            m_id = x['notes'].split('#', 1)[1] if x['notes'].startswith('material.html#') else None
+            avail = [x['notes_only']] if x.get('notes_only') else (material_langs().get(m_id) or ['te', 'en']) if m_id else ['te', 'en']
+            other = 'en' if 'en' in avail else avail[0]
             cross = {'en': {'en': 'Notes (English)', 'te': 'నోట్స్ (ఇంగ్లీష్)', 'hi': 'नोट्स (अंग्रेज़ी)'},
                      'te': {'en': 'Notes (Telugu)', 'te': 'నోట్స్ (తెలుగు)', 'hi': 'नोट्स (तेलुगु)'},
-                     'hi': {'en': 'Notes (Hindi)', 'te': 'నోట్స్ (హిందీ)', 'hi': 'नोट्स (हिंदी)'}}[on]
+                     'hi': {'en': 'Notes (Hindi)', 'te': 'నోట్స్ (హిందీ)', 'hi': 'नोट्स (हिंदी)'}}[other]
             base, _, frag = x['notes'].partition('#')
-            href = base + ('&' if '?' in base else '?') + 'lang=' + on + ('#' + frag if frag else '')
-            notes += ''.join(f'<a class="btn ghost small {lg}" lang="{lg}" href="{href}">{cross[lg]}</a>' for lg in langs if lg != on)
+            href_other = base + ('&' if '?' in base else '?') + 'lang=' + other + ('#' + frag if frag else '')
+            for lg in langs:
+                if lg in avail:
+                    notes += f'<a class="btn ghost small {lg}" lang="{lg}" href="{x["notes"]}">{word[lg]}</a>'
+                else:   # deliberate exception: no notes in this tab's language, so the button says which language they are in
+                    notes += f'<a class="btn ghost small {lg}" lang="{lg}" href="{href_other}">{cross[lg]}</a>'
         mats = x.get('material') or []
         files = ''
         if mats:
@@ -505,17 +522,20 @@ def material_page():
     GROUPS = [('bg', {'en': 'Bhagavad-gītā', 'te': 'భగవద్గీత', 'hi': 'भगवद्गीता'}),
               ('sb', {'en': 'Śrīmad-Bhāgavatam', 'te': 'శ్రీమద్భాగవతం', 'hi': 'श्रीमद्भागवतम्'}),
               ('acarya', {'en': 'Works of the Gosvāmīs and ācāryas', 'te': 'గోస్వాముల, ఆచార్యుల గ్రంథాలు', 'hi': 'गोस्वामियों और आचार्यों के ग्रंथ'})]
-    groups = ''
+    groups = jump = ''
     for key, label in GROUPS:
         g = [m for m in mats if m.get('group', 'acarya') == key]
         if not g: continue
         gl = sorted({lg for m in g for f in m.get('files', []) for lg in flangs(f)})
-        groups += (f'<section class="mgroup {" ".join("has-" + lg for lg in gl)}"><h2 class="sect">{L3(label)}</h2>'
+        jump += f'<a class="{" ".join("has-" + lg for lg in gl)}" href="#g-{key}">{L3(label)}</a>'
+        groups += (f'<section class="mgroup {" ".join("has-" + lg for lg in gl)}" id="g-{key}"><h2 class="sect">{L3(label)}</h2>'
                    f'<div class="mgrid">{"".join(card(m) for m in g)}</div></section>')
     body = f"""<p class="eyebrow big">{L3({'en': 'STUDY MATERIAL', 'te': 'అధ్యయన సామగ్రి', 'hi': 'अध्ययन सामग्री'})}</p>
 <h1 class="page-title">{L3({'en': 'Study material', 'te': 'అధ్యయన సామగ్రి', 'hi': 'अध्ययन सामग्री'})}</h1>
 <p class="subtitle">{L3({'en': 'Books and notes from the classes of HG Venu Gopal Prabhuji, free to read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల పుస్తకాలు, నోట్స్ – ఉచితంగా చదవండి, డౌన్‌లోడ్ చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं की पुस्तकें और नोट्स – निःशुल्क पढ़ें और डाउनलोड करें'})}</p>
+{L3(TEACH, 'p', 'teach')}
 {empty}
+<nav class="mjump" aria-label="Sections">{jump}</nav>
 {groups}"""
     return shell('Study material', 'Books and notes from the classes of HG Venu Gopal Prabhuji', body, root='.', wide=True, has_hi=True)
 
@@ -597,7 +617,8 @@ def videos_page():
     body = f"""<p class="eyebrow big">{L3({'en': 'VIDEOS', 'te': 'వీడియోలు', 'hi': 'वीडियो'})}</p>
 <h1 class="page-title">{L3({'en': 'Class recordings', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा रिकॉर्डिंग'})}</h1>
 <p class="subtitle">{L3({'en': 'Courses by HG Venu Gopal Prabhuji on YouTube', 'te': 'HG Venu Gopal Prabhuji కోర్సులు – యూట్యూబ్‌లో', 'hi': 'HG Venu Gopal Prabhuji के पाठ्यक्रम – यूट्यूब पर'})}</p>
-<div class="cbtns"><a class="btn solid" href="{k['youtube']}" target="_blank" rel="noopener">▶ {L3({'en': 'Golok Vani YouTube channel', 'te': 'గోలోక్ వాణి యూట్యూబ్ చానెల్', 'hi': 'गोलोक वाणी यूट्यूब चैनल'})}</a>{(chr(60) + 'a class="btn ghost" href="' + k["youtube_second"]["url"] + '" target="_blank" rel="noopener">▶ ' + esc(k["youtube_second"]["name"]) + '</a>') if k.get("youtube_second") else ""}</div>{L3(YT2_DESC, "p", "ytsecond") if k.get("youtube_second") else ""}
+<div class="cbtns"><a class="btn solid" href="{k['youtube']}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube-white.png" alt="" width="26" height="18"> {L3({'en': 'Golok Vani YouTube channel', 'te': 'గోలోక్ వాణి యూట్యూబ్ చానెల్', 'hi': 'गोलोक वाणी यूट्यूब चैनल'})}</a>{(chr(60) + 'a class="btn ghost" href="' + k["youtube_second"]["url"] + '" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> ' + esc(k["youtube_second"]["name"]) + '</a>') if k.get("youtube_second") else ""}</div>{L3(YT2_DESC, "p", "ytsecond") if k.get("youtube_second") else ""}
+<p class="vnote">{L3({'en': 'Notes are shared topic-wise and may be from another batch of the same course.', 'te': 'నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి; అవి అదే కోర్సు యొక్క వేరే బ్యాచ్ నుండి కావచ్చు.', 'hi': 'नोट्स विषय के अनुसार दिए गए हैं और उसी पाठ्यक्रम के किसी अन्य बैच से हो सकते हैं।'})}</p>
 {youtube_list(load_videos() or c.get('youtube_courses', []))}
 <div style="height:40px"></div>"""
     return shell('Class recordings', 'Courses by HG Venu Gopal Prabhuji on YouTube', body, root='.', wide=True, has_hi=True)
@@ -619,6 +640,9 @@ def courses_page():
 </div>"""
     return shell('Courses', 'Courses by HG Venu Gopal Prabhuji, with class notes and translated texts', body, root='.', has_hi=True)
 
+TEACH = {'en': "What we learn here is meant to be shared. Let's study well and help others learn too.",
+         'te': 'ఇక్కడ మనం నేర్చుకునేది అందరితో పంచుకోవడానికే. బాగా అధ్యయనం చేద్దాం, ఇతరులు నేర్చుకోవడానికీ సహాయపడదాం.',
+         'hi': 'यहाँ हम जो सीखते हैं, वह बाँटने के लिए है। आइए अच्छी तरह अध्ययन करें और दूसरों को भी सीखने में मदद करें।'}
 YT2_DESC = {'en': 'Our secondary channel: shorts and other content from the main channel, shared for wider reach.', 'te': 'మా అనుబంధ ఛానల్: ప్రధాన ఛానల్‌లోని షార్ట్స్, ఇతర వీడియోలు – మరింత మందికి చేరేందుకు.', 'hi': 'हमारा सहायक चैनल: मुख्य चैनल की शॉर्ट्स और अन्य सामग्री – अधिक लोगों तक पहुँचाने के लिए।'}
 
 def channel_tiles():
@@ -672,11 +696,33 @@ def home_page():
 <div class="orn" aria-hidden="true"><span></span>◆<span></span></div>
 <h2 class="sect">{L3({'en': 'Stay connected', 'te': 'మాతో కలిసి ఉండండి', 'hi': 'जुड़े रहें'})}</h2>
 {channel_tiles()}
+<p class="morelink"><a href="connect.html#contact">{L3({'en': 'Questions? Contact us →', 'te': 'సందేహాలా? మమ్మల్ని సంప్రదించండి →', 'hi': 'कोई प्रश्न? हमसे संपर्क करें →'})}</a></p>
+{L3(TEACH, 'p', 'teach')}
 {L3({'en': 'May the mercy of Śrī Śrī Rādhā-Kṛṣṇa always be upon you.', 'te': 'శ్రీ శ్రీ రాధాకృష్ణుల కృప మీపై ఎల్లప్పుడూ ఉండాలి.', 'hi': 'श्री श्री राधा-कृष्ण की कृपा आप पर सदा बनी रहे।'}, 'p', 'blessing')}"""
     T = 'Golok Vani · HG Venu Gopal Prabhuji'
     return (shell('Home', 'The teachings of our ācāryas, as presented by HG Venu Gopal Prabhuji', body, root='.', wide=True, has_hi=True)
             .replace('<title>Home · Golok Vani</title>', f'<title>{T}</title>')
             .replace('<meta property="og:title" content="Home · Golok Vani">', f'<meta property="og:title" content="{T}">'))
+
+def fmt_phone(n):
+    """919264914467 -> +91 92649 14467"""
+    return f'+{n[:2]} {n[2:7]} {n[7:]}' if len(n) == 12 and n.startswith('91') else '+' + n
+
+def contact_section(k):
+    """Contact us: WhatsApp chat buttons (pre-filled first line) and the email, from content/site/links.json."""
+    cs = k.get('contacts') or []
+    if not cs and not k.get('email'): return ''
+    import urllib.parse
+    msg = urllib.parse.quote('Hare Krishna! (via golokvani.com) ')
+    wa = L3({'en': 'Message on WhatsApp', 'te': 'వాట్సాప్‌లో సందేశం పంపండి', 'hi': 'व्हाट्सऐप पर संदेश भेजें'})
+    cards = ''.join(f'<div class="contact"><p class="cname">{esc(c["name"])}</p>{L3(c["role"], "p", "crole")}'
+                    f'<p class="cphone">{fmt_phone(c["whatsapp"])}</p>'
+                    f'<a class="btn ghost small" href="https://wa.me/{c["whatsapp"]}?text={msg}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/whatsapp.svg" alt="" width="18" height="18"> WhatsApp</a></div>' for c in cs)
+    mail = (f'<div class="contact"><p class="cname">{L3({"en": "Email", "te": "ఈమెయిల్", "hi": "ईमेल"})}</p><p class="crole">IDVM-India</p>'
+            f'<a class="btn ghost small" href="mailto:{k["email"]}"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> {k["email"]}</a></div>') if k.get('email') else ''
+    return (f'<h2 class="sect" id="contact">{L3({"en": "Contact us", "te": "మమ్మల్ని సంప్రదించండి", "hi": "हमसे संपर्क करें"})}</h2>'
+            f'<p class="sect-note">{L3({"en": "For course enquiries and questions, please message us on WhatsApp. Calls may not always be answered.", "te": "కోర్సు వివరాలు, సందేహాల కోసం దయచేసి వాట్సాప్‌లో సందేశం పంపండి. కాల్స్‌కు ఎల్లప్పుడూ సమాధానం ఇవ్వలేకపోవచ్చు.", "hi": "पाठ्यक्रम की जानकारी और प्रश्नों के लिए कृपया व्हाट्सऐप पर संदेश भेजें। कॉल का उत्तर हमेशा संभव न हो।"})}</p>'
+            f'<div class="contacts">{cards}{mail}</div>')
 
 def connect_page():
     k = json.load(open('content/site/links.json', encoding='utf-8'))
@@ -688,7 +734,9 @@ def connect_page():
     body = f"""<p class="eyebrow big">{L3({'en': 'CONNECT', 'te': 'సంప్రదించండి', 'hi': 'जुड़ें'})}</p>
 <h1 class="page-title">{L3({'en': 'Stay connected', 'te': 'మాతో కలిసి ఉండండి', 'hi': 'जुड़े रहें'})}</h1>
 <p class="subtitle">{L3({'en': 'New classes, course announcements and articles are shared first on our WhatsApp channels. Join the one in your language.', 'te': 'కొత్త తరగతులు, కోర్సు ప్రకటనలు, వ్యాసాలు ముందుగా మా వాట్సాప్ చానెళ్లలో వస్తాయి. మీ భాషలోని చానెల్‌లో చేరండి.', 'hi': 'नई कक्षाएँ, पाठ्यक्रम की घोषणाएँ और लेख सबसे पहले हमारे व्हाट्सऐप चैनलों पर आते हैं। अपनी भाषा का चैनल जॉइन करें।'})}</p>
+<h2 class="sect">{L3({'en': 'Watch and follow', 'te': 'చూడండి, అనుసరించండి', 'hi': 'देखें और फ़ॉलो करें'})}</h2>
 {channel_tiles()}
+{contact_section(k)}
 {fb}"""
     return shell('Connect', 'YouTube and WhatsApp channels of Golok Vani', body, root='.', has_hi=True)
 

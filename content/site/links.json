@@ -1,5 +1,5 @@
 {
- "_help": "Channel links and the feedback form. Leave feedback_form empty to hide the feedback button. youtube_second: the secondary YouTube channel (shorts and other content from the main channel); remove it to hide.",
+ "_help": "Channel links and the feedback form. Leave feedback_form empty to hide the feedback button. youtube_second: the secondary YouTube channel (shorts and other content from the main channel); remove it to hide. contacts: WhatsApp contacts on the Connect page (number with country code, no +). email: shown on the Connect page.",
  "youtube": "https://www.youtube.com/@golokvani1159",
  "youtube_second": {
   "name": "Golok Vani Spiritual Reality",
@@ -11,5 +11,26 @@
   "te": "https://whatsapp.com/channel/0029VbDItZp4SpkPp2tLfX19",
   "hi": "https://whatsapp.com/channel/0029VbDY4Yq3GJOrSwh6C302"
  },
- "feedback_form": ""
+ "feedback_form": "",
+ "contacts": [
+  {
+   "name": "Adhoksaja Das",
+   "role": {
+    "en": "Secretary, IDVM-India",
+    "te": "కార్యదర్శి, IDVM-India",
+    "hi": "सचिव, IDVM-India"
+   },
+   "whatsapp": "919264914467"
+  },
+  {
+   "name": "Arcanabhakti Devi Dasi",
+   "role": {
+    "en": "Course enquiries and coordination",
+    "te": "కోర్సు వివరాలు, సమన్వయం",
+    "hi": "पाठ्यक्रम संबंधी जानकारी और समन्वय"
+   },
+   "whatsapp": "919933664942"
+  }
+ ],
+ "email": "idvmindiacourses@gmail.com"
 }
