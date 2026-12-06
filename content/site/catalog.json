@@ -55,12 +55,12 @@
    "offered_by": {
     "en": "Offered by ISKCON Daiva Varṇāśrama Ministry – India",
     "te": "నిర్వహణ: ఇస్కాన్ దైవ వర్ణాశ్రమ మినిస్ట్రీ – ఇండియా",
-    "hi": "प्रस्तुति: इस्कॉन दैव वर्णाश्रम मंत्रालय – भारत"
+    "hi": "प्रस्तुति: ISKCON Daiva Varnasrama Ministry – India"
    },
    "certificate": {
     "en": "Certificates were awarded to participants on completing the course.",
     "te": "కోర్సు పూర్తి చేసిన వారికి సర్టిఫికెట్లు అందజేయబడ్డాయి.",
-    "hi": "पाठ्यक्रम पूरा करने वाले प्रतिभागियों को प्रमाणपत्र दिए गए।"
+    "hi": "course पूरा करने वाले प्रतिभागियों को प्रमाणपत्र दिए गए।"
    }
   },
   {
@@ -100,7 +100,7 @@
    "offered_by": {
     "en": "Offered by ISKCON Daiva Varṇāśrama Ministry – India",
     "te": "నిర్వహణ: ఇస్కాన్ దైవ వర్ణాశ్రమ మినిస్ట్రీ – ఇండియా",
-    "hi": "प्रस्तुति: इस्कॉन दैव वर्णाश्रम मंत्रालय – भारत"
+    "hi": "प्रस्तुति: ISKCON Daiva Varnasrama Ministry – India"
    }
   },
   {
@@ -140,7 +140,7 @@
    "offered_by": {
     "en": "Offered by ISKCON Daiva Varṇāśrama Ministry – India",
     "te": "నిర్వహణ: ఇస్కాన్ దైవ వర్ణాశ్రమ మినిస్ట్రీ – ఇండియా",
-    "hi": "प्रस्तुति: इस्कॉन दैव वर्णाश्रम मंत्रालय – भारत"
+    "hi": "प्रस्तुति: ISKCON Daiva Varnasrama Ministry – India"
    }
   }
  ],
@@ -1348,13 +1348,13 @@
    },
    "subtitle": {
     "en": "Online course · November 2026",
-    "te": "ఆన్‌లైన్ కోర్సు · నవంబర్ 2026",
-    "hi": "ऑनलाइन पाठ्यक्रम · नवंबर 2026"
+    "te": "Online కోర్సు · నవంబర్ 2026",
+    "hi": "Online course · नवंबर 2026"
    },
    "source": {
     "en": "The text, class notes of all 17 days, Q&A with glossary, and presentations",
-    "te": "మూల గ్రంథం, 17 రోజుల తరగతి నోట్స్, ప్రశ్నోత్తరాలు, పదకోశం, ప్రజెంటేషన్లు",
-    "hi": "मूल ग्रंथ, सभी 17 दिनों के कक्षा नोट्स, प्रश्नोत्तर व शब्दावली, और प्रस्तुतियाँ"
+    "te": "మూల గ్రంథం, 17 రోజుల తరగతి నోట్స్, Q&A, glossary, ప్రజెంటేషన్లు",
+    "hi": "मूल ग्रंथ, सभी 17 दिनों के कक्षा नोट्स, Q&A और glossary, और प्रस्तुतियाँ"
    },
    "playlist": "https://youtube.com/playlist?list=PLEUhySrnL3E0",
    "page": "brs/index.html#notes",
@@ -1380,7 +1380,7 @@
     {
      "title": {
       "en": "Questions & answers, and glossary",
-      "te": "ప్రశ్నోత్తరాలు, పదకోశం"
+      "te": "Q&A, glossary"
      },
      "href": "brs/files/qa-glossary-te.pdf",
      "language": "te",

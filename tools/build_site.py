@@ -60,7 +60,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{root}/index.html"><span class="dot"></span>Golok Vani</a>
-    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">पाठ्यक्रम</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">సామగ్రి</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">सामग्री</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">परिचय</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
+    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">Home</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">Home</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">Courses</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">Material</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">Material</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">About</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
     <div class="tools">
       <a class="icon" href="{root}/help.html" aria-label="How to use this site" title="How to use this site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.4-2.7 4.1"/><circle cx="12" cy="17.6" r=".6" fill="currentColor"/></svg></a>
       <a class="icon" href="{root}/search.html" aria-label="Search" title="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
@@ -87,7 +87,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
     <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span>Courses offered by ISKCON Daiva Varṇāśrama Ministry – India</span></p>
     <img class="idvm" src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="72">
   </div>
-  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">पाठ्यक्रम</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">సామగ్రి</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">सामग्री</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">परिचय</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a></nav></div>
+  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">Courses</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">Material</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">Material</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">About</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a></nav></div>
 </div></footer>
 <script src="{root}/assets/site.js"></script>
 </body>
@@ -165,7 +165,7 @@ def notes_toc(frag):
     return ''.join(f'<li><a href="#{sid}">{html.escape(re.sub(r"<[^>]+>", "", t).strip())}</a></li>' for sid, t in items)
 
 READW = {'te': 'చదవండి', 'en': 'Read', 'hi': 'पढ़ें'}
-DLW = {'te': 'డౌన్‌లోడ్', 'en': 'Download', 'hi': 'डाउनलोड'}
+DLW = {'te': 'Download', 'en': 'Download', 'hi': 'Download'}
 
 def read_dl(href, title, read_label, cls='btn ghost', lg=None, small=False, frag=''):
     """Two buttons for one PDF: Read (opens it in the site's own reader, view.html) and Download."""
@@ -222,7 +222,7 @@ def notes_day_page(book, d, n_days, verses_by_id, playlist, mat, course):
 def downloads(course, root, n=0):
     """Class-notes downloads: complete notes, Q&A, quizzes, presentations. (The text PDF sits in The text column.)"""
     rows = (pdf_buttons(course.get('notes_complete', {}), root, f'పూర్తి తరగతి నోట్స్ · 1–{n} రోజులు', f'Complete class notes · Days 1–{n}', icon='📘')
-            + pdf_buttons(course.get('qa', {}), root, 'ప్రశ్నోత్తరాలు, పదకోశం', 'Questions & answers, and glossary', icon='💬'))
+            + pdf_buttons(course.get('qa', {}), root, 'Q&A, glossary', 'Questions & answers, and glossary', icon='💬'))
     q = course.get('quizzes', {})
     if q:
         # quizzes first, answers only for revision: the answer book sits behind one extra tap
@@ -232,14 +232,14 @@ def downloads(course, root, n=0):
         rows += f'''<div class="matrow quizrow"><p class="matlabel">{tl("క్విజ్‌లు", "Quizzes")}</p>
 <p class="quizhint">{tl("దయచేసి ముందుగా క్విజ్‌లు ప్రయత్నించండి. ప్రతి తరగతి క్విజ్ ఆ రోజు తరగతి నోట్స్ పేజీలో, నోట్స్, వీడియోతో పాటు ఉంటుంది (1–17 రోజులు).", "Please attempt the quizzes first. Each class has its quiz on that day's class notes page, along with the notes and the video (Days 1–17).")}</p>
 <div class="matbtns"><a class="btn solid" href="{notes_dir}/day-1.html">{tl("1వ రోజు క్విజ్‌తో ప్రారంభించండి", "Start with the Day 1 quiz")} →</a><a class="btn ghost" href="{'#notes' if root == 'files' else 'index.html'}">{tl("అన్ని తరగతి రోజులు", "All class days")}</a></div>
-<details class="quizans"><summary>{tl("క్విజ్‌లు ప్రయత్నించాను – పునశ్చరణ కోసం జవాబులు చూపించు", "I have attempted the quizzes – show answers for revision")}</summary>
-<p class="quizhint">{tl("అన్ని రోజుల ప్రశ్నలు, జవాబులు, వివరణలు – పునశ్చరణ కోసం మాత్రమే.", "Questions, answers and explanations of all days – only for revision.")}</p>
+<details class="quizans"><summary>{tl("క్విజ్‌లు ప్రయత్నించాను – revision కోసం జవాబులు చూపించు", "I have attempted the quizzes – show answers for revision")}</summary>
+<p class="quizhint">{tl("అన్ని రోజుల ప్రశ్నలు, జవాబులు, వివరణలు – revision కోసం మాత్రమే.", "Questions, answers and explanations of all days – only for revision.")}</p>
 <div class="matbtns">{btns}</div></details></div>'''
     pres = course.get('presentations', [])
     if pres:
         rows += f'<p class="dlsub">{tl("ప్రజెంటేషన్లు", "Presentations")}</p>' + ''.join(
             pdf_buttons(p['files'], root, p['title'].get('te') or p['title']['en'], p['title']['en'], icon='🖥️') for p in pres)
-    return f'<section class="downloads"><h3>{tl("చదవండి లేదా డౌన్‌లోడ్ చేసుకోండి (PDF)", "Read or download (PDF)")}</h3>{rows}</section>'
+    return f'<section class="downloads"><h3>{tl("చదవండి లేదా Download చేసుకోండి (PDF)", "Read or download (PDF)")}</h3>{rows}</section>'
 
 def notes_index(book, days, course):
     b = BOOKS[book]
@@ -293,7 +293,7 @@ def welcome_block(book):
 def book_index(book, laharis, course=None, ndays=None):
     b = BOOKS[book]
     tf = (course or {}).get('text', {})
-    text_pdf = (f'<div class="textpdf"><p class="quizhint">{tl("క్రింది లహరులను ఆన్‌లైన్‌లో చదవండి, లేదా పూర్తి గ్రంథాన్ని PDFగా చదవండి / డౌన్‌లోడ్ చేసుకోండి.", "Read online below, or read or download the whole text as a PDF.")}</p>'
+    text_pdf = (f'<div class="textpdf"><p class="quizhint">{tl("క్రింది లహరులను Onlineలో చదవండి, లేదా పూర్తి గ్రంథాన్ని PDFగా చదవండి / Download చేసుకోండి.", "Read online below, or read or download the whole text as a PDF.")}</p>'
                 + ''.join(read_dl(f'files/{tf[lg]}', t, f'📖 {w}', lg=lg)
                           for lg, w, t in (('te', 'పూర్తి గ్రంథం (PDF)', 'పూర్తి గ్రంథం'), ('en', 'Full text (PDF)', 'Full text')) if tf.get(lg)) + '</div>') if tf else ''
     cards = ''.join(f'''<a class="lcard" href="lahari-{L['n']}.html"><span class="small">{tl(f"{L['n']}వ లహరి", f"Laharī {L['n']}")} · {L['first']} – {L['last']}</span>
@@ -339,7 +339,7 @@ def L3(d, tag='span', cls=''):
     return ''.join(out)
 
 LANG_NAMES = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी'}
-STATUS = {'public': {'en': 'Completed', 'te': 'పూర్తయింది', 'hi': 'पूर्ण'},
+STATUS = {'public': {'en': 'Completed', 'te': 'పూర్తయింది', 'hi': 'Completed'},
           'upcoming': {'en': 'Coming soon', 'te': 'త్వరలో', 'hi': 'जल्द ही'}}
 
 def course_card(x, root="."):
@@ -360,8 +360,8 @@ def course_card(x, root="."):
   {L3(x['offered_by'], 'p', 'coffered') if has('offered_by') else ''}
 </article>"""
 
-YT_STATUS = {'completed': {'en': 'Completed', 'te': 'పూర్తయింది', 'hi': 'पूर्ण'},
-             'ongoing': {'en': 'Ongoing', 'te': 'కొనసాగుతోంది', 'hi': 'जारी'}}
+YT_STATUS = {'completed': {'en': 'Completed', 'te': 'పూర్తయింది', 'hi': 'Completed'},
+             'ongoing': {'en': 'Ongoing', 'te': 'కొనసాగుతోంది', 'hi': 'Ongoing'}}
 
 def load_videos():
     """content/site/videos.csv – one row per playlist (edit in Google Sheets / Excel).
@@ -394,7 +394,7 @@ def load_videos():
             f = f.strip()
             if f:
                 m = re.search(r'-(te|en|hi)\.pdf$', f)
-                e['material'].append({'title': {'en': 'Study material (PDF)', 'te': 'అధ్యయన సామగ్రి (PDF)', 'hi': 'अध्ययन सामग्री (PDF)'},
+                e['material'].append({'title': {'en': 'Study material (PDF)', 'te': 'Study material (PDF)', 'hi': 'study material (PDF)'},
                                       'file': f, 'language': m.group(1) if m else None})
         mm = re.match(r'^\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{4})', r.get('month') or '')
         if mm:
@@ -452,7 +452,7 @@ def youtube_list(items):
                 else:   # deliberate exception: no notes in this tab's language, so the button says which language they are in
                     notes += f'<a class="btn ghost small {lg}" lang="{lg}" href="{href_other}">{cross[lg]}</a>'
         oth = x.get('others') or {}
-        OR = {'en': 'Other recordings', 'te': 'ఇతర రికార్డింగ్‌లు', 'hi': 'अन्य रिकॉर्डिंग'}
+        OR = {'en': 'Other class videos', 'te': 'ఇతర తరగతి వీడియోలు', 'hi': 'अन्य कक्षा वीडियो'}
         others = ''.join(f'<details class="others {lg}" lang="{lg}"><summary>{OR[lg]} ({len(oth[lg])})</summary>'
                          + '<ul>' + ''.join(f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(lab)}</a></li>' for lab, u in oth[lg]) + '</ul>'
                          + '</details>' for lg in langs if oth.get(lg))
@@ -463,7 +463,7 @@ def youtube_list(items):
                 lg = m.get('language')
                 cls = ' '.join('fl-' + l for l in ((lg,) if lg in ALL else ALL))
                 return f'<li class="{cls}"><a href="material/{m["file"]}" target="_blank" rel="noopener">{L3(m["title"])}</a></li>'
-            files = (f'<details class="ytmat"><summary>{L3({"en": "Material", "te": "మెటీరియల్", "hi": "सामग्री"})}</summary>'
+            files = (f'<details class="ytmat"><summary>{L3({"en": "Material", "te": "Material", "hi": "Material"})}</summary>'
                      f'<ul>{"".join(item(m) for m in mats)}</ul></details>')
         return f"""<div class="ytrow {" ".join("has-" + lg for lg in langs)}">
   <div class="ytmain"><span class="yttitle">{L3(x['title'])}{f' <span class="ongoing-tag">{L3(YT_STATUS["ongoing"])}</span>' if x.get('status') == 'ongoing' else ''}</span>{roman_sub(x['title'])}{''.join(f'<span class="ytmeta {lg}" lang="{lg}">{MONTHS[lg][x["dates"][lg][1] - 1] + " " if x["dates"][lg][1] else ""}{x["dates"][lg][0]}</span>' for lg in langs if (x.get('dates') or {}).get(lg))}{files}{others}</div>
@@ -483,8 +483,8 @@ def youtube_list(items):
                 f'<div class="ytlist">{"".join(row(x) for x in group)}</div></div>')
     present = {lg for x in items for lg in ALL if (x.get('playlists') or {}).get(lg)}
     names = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी'}
-    EMPTY = {'te': 'తెలుగులో తరగతి వీడియోలు త్వరలో ఇక్కడ చేర్చబడతాయి.', 'en': 'Class recordings in English will be listed here soon.',
-             'hi': 'हिन्दी में कक्षा रिकॉर्डिंग जल्द ही यहाँ जोड़ी जाएँगी।'}
+    EMPTY = {'te': 'తెలుగులో తరగతి వీడియోలు త్వరలో ఇక్కడ చేర్చబడతాయి.', 'en': 'Class videos in English will be listed here soon.',
+             'hi': 'हिन्दी में कक्षा वीडियो जल्द ही यहाँ जोड़े जाएँगे।'}
     for lg in ALL:
         if lg not in present:
             others = ''.join(f'<a class="btn ghost small" href="#" data-set-lang="{o}">{names[o]}</a>' for o in ALL if o in present)
@@ -496,7 +496,7 @@ def material_page():
     c = json.load(open('content/site/catalog.json', encoding='utf-8'))
     ALL = ('te', 'en', 'hi')
     flangs = lambda f: (f['language'],) if f.get('language') in ALL else ALL
-    dl = L3({'en': 'Download', 'te': 'డౌన్‌లోడ్', 'hi': 'डाउनलोड'})
+    dl = L3({'en': 'Download', 'te': 'Download', 'hi': 'Download'})
     def pg(f): return f' · {f["pages"]} {L3({"en": "pages", "te": "పేజీలు", "hi": "पृष्ठ"})}' if f.get('pages') else ''
     def url(f): return f.get('href') or f'material/{f["file"]}'
     def card(m):
@@ -506,7 +506,7 @@ def material_page():
         rel = (f'<a class="btn ghost small" href="{m["playlist"]}" target="_blank" rel="noopener">▶ {L3({"en": "Related classes", "te": "సంబంధిత తరగతులు", "hi": "संबंधित कक्षाएँ"})}</a>'
                if m.get('playlist') else '')
         if m.get('page'):
-            rel = f'<a class="btn ghost small" href="{m["page"]}">{L3({"en": "Course page", "te": "కోర్సు పేజీ", "hi": "पाठ्यक्रम पृष्ठ"})}</a>' + rel
+            rel = f'<a class="btn ghost small" href="{m["page"]}">{L3({"en": "Course page", "te": "కోర్సు పేజీ", "hi": "course पृष्ठ"})}</a>' + rel
         one_per_lang = len(files) > 1 and len({f.get('language') for f in files}) == len(files)
         if len(files) == 1 or one_per_lang:
             # one book, possibly in several languages: each tab shows its own download button
@@ -534,12 +534,13 @@ def material_page():
 </article>"""
     mats = c.get('material', [])
     present = {lg for m in mats for f in m.get('files', []) for lg in flangs(f)}
-    EMPTY = {'te': 'తెలుగులో అధ్యయన సామగ్రి త్వరలో వస్తుంది. ప్రస్తుతం ఇంగ్లీష్‌లో అందుబాటులో ఉంది.',
-             'hi': 'हिन्दी में अध्ययन सामग्री जल्द ही आएगी। अभी यह अंग्रेज़ी में उपलब्ध है।',
-             'en': 'Study material in English is coming soon.'}
-    empty = ''.join(f'<div class="mempty {lg}" lang="{lg}"><p>{EMPTY[lg]}</p>'
-                    + ('<a class="btn solid small" href="#" data-set-lang="en">English</a>' if lg != 'en' and 'en' in present else '')
-                    + '</div>' for lg in ALL if lg not in present)
+    EMPTY = {'te': 'తెలుగులో Study material త్వరలో వస్తుంది. ప్రస్తుతం ఇది ఈ భాషల్లో అందుబాటులో ఉంది:',
+             'hi': 'हिन्दी में study material जल्द ही आएगा। तब तक यह इन भाषाओं में उपलब्ध है:',
+             'en': 'Study material in English is coming soon. Meanwhile it is available in:'}
+    NAMES = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी'}
+    empty = ''.join(f'<div class="mempty {lg}" lang="{lg}"><p>{EMPTY[lg]}</p><div class="cbtns">'
+                    + ''.join(f'<a class="btn solid small" href="#" data-set-lang="{o}">{NAMES[o]}</a>' for o in ALL if o in present and o != lg)
+                    + '</div></div>' for lg in ALL if lg not in present)
     GROUPS = [('bg', {'en': 'Bhagavad-gītā', 'te': 'భగవద్గీత', 'hi': 'भगवद्गीता'}),
               ('sb', {'en': 'Śrīmad-Bhāgavatam', 'te': 'శ్రీమద్భాగవతం', 'hi': 'श्रीमद्भागवतम्'}),
               ('acarya', {'en': 'Works of the Gosvāmīs and ācāryas', 'te': 'గోస్వాముల, ఆచార్యుల గ్రంథాలు', 'hi': 'गोस्वामियों और आचार्यों के ग्रंथ'})]
@@ -551,9 +552,9 @@ def material_page():
         jump += f'<a class="{" ".join("has-" + lg for lg in gl)}" href="#g-{key}">{L3(label)}</a>'
         groups += (f'<section class="mgroup {" ".join("has-" + lg for lg in gl)}" id="g-{key}"><h2 class="sect">{L3(label)}</h2>'
                    f'<div class="mgrid">{"".join(card(m) for m in g)}</div></section>')
-    body = f"""<p class="eyebrow big">{L3({'en': 'STUDY MATERIAL', 'te': 'అధ్యయన సామగ్రి', 'hi': 'अध्ययन सामग्री'})}</p>
-<h1 class="page-title">{L3({'en': 'Study material', 'te': 'అధ్యయన సామగ్రి', 'hi': 'अध्ययन सामग्री'})}</h1>
-<p class="subtitle">{L3({'en': 'Books and notes from the classes of HG Venu Gopal Prabhuji, free to read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల పుస్తకాలు, నోట్స్ – ఉచితంగా చదవండి, డౌన్‌లోడ్ చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं की पुस्तकें और नोट्स – निःशुल्क पढ़ें और डाउनलोड करें'})}</p>
+    body = f"""<p class="eyebrow big">{L3({'en': 'STUDY MATERIAL', 'te': 'Study material', 'hi': 'Study material'})}</p>
+<h1 class="page-title">{L3({'en': 'Study material', 'te': 'Study material', 'hi': 'Study material'})}</h1>
+<p class="subtitle">{L3({'en': 'Books and notes from the classes of HG Venu Gopal Prabhuji, free to read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల పుస్తకాలు, నోట్స్ – ఉచితంగా చదవండి, Download చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं की पुस्तकें और नोट्स – मुफ़्त पढ़ें और Download करें'})}</p>
 {L3(TEACH, 'p', 'teach')}
 {empty}
 <nav class="mjump" aria-label="Sections">{jump}</nav>
@@ -614,7 +615,7 @@ def posts_pages(out_root):
         secs += f'<h2 class="sect">{L3(sec["title"])}</h2><div class="postgrid">{items}</div>'
     body = f"""<p class="eyebrow big">{L3({'en': 'POSTS', 'te': 'పోస్ట్‌లు', 'hi': 'पोस्ट'})}</p>
 <h1 class="page-title">{L3({'en': 'Posts', 'te': 'పోస్ట్‌లు', 'hi': 'पोस्ट'})}</h1>
-<p class="subtitle">{L3({'en': 'From the Golok Vani WhatsApp channels', 'te': 'గోలోక్ వాణి వాట్సాప్ చానెళ్ల నుండి', 'hi': 'गोलोक वाणी व्हाट्सऐप चैनलों से'})}</p>
+<p class="subtitle">{L3({'en': 'From the Golok Vani WhatsApp channels', 'te': 'గోలోక్ వాణి WhatsApp చానెళ్ల నుండి', 'hi': 'गोलोक वाणी WhatsApp channels से'})}</p>
 {secs}"""
     open(os.path.join(out_root, 'posts.html'), 'w', encoding='utf-8').write(
         shell('Posts', 'Posts from the Golok Vani WhatsApp channels', body, root='.', wide=True, has_hi=True))
@@ -636,35 +637,35 @@ def videos_page():
     c = json.load(open('content/site/catalog.json', encoding='utf-8'))
     k = json.load(open('content/site/links.json', encoding='utf-8'))
     body = f"""<p class="eyebrow big">{L3({'en': 'VIDEOS', 'te': 'వీడియోలు', 'hi': 'वीडियो'})}</p>
-<h1 class="page-title">{L3({'en': 'Class recordings', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा रिकॉर्डिंग'})}</h1>
-<p class="subtitle">{L3({'en': 'Courses by HG Venu Gopal Prabhuji on YouTube', 'te': 'HG Venu Gopal Prabhuji కోర్సులు – యూట్యూబ్‌లో', 'hi': 'HG Venu Gopal Prabhuji के पाठ्यक्रम – यूट्यूब पर'})}</p>
-<div class="cbtns"><a class="btn solid" href="{k['youtube']}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube-white.png" alt="" width="26" height="18"> {L3({'en': 'Golok Vani YouTube channel', 'te': 'గోలోక్ వాణి యూట్యూబ్ చానెల్', 'hi': 'गोलोक वाणी यूट्यूब चैनल'})}</a>{(chr(60) + 'a class="btn ghost" href="' + k["youtube_second"]["url"] + '" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> ' + esc(k["youtube_second"]["name"]) + '</a>') if k.get("youtube_second") else ""}</div>{L3(YT2_DESC, "p", "ytsecond") if k.get("youtube_second") else ""}
-<p class="vnote">{L3({'en': 'Notes are shared topic-wise and may be from another batch of the same course.', 'te': 'నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి; అవి అదే కోర్సు యొక్క వేరే బ్యాచ్ నుండి కావచ్చు.', 'hi': 'नोट्स विषय के अनुसार दिए गए हैं और उसी पाठ्यक्रम के किसी अन्य बैच से हो सकते हैं।'})}</p>
+<h1 class="page-title">{L3({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'})}</h1>
+<p class="subtitle">{L3({'en': 'Courses by HG Venu Gopal Prabhuji on YouTube', 'te': 'HG Venu Gopal Prabhuji కోర్సులు – YouTubeలో', 'hi': 'HG Venu Gopal Prabhuji के courses – YouTube पर'})}</p>
+<div class="cbtns"><a class="btn solid" href="{k['youtube']}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube-white.png" alt="" width="26" height="18"> {L3({'en': 'Golok Vani YouTube channel', 'te': 'గోలోక్ వాణి YouTube channel', 'hi': 'गोलोक वाणी YouTube channel'})}</a>{(chr(60) + 'a class="btn ghost" href="' + k["youtube_second"]["url"] + '" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> ' + esc(k["youtube_second"]["name"]) + '</a>') if k.get("youtube_second") else ""}</div>{L3(YT2_DESC, "p", "ytsecond") if k.get("youtube_second") else ""}
+<p class="vnote">{L3({'en': 'Notes are shared topic-wise and may be from another batch of the same course.', 'te': 'నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి; అవి అదే కోర్సు యొక్క వేరే బ్యాచ్ నుండి కావచ్చు.', 'hi': 'नोट्स विषय के अनुसार दिए गए हैं और उसी course के किसी अन्य बैच से हो सकते हैं।'})}</p>
 {youtube_list(load_videos() or c.get('youtube_courses', []))}
 <div style="height:40px"></div>"""
-    return shell('Class recordings', 'Courses by HG Venu Gopal Prabhuji on YouTube', body, root='.', wide=True, has_hi=True)
+    return shell('Class videos', 'Courses by HG Venu Gopal Prabhuji on YouTube', body, root='.', wide=True, has_hi=True)
 
 def courses_page():
     c = json.load(open('content/site/catalog.json', encoding='utf-8'))
     card = course_card
     cards = ''.join(card(x) for x in c['courses'] if x['status'] != 'hidden')
-    body = f"""<p class="eyebrow big">{L3({'te': 'కోర్సులు', 'en': 'COURSES', 'hi': 'पाठ्यक्रम'})}</p>
-<h1 class="page-title">{L3({'te': 'కోర్సులు', 'en': 'Courses', 'hi': 'पाठ्यक्रम'})}</h1>
-<p class="subtitle">{L3({'te': 'HG Venu Gopal Prabhuji తరగతులు – ప్రతి కోర్సుకు తరగతి నోట్స్, అనువదించిన మూల గ్రంథం', 'en': 'Classes by HG Venu Gopal Prabhuji – each course with its class notes and the translated text', 'hi': 'HG Venu Gopal Prabhuji की कक्षाएँ – हर पाठ्यक्रम के कक्षा नोट्स और अनूदित ग्रंथ'})}</p>
+    body = f"""<p class="eyebrow big">{L3({'te': 'కోర్సులు', 'en': 'COURSES', 'hi': 'course'})}</p>
+<h1 class="page-title">{L3({'te': 'కోర్సులు', 'en': 'Courses', 'hi': 'course'})}</h1>
+<p class="subtitle">{L3({'te': 'HG Venu Gopal Prabhuji తరగతులు – ప్రతి కోర్సుకు తరగతి నోట్స్, అనువదించిన మూల గ్రంథం', 'en': 'Classes by HG Venu Gopal Prabhuji – each course with its class notes and the translated text', 'hi': 'HG Venu Gopal Prabhuji की कक्षाएँ – हर course के कक्षा नोट्स और अनूदित ग्रंथ'})}</p>
 <div class="clist">{cards}</div>
-<h2 class="sect">{L3({'en': 'Earlier courses', 'te': 'మునుపటి కోర్సులు', 'hi': 'पिछले पाठ्यक्रम'})}</h2>
+<h2 class="sect">{L3({'en': 'Earlier courses', 'te': 'మునుపటి కోర్సులు', 'hi': 'पिछले courses'})}</h2>
 <div class="earlier">
-  {L3({'en': 'Class recordings and study material from earlier courses are available here:',
-       'te': 'మునుపటి కోర్సుల తరగతి వీడియోలు, అధ్యయన సామగ్రి ఇక్కడ అందుబాటులో ఉన్నాయి:',
-       'hi': 'पिछले पाठ्यक्रमों की कक्षा रिकॉर्डिंग और अध्ययन सामग्री यहाँ उपलब्ध है:'}, 'p', 'earlier-text')}
-  <div class="cbtns"><a class="btn solid" href="videos.html">▶ {L3({'en': 'Class recordings', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा रिकॉर्डिंग'})}</a><a class="btn ghost" href="material.html">📚 {L3({'en': 'Study material', 'te': 'అధ్యయన సామగ్రి', 'hi': 'अध्ययन सामग्री'})}</a></div>
+  {L3({'en': 'Class videos and study material from earlier courses are available here:',
+       'te': 'మునుపటి కోర్సుల తరగతి వీడియోలు, Study material ఇక్కడ అందుబాటులో ఉన్నాయి:',
+       'hi': 'पिछले courses की कक्षा वीडियो और study material यहाँ उपलब्ध है:'}, 'p', 'earlier-text')}
+  <div class="cbtns"><a class="btn solid" href="videos.html">▶ {L3({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'})}</a><a class="btn ghost" href="material.html">📚 {L3({'en': 'Study material', 'te': 'Study material', 'hi': 'Study material'})}</a></div>
 </div>"""
     return shell('Courses', 'Courses by HG Venu Gopal Prabhuji, with class notes and translated texts', body, root='.', has_hi=True)
 
 TEACH = {'en': "What we learn here is meant to be shared. Let's study well and help others learn too.",
          'te': 'ఇక్కడ మనం నేర్చుకునేది అందరితో పంచుకోవడానికే. బాగా అధ్యయనం చేద్దాం, ఇతరులు నేర్చుకోవడానికీ సహాయపడదాం.',
          'hi': 'यहाँ हम जो सीखते हैं, वह बाँटने के लिए है। आइए अच्छी तरह अध्ययन करें और दूसरों को भी सीखने में मदद करें।'}
-YT2_DESC = {'en': 'Our secondary channel: shorts and other content from the main channel, shared for wider reach.', 'te': 'మా అనుబంధ ఛానల్: ప్రధాన ఛానల్‌లోని షార్ట్స్, ఇతర వీడియోలు – మరింత మందికి చేరేందుకు.', 'hi': 'हमारा सहायक चैनल: मुख्य चैनल की शॉर्ट्स और अन्य सामग्री – अधिक लोगों तक पहुँचाने के लिए।'}
+YT2_DESC = {'en': 'Our secondary channel: shorts and other content from the main channel, shared for wider reach.', 'te': 'మా secondary channel – main channel లోని shorts, చిన్న videos ఇక్కడ ఉంటాయి, ఇంకా ఎక్కువ మందికి చేరాలని.', 'hi': 'हमारा secondary channel – main channel के shorts और छोटे videos यहाँ हैं, ताकि ज़्यादा लोगों तक पहुँचें।'}
 
 def channel_tiles():
     """YouTube + the reader's own WhatsApp channel as tiles; the other WhatsApp channels as a small 'also in' line."""
@@ -672,18 +673,18 @@ def channel_tiles():
     tile = lambda cls, href, name, desc, go: (f'<a class="chan {cls}" href="{href}" target="_blank" rel="noopener"><span class="cname">{name}</span>'
                                              f'<span class="cdesc">{desc}</span><span class="cgo">{go}</span></a>')
     yt = tile('yt', k['youtube'], 'YouTube · Golok Vani',
-              L3({'en': 'Full class recordings and course playlists', 'te': 'పూర్తి తరగతి వీడియోలు, కోర్సు ప్లేలిస్టులు', 'hi': 'पूरी कक्षाओं की रिकॉर्डिंग और पाठ्यक्रम प्लेलिस्ट'}),
-              L3({'en': 'Subscribe →', 'te': 'సబ్‌స్క్రైబ్ →', 'hi': 'सब्सक्राइब करें →'}))
+              L3({'en': 'Full class videos and course playlists', 'te': 'పూర్తి తరగతి వీడియోలు, కోర్సు ప్లేలిస్టులు', 'hi': 'पूरी कक्षा वीडियो और course playlists'}),
+              L3({'en': 'Subscribe →', 'te': 'Subscribe →', 'hi': 'Subscribe करें →'}))
     y2 = k.get('youtube_second')
     if y2:
-        yt += tile('yt yt2', y2['url'], f'YouTube · {esc(y2["name"])}', L3(YT2_DESC), L3({'en': 'Subscribe →', 'te': 'సబ్‌స్క్రైబ్ →', 'hi': 'सब्सक्राइब करें →'}))
+        yt += tile('yt yt2', y2['url'], f'YouTube · {esc(y2["name"])}', L3(YT2_DESC), L3({'en': 'Subscribe →', 'te': 'Subscribe →', 'hi': 'Subscribe करें →'}))
     WA = {'en': ('WhatsApp · English', 'Posts, articles and new course launches', 'Follow →'),
-          'te': ('WhatsApp · తెలుగు', 'పోస్ట్‌లు, వ్యాసాలు, కొత్త కోర్సుల ప్రకటనలు', 'ఫాలో అవ్వండి →'),
-          'hi': ('WhatsApp · हिन्दी', 'पोस्ट, लेख और नए कोर्स की घोषणाएँ', 'फ़ॉलो करें →')}
+          'te': ('WhatsApp · తెలుగు', 'పోస్ట్‌లు, వ్యాసాలు, కొత్త కోర్సుల ప్రకటనలు', 'Follow అవ్వండి →'),
+          'hi': ('WhatsApp · हिन्दी', 'पोस्ट, लेख और नए कोर्स की घोषणाएँ', 'Follow करें →')}
     own = ''.join(f'<span class="{lg} chanwrap" lang="{lg}">' + tile('wa', k['whatsapp'][lg], esc(WA[lg][0]), esc(WA[lg][1]), esc(WA[lg][2])) + '</span>'
                   for lg in ('te', 'en', 'hi'))
     names = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी'}
-    also = ''.join(f'<p class="chanalso {lg}" lang="{lg}">{ {"te": "ఇతర భాషల వాట్సాప్ చానెల్‌లు:", "en": "WhatsApp channels in other languages:", "hi": "अन्य भाषाओं के व्हाट्सऐप चैनल:"}[lg] } '
+    also = ''.join(f'<p class="chanalso {lg}" lang="{lg}">{ {"te": "ఇతర భాషల WhatsApp channelలు:", "en": "WhatsApp channels in other languages:", "hi": "अन्य भाषाओं के WhatsApp channel:"}[lg] } '
                    + ' · '.join(f'<a href="{k["whatsapp"][o]}" target="_blank" rel="noopener">WhatsApp · {names[o]}</a>' for o in ('te', 'en', 'hi') if o != lg) + '</p>'
                    for lg in ('te', 'en', 'hi'))
     return f'<div class="chans">{yt}{own}</div>{also}'
@@ -699,8 +700,8 @@ def home_page():
   <h1 class="hero-title">Golok Vani</h1>
   <p class="hero-tag">{L3({'en': 'The teachings of our ācāryas, as presented by HG Venu Gopal Prabhuji', 'te': 'మన ఆచార్యుల బోధనలు – HG Venu Gopal Prabhuji అందించిన విధంగా', 'hi': 'हमारे आचार्यों की शिक्षाएँ – HG Venu Gopal Prabhuji द्वारा प्रस्तुत'})}</p>
   {L3({'en': 'Hare Kṛṣṇa! Here you will find Prabhuji’s courses – class notes, the translated texts with the ācāryas’ commentaries, and the class videos. For new classes and articles, follow the WhatsApp channel in your language.',
-       'te': 'హరే కృష్ణ! ఇక్కడ ప్రభుజీ కోర్సులు – తరగతి నోట్స్, ఆచార్యుల వ్యాఖ్యలతో అనువదించిన మూల గ్రంథాలు, తరగతి వీడియోలు – అన్నీ లభిస్తాయి. కొత్త తరగతులు, వ్యాసాల కోసం మీ భాషలోని వాట్సాప్ చానెల్‌ను ఫాలో అవ్వండి.',
-       'hi': 'हरे कृष्ण! यहाँ प्रभुजी के पाठ्यक्रम मिलेंगे – कक्षा नोट्स, आचार्यों की टीकाओं सहित अनूदित ग्रंथ, और कक्षाओं के वीडियो। नई कक्षाओं और लेखों के लिए अपनी भाषा का व्हाट्सऐप चैनल फ़ॉलो करें।'}, 'p', 'hero-intro')}
+       'te': 'హరే కృష్ణ! ఇక్కడ ప్రభుజీ కోర్సులు – తరగతి నోట్స్, ఆచార్యుల వ్యాఖ్యలతో అనువదించిన మూల గ్రంథాలు, తరగతి వీడియోలు – అన్నీ లభిస్తాయి. కొత్త తరగతులు, వ్యాసాల కోసం మీ భాషలోని WhatsApp channelను Follow అవ్వండి.',
+       'hi': 'हरे कृष्ण! यहाँ प्रभुजी के courses मिलेंगे – कक्षा नोट्स, आचार्यों की टीकाओं सहित अनूदित ग्रंथ, और कक्षाओं के वीडियो। नई कक्षाओं और लेखों के लिए अपनी भाषा का WhatsApp channel Follow करें।'}, 'p', 'hero-intro')}
   <p class="newhere"><a href="help.html">{L3({"en": "New here? See how to use this site →", "te": "కొత్తగా వచ్చారా? ఈ సైట్‌ను ఎలా వాడాలో చూడండి →", "hi": "पहली बार आए हैं? देखें इस साइट का उपयोग कैसे करें →"})}</a></p>
 </section>
 <div class="orn" aria-hidden="true"><span></span>◆<span></span></div>
@@ -713,10 +714,10 @@ def home_page():
   </div>
 </section>
 <div class="orn" aria-hidden="true"><span></span>◆<span></span></div>
-{f'<h2 class="sect">{L3({"en": "Latest course", "te": "తాజా కోర్సు", "hi": "नवीनतम पाठ्यक्रम"})}</h2><div class="clist home">{course_card(latest)}</div>' if latest else ''}
-<p class="morelink"><a href="courses.html">{L3({'en': 'All courses →', 'te': 'అన్ని కోర్సులు →', 'hi': 'सभी पाठ्यक्रम →'})}</a></p>
+{f'<h2 class="sect">{L3({"en": "Latest course", "te": "తాజా కోర్సు", "hi": "Latest course"})}</h2><div class="clist home">{course_card(latest)}</div>' if latest else ''}
+<p class="morelink"><a href="courses.html">{L3({'en': 'All courses →', 'te': 'అన్ని కోర్సులు →', 'hi': 'सभी courses →'})}</a></p>
 <div class="orn" aria-hidden="true"><span></span>◆<span></span></div>
-<h2 class="sect">{L3({'en': 'Stay connected', 'te': 'మాతో కలిసి ఉండండి', 'hi': 'जुड़े रहें'})}</h2>
+<h2 class="sect">{L3({'en': 'Stay connected', 'te': 'మాతో Connect అవ్వండి', 'hi': 'जुड़े रहें'})}</h2>
 {channel_tiles()}
 <p class="morelink"><a href="connect.html#contact">{L3({'en': 'Questions? Contact us →', 'te': 'సందేహాలా? మమ్మల్ని సంప్రదించండి →', 'hi': 'कोई प्रश्न? हमसे संपर्क करें →'})}</a></p>
 {L3(TEACH, 'p', 'teach')}
@@ -736,7 +737,7 @@ def contact_section(k):
     if not cs and not k.get('email'): return ''
     import urllib.parse
     msg = urllib.parse.quote('Hare Krishna! (via golokvani.com) ')
-    CALL = L3({'en': 'Call', 'te': 'కాల్ చేయండి', 'hi': 'कॉल करें'})
+    CALL = L3({'en': 'Call', 'te': 'Call', 'hi': 'Call'})
     def nm(n): return L3(n) if isinstance(n, dict) else esc(n)
     WA = '<img class="ico" src="assets/icons/whatsapp.svg" alt="" width="18" height="18">'
     PH = '<svg class="ico" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>'
@@ -753,13 +754,13 @@ def contact_section(k):
                 f'<span class="cphone">{fmt_phone(c["phone"])}</span><span class="cbtns2">{btns}</span></li>')
     rows = ''.join(row(c) for c in cs)
     if k.get('email'):
-        rows += (f'<li><div class="cwho"><span class="cname">{L3({"en": "Email", "te": "ఈమెయిల్", "hi": "ईमेल"})}</span><span class="csub">IDVM-India</span></div>'
+        rows += (f'<li><div class="cwho"><span class="cname">{L3({"en": "Email", "te": "Email", "hi": "Email"})}</span><span class="csub">IDVM-India</span></div>'
                  f'<span class="cphone cmail">{k["email"]}</span><span class="cbtns2"><a class="btn ghost small" href="mailto:{k["email"]}">'
                  f'<svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> '
-                 f'{L3({"en": "Email", "te": "ఈమెయిల్", "hi": "ईमेल"})}</a></span></li>')
+                 f'{L3({"en": "Email", "te": "Email", "hi": "Email"})}</a></span></li>')
     return (f'<h2 class="sect" id="contact">{L3({"en": "Contact us", "te": "మమ్మల్ని సంప్రదించండి", "hi": "हमसे संपर्क करें"})}</h2>'
-            f'<p class="sect-note">{L3({"en": "For any questions about IDVM-India or our courses, you can reach us here.", "te": "IDVM-India లేదా మా కోర్సుల గురించి ఏవైనా సందేహాల కోసం ఇక్కడ మమ్మల్ని సంప్రదించవచ్చు.", "hi": "IDVM-India या हमारे पाठ्यक्रमों के बारे में किसी भी प्रश्न के लिए आप यहाँ हमसे संपर्क कर सकते हैं।"})}</p>'
-            f'<p class="waonly">{L3({"en": "WhatsApp messages only, please.", "te": "దయచేసి వాట్సాప్ మెసేజ్ మాత్రమే చేయండి.", "hi": "कृपया केवल व्हाट्सऐप मैसेज करें।"})}</p>'
+            f'<p class="sect-note">{L3({"en": "For any questions about IDVM-India or our courses, you can reach us here.", "te": "IDVM-India లేదా మా కోర్సుల గురించి ఏవైనా సందేహాల కోసం ఇక్కడ మమ్మల్ని సంప్రదించవచ్చు.", "hi": "IDVM-India या हमारे courses के बारे में किसी भी प्रश्न के लिए आप यहाँ हमसे संपर्क कर सकते हैं।"})}</p>'
+            f'<p class="waonly">{L3({"en": "WhatsApp messages only, please.", "te": "దయచేసి WhatsApp మెసేజ్ మాత్రమే చేయండి.", "hi": "कृपया केवल WhatsApp मैसेज करें।"})}</p>'
             f'<ul class="ctlist">{rows}</ul>')
 
 def help_page():
@@ -772,23 +773,23 @@ def help_page():
           'te': 'ప్రతి పేజీ పైభాగంలో తెలుగు, English లేదా हिन्दी నొక్కండి. మీ ఎంపికను ఈ ఫోన్ గుర్తుంచుకుంటుంది.',
           'hi': 'हर पेज के ऊपर తెలుగు, English या हिन्दी दबाएँ। आपकी पसंद इस फ़ोन पर याद रहती है।'}, LB),
         ({'en': 'Find classes', 'te': 'తరగతులు చూడండి', 'hi': 'कक्षाएँ देखें'},
-         {'en': 'Courses lists the courses with notes. Videos lists all class recordings, grouped by scripture. Tap Watch to open the playlist on YouTube.',
-          'te': 'కోర్సులు పేజీలో నోట్స్‌తో ఉన్న కోర్సులు ఉంటాయి. వీడియోలు పేజీలో అన్ని తరగతుల రికార్డింగ్‌లు గ్రంథాల వారీగా ఉంటాయి. యూట్యూబ్‌లో చూడటానికి చూడండి నొక్కండి.',
-          'hi': 'पाठ्यक्रम पेज पर नोट्स सहित पाठ्यक्रम हैं। वीडियो पेज पर सभी कक्षाओं की रिकॉर्डिंग ग्रंथ के अनुसार हैं। यूट्यूब पर देखने के लिए देखें दबाएँ।'},
+         {'en': 'Courses lists the courses with notes. Videos lists all class videos, grouped by scripture. Tap Watch to open the playlist on YouTube.',
+          'te': 'కోర్సులు పేజీలో నోట్స్‌తో ఉన్న కోర్సులు ఉంటాయి. వీడియోలు పేజీలో అన్ని తరగతి వీడియోలు గ్రంథాల వారీగా ఉంటాయి. YouTubeలో చూడటానికి చూడండి నొక్కండి.',
+          'hi': 'Courses पेज पर नोट्स सहित courses हैं। वीडियो पेज पर सभी कक्षा वीडियो ग्रंथ के अनुसार हैं। YouTube पर देखने के लिए देखें दबाएँ।'},
          B('▶ ' + L3({'en': 'Watch', 'te': 'చూడండి', 'hi': 'देखें'}), 'solid')),
-        ({'en': 'Read or download notes', 'te': 'నోట్స్ చదవండి లేదా డౌన్‌లోడ్ చేసుకోండి', 'hi': 'नोट्स पढ़ें या डाउनलोड करें'},
+        ({'en': 'Read or download notes', 'te': 'నోట్స్ చదవండి లేదా Download చేసుకోండి', 'hi': 'नोट्स पढ़ें या Download करें'},
          {'en': 'Read opens the PDF inside the site, on any phone. Download saves it to your phone so you can read it offline.',
-          'te': 'చదవండి నొక్కితే PDF ఈ సైట్‌లోనే తెరుచుకుంటుంది. డౌన్‌లోడ్ నొక్కితే అది మీ ఫోన్‌లో సేవ్ అవుతుంది – ఇంటర్నెట్ లేకుండానూ చదవవచ్చు.',
-          'hi': 'पढ़ें दबाने पर PDF इसी साइट में खुलती है। डाउनलोड दबाने पर वह आपके फ़ोन में सेव हो जाती है – बिना इंटरनेट भी पढ़ सकते हैं।'},
+          'te': 'చదవండి నొక్కితే PDF ఈ సైట్‌లోనే తెరుచుకుంటుంది. Download నొక్కితే అది మీ ఫోన్‌లో సేవ్ అవుతుంది – ఇంటర్నెట్ లేకుండానూ చదవవచ్చు.',
+          'hi': 'पढ़ें दबाने पर PDF इसी साइट में खुलती है। Download दबाने पर वह आपके फ़ोन में सेव हो जाती है – बिना इंटरनेट भी पढ़ सकते हैं।'},
          B('📖 ' + L3(READW), 'solid') + ' ' + B('⬇ ' + L3(DLW))),
         ({'en': 'Class notes and quizzes', 'te': 'తరగతి నోట్స్, క్విజ్‌లు', 'hi': 'कक्षा नोट्स और क्विज़'},
          {'en': 'On a course page, each class day has its notes, the video and a short quiz. Please attempt the quiz first; the answers are kept for revision.',
-          'te': 'కోర్సు పేజీలో ప్రతి తరగతి రోజుకు నోట్స్, వీడియో, చిన్న క్విజ్ ఉంటాయి. ముందుగా క్విజ్ ప్రయత్నించండి; జవాబులు పునశ్చరణ కోసం ఉన్నాయి.',
-          'hi': 'पाठ्यक्रम पेज पर हर कक्षा दिवस के नोट्स, वीडियो और एक छोटा क्विज़ है। पहले क्विज़ हल करें; उत्तर दोहराने के लिए दिए गए हैं।'}, ''),
+          'te': 'కోర్సు పేజీలో ప్రతి తరగతి రోజుకు నోట్స్, వీడియో, చిన్న క్విజ్ ఉంటాయి. ముందుగా క్విజ్ ప్రయత్నించండి; జవాబులు revision కోసం ఉన్నాయి.',
+          'hi': 'course पेज पर हर कक्षा दिवस के नोट्स, वीडियो और एक छोटा क्विज़ है। पहले क्विज़ हल करें; revision के लिए उत्तर दिए गए हैं।'}, ''),
         ({'en': 'Search', 'te': 'వెతకండి', 'hi': 'खोजें'},
          {'en': 'Tap the magnifying glass at the top to find a verse, a topic or a class.',
-          'te': 'శ్లోకం, అంశం లేదా తరగతి కోసం పైభాగంలోని భూతద్దం గుర్తు నొక్కండి.',
-          'hi': 'कोई श्लोक, विषय या कक्षा खोजने के लिए ऊपर आवर्धक काँच का चिह्न दबाएँ।'}, B('🔍')),
+          'te': 'శ్లోకం, అంశం లేదా తరగతి కోసం పైభాగంలోని search (🔍) button నొక్కండి.',
+          'hi': 'कोई श्लोक, विषय या कक्षा खोजने के लिए ऊपर search (🔍) बटन दबाएँ।'}, B('🔍')),
         ({'en': 'Share a page', 'te': 'పేజీని పంచుకోండి', 'hi': 'पेज साझा करें'},
          {'en': 'Share the page from your browser. The link opens in the same language you are reading in. Short links: golokvani.com/te (Telugu) and golokvani.com/hi (Hindi).',
           'te': 'బ్రౌజర్‌లోని షేర్ ద్వారా పేజీని పంపండి. మీరు చదువుతున్న భాషలోనే ఆ లింక్ తెరుచుకుంటుంది. తెలుగుకు చిన్న లింక్: golokvani.com/te',
@@ -799,8 +800,8 @@ def help_page():
           'hi': 'Chrome में ⋮ दबाकर "Add to home screen" चुनें। iPhone में Share दबाकर "Add to Home Screen" चुनें। फिर गोलोक वाणी ऐप की तरह खुलेगी।'}, ''),
         ({'en': 'Questions?', 'te': 'సందేహాలా?', 'hi': 'कोई प्रश्न?'},
          {'en': 'The Connect page has WhatsApp contacts and the IDVM email.',
-          'te': 'సంప్రదించండి పేజీలో వాట్సాప్ నంబర్లు, IDVM ఈమెయిల్ ఉన్నాయి.',
-          'hi': 'जुड़ें पेज पर व्हाट्सऐप संपर्क और IDVM ईमेल हैं।'},
+          'te': 'సంప్రదించండి పేజీలో WhatsApp నంబర్లు, IDVM Email ఉన్నాయి.',
+          'hi': 'जुड़ें पेज पर WhatsApp संपर्क और IDVM Email हैं।'},
          f'<a class="btn ghost small" href="connect.html#contact">{L3({"en": "Contact us →", "te": "మమ్మల్ని సంప్రదించండి →", "hi": "हमसे संपर्क करें →"})}</a>'),
     ]
     items = ''.join(f'<li class="hstep"><h2>{L3(t)}</h2>{L3(d, "p")}{f"<div class=hdemo>{x}</div>" if x else ""}</li>' for t, d, x in steps)
@@ -817,9 +818,9 @@ def connect_page():
 <p class="sect-note">{L3({'en': 'Tell us what helped you and what we can improve – it takes two minutes.', 'te': 'మీకు ఏది ఉపయోగపడిందో, ఏమి మెరుగుపరచాలో మాకు తెలపండి – రెండు నిమిషాలు చాలు.', 'hi': 'बताइए क्या उपयोगी लगा और क्या सुधारें – बस दो मिनट लगेंगे।'})}</p>
 <p><a class="btn solid" href="{k['feedback_form']}" target="_blank" rel="noopener">{L3({'en': 'Feedback form', 'te': 'అభిప్రాయ ఫారం', 'hi': 'प्रतिक्रिया फ़ॉर्म'})}</a></p>"""
     body = f"""<p class="eyebrow big">{L3({'en': 'CONNECT', 'te': 'సంప్రదించండి', 'hi': 'जुड़ें'})}</p>
-<h1 class="page-title">{L3({'en': 'Stay connected', 'te': 'మాతో కలిసి ఉండండి', 'hi': 'जुड़े रहें'})}</h1>
-<p class="subtitle">{L3({'en': 'New classes, course announcements and articles are shared first on our WhatsApp channels. Join the one in your language.', 'te': 'కొత్త తరగతులు, కోర్సు ప్రకటనలు, వ్యాసాలు ముందుగా మా వాట్సాప్ చానెళ్లలో వస్తాయి. మీ భాషలోని చానెల్‌లో చేరండి.', 'hi': 'नई कक्षाएँ, पाठ्यक्रम की घोषणाएँ और लेख सबसे पहले हमारे व्हाट्सऐप चैनलों पर आते हैं। अपनी भाषा का चैनल जॉइन करें।'})}</p>
-<h2 class="sect">{L3({'en': 'Watch and follow', 'te': 'చూడండి, అనుసరించండి', 'hi': 'देखें और फ़ॉलो करें'})}</h2>
+<h1 class="page-title">{L3({'en': 'Stay connected', 'te': 'మాతో Connect అవ్వండి', 'hi': 'जुड़े रहें'})}</h1>
+<p class="subtitle">{L3({'en': 'New classes, course announcements and articles are shared first on our WhatsApp channels. Join the one in your language.', 'te': 'కొత్త తరగతులు, కోర్సు ప్రకటనలు, వ్యాసాలు ముందుగా మా WhatsApp చానెళ్లలో వస్తాయి. మీ భాషలోని channelలో చేరండి.', 'hi': 'नई कक्षाएँ, course की घोषणाएँ और लेख सबसे पहले हमारे WhatsApp channels पर आते हैं। अपनी भाषा का channel जॉइन करें।'})}</p>
+<h2 class="sect">{L3({'en': 'Watch and follow', 'te': 'చూడండి, అనుసరించండి', 'hi': 'देखें और Follow करें'})}</h2>
 {channel_tiles()}
 {contact_section(k)}
 {fb}"""
@@ -856,8 +857,8 @@ def not_found_page():
   <h1 class="hero-title" style="font-size:44px">{L3({'en': 'Page not found', 'te': 'ఈ పేజీ దొరకలేదు', 'hi': 'पृष्ठ नहीं मिला'})}</h1>
   {L3({'en': 'The link may be old or mistyped. These may help:', 'te': 'లింక్ పాతది కావచ్చు లేదా తప్పుగా టైప్ అయి ఉండవచ్చు. ఇవి ఉపయోగపడవచ్చు:', 'hi': 'लिंक पुराना या गलत हो सकता है। ये मदद कर सकते हैं:'}, 'p', 'hero-intro')}
   <div class="cbtns" style="justify-content:center">
-    <a class="btn solid" href="/index.html">{L3({'en': 'Home', 'te': 'హోమ్', 'hi': 'होम'})}</a>
-    <a class="btn ghost" href="/courses.html">{L3({'en': 'Courses', 'te': 'కోర్సులు', 'hi': 'पाठ्यक्रम'})}</a>
+    <a class="btn solid" href="/index.html">{L3({'en': 'Home', 'te': 'Home', 'hi': 'Home'})}</a>
+    <a class="btn ghost" href="/courses.html">{L3({'en': 'Courses', 'te': 'కోర్సులు', 'hi': 'course'})}</a>
     <a class="btn ghost" href="/search.html">{L3({'en': 'Search', 'te': 'వెతకండి', 'hi': 'खोजें'})}</a>
   </div>
 </section>"""
@@ -866,7 +867,7 @@ def not_found_page():
 def about_page():
     a = json.load(open('content/site/about.json', encoding='utf-8'))
     def L(d, tag='span'): return ''.join(f'<{tag} lang="{lg}" class="{lg}">{esc(d[lg])}</{tag}>' for lg in ('te', 'en', 'hi') if d.get(lg))
-    body = f"""<p class="eyebrow big">{L({'te': 'మా గురించి', 'en': 'ABOUT', 'hi': 'परिचय'})}</p>
+    body = f"""<p class="eyebrow big">{L({'te': 'మా గురించి', 'en': 'ABOUT', 'hi': 'About'})}</p>
 <section class="about">
   <img class="about-photo" src="assets/prabhuji.jpg" alt="HG Venu Gopal Prabhuji" width="800" height="1000">
   <div class="about-text">
