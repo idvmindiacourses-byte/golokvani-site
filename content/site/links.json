@@ -1,5 +1,5 @@
 {
- "_help": "Channel links and the feedback form. Leave feedback_form empty to hide the feedback button. youtube_second: the secondary YouTube channel (shorts and other content from the main channel); remove it to hide. contacts: WhatsApp contacts on the Connect page (number with country code, no +). email: shown on the Connect page.",
+ "_help": "Channel links and the feedback form. Leave feedback_form empty to hide the feedback button. youtube_second: the secondary YouTube channel (shorts and other content from the main channel); remove it to hide. contacts: Contact us on the Connect page. phone = number with country code, no +; call / whatsapp = which buttons to show; role and langs are optional. email: shown on the Connect page.",
  "youtube": "https://www.youtube.com/@golokvani1159",
  "youtube_second": {
   "name": "Golok Vani Spiritual Reality",
@@ -14,22 +14,41 @@
  "feedback_form": "",
  "contacts": [
   {
+   "name": {
+    "en": "IDVM-India · National Head Office",
+    "te": "IDVM-India · జాతీయ ప్రధాన కార్యాలయం",
+    "hi": "IDVM-India · राष्ट्रीय मुख्य कार्यालय"
+   },
+   "phone": "919339517455",
+   "call": false,
+   "whatsapp": true
+  },
+  {
    "name": "Adhoksaja Das",
    "role": {
     "en": "Secretary, IDVM-India",
     "te": "కార్యదర్శి, IDVM-India",
     "hi": "सचिव, IDVM-India"
    },
-   "whatsapp": "919264914467"
+   "langs": {
+    "en": "English · Hindi",
+    "te": "ఇంగ్లీష్ · హిందీ",
+    "hi": "अंग्रेज़ी · हिन्दी"
+   },
+   "phone": "919264914467",
+   "whatsapp": true,
+   "call": false
   },
   {
    "name": "Arcanabhakti Devi Dasi",
-   "role": {
-    "en": "Course enquiries and coordination",
-    "te": "కోర్సు వివరాలు, సమన్వయం",
-    "hi": "पाठ्यक्रम संबंधी जानकारी और समन्वय"
-   },
-   "whatsapp": "919933664942"
+   "phone": "919933664942",
+   "whatsapp": true,
+   "call": false,
+   "langs": {
+    "en": "English · Telugu · Hindi",
+    "te": "ఇంగ్లీష్ · తెలుగు · హిందీ",
+    "hi": "अंग्रेज़ी · तेलुगु · हिन्दी"
+   }
   }
  ],
  "email": "idvmindiacourses@gmail.com"

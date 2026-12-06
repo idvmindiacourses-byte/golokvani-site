@@ -85,6 +85,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
   <div class="footorg">
     <img src="{root}/assets/iskcon-logo.png" alt="ISKCON" width="86" height="70">
     <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span>Courses offered by ISKCON Daiva Varṇāśrama Ministry – India</span></p>
+    <img class="idvm" src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="72">
   </div>
   <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">पाठ्यक्रम</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">సామగ్రి</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">सामग्री</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">परिचय</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a></nav></div>
 </div></footer>
@@ -730,20 +731,36 @@ def fmt_phone(n):
     return f'+{n[:2]} {n[2:7]} {n[7:]}' if len(n) == 12 and n.startswith('91') else '+' + n
 
 def contact_section(k):
-    """Contact us: WhatsApp chat buttons (pre-filled first line) and the email, from content/site/links.json."""
+    """Contact us: from content/site/links.json (contacts + email)."""
     cs = k.get('contacts') or []
     if not cs and not k.get('email'): return ''
     import urllib.parse
     msg = urllib.parse.quote('Hare Krishna! (via golokvani.com) ')
-    wa = L3({'en': 'Message on WhatsApp', 'te': 'వాట్సాప్‌లో సందేశం పంపండి', 'hi': 'व्हाट्सऐप पर संदेश भेजें'})
-    cards = ''.join(f'<div class="contact"><p class="cname">{esc(c["name"])}</p>{L3(c["role"], "p", "crole")}'
-                    f'<p class="cphone">{fmt_phone(c["whatsapp"])}</p>'
-                    f'<a class="btn ghost small" href="https://wa.me/{c["whatsapp"]}?text={msg}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/whatsapp.svg" alt="" width="18" height="18"> WhatsApp</a></div>' for c in cs)
-    mail = (f'<div class="contact"><p class="cname">{L3({"en": "Email", "te": "ఈమెయిల్", "hi": "ईमेल"})}</p><p class="crole">IDVM-India</p>'
-            f'<a class="btn ghost small" href="mailto:{k["email"]}"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> {k["email"]}</a></div>') if k.get('email') else ''
+    CALL = L3({'en': 'Call', 'te': 'కాల్ చేయండి', 'hi': 'कॉल करें'})
+    def nm(n): return L3(n) if isinstance(n, dict) else esc(n)
+    WA = '<img class="ico" src="assets/icons/whatsapp.svg" alt="" width="18" height="18">'
+    PH = '<svg class="ico" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>'
+    def row(c):
+        lg = c.get('langs', '')
+        lg = L3(lg) if isinstance(lg, dict) else esc(lg)
+        sub = ' · '.join(x for x in ((L3(c['role']) if c.get('role') else ''), lg) if x)
+        btns = ''
+        if c.get('whatsapp'):
+            btns += f'<a class="btn ghost small" href="https://wa.me/{c["phone"]}?text={msg}" target="_blank" rel="noopener">{WA} WhatsApp</a>'
+        if c.get('call'):
+            btns += f'<a class="btn ghost small" href="tel:+{c["phone"]}">{PH} {CALL}</a>'
+        return (f'<li><div class="cwho"><span class="cname">{nm(c["name"])}</span>{f"<span class=csub>{sub}</span>" if sub else ""}</div>'
+                f'<span class="cphone">{fmt_phone(c["phone"])}</span><span class="cbtns2">{btns}</span></li>')
+    rows = ''.join(row(c) for c in cs)
+    if k.get('email'):
+        rows += (f'<li><div class="cwho"><span class="cname">{L3({"en": "Email", "te": "ఈమెయిల్", "hi": "ईमेल"})}</span><span class="csub">IDVM-India</span></div>'
+                 f'<span class="cphone cmail">{k["email"]}</span><span class="cbtns2"><a class="btn ghost small" href="mailto:{k["email"]}">'
+                 f'<svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> '
+                 f'{L3({"en": "Email", "te": "ఈమెయిల్", "hi": "ईमेल"})}</a></span></li>')
     return (f'<h2 class="sect" id="contact">{L3({"en": "Contact us", "te": "మమ్మల్ని సంప్రదించండి", "hi": "हमसे संपर्क करें"})}</h2>'
-            f'<p class="sect-note">{L3({"en": "For course enquiries and questions, please message us on WhatsApp. Calls may not always be answered.", "te": "కోర్సు వివరాలు, సందేహాల కోసం దయచేసి వాట్సాప్‌లో సందేశం పంపండి. కాల్స్‌కు ఎల్లప్పుడూ సమాధానం ఇవ్వలేకపోవచ్చు.", "hi": "पाठ्यक्रम की जानकारी और प्रश्नों के लिए कृपया व्हाट्सऐप पर संदेश भेजें। कॉल का उत्तर हमेशा संभव न हो।"})}</p>'
-            f'<div class="contacts">{cards}{mail}</div>')
+            f'<p class="sect-note">{L3({"en": "For any questions about IDVM-India or our courses, you can reach us here.", "te": "IDVM-India లేదా మా కోర్సుల గురించి ఏవైనా సందేహాల కోసం ఇక్కడ మమ్మల్ని సంప్రదించవచ్చు.", "hi": "IDVM-India या हमारे पाठ्यक्रमों के बारे में किसी भी प्रश्न के लिए आप यहाँ हमसे संपर्क कर सकते हैं।"})}</p>'
+            f'<p class="waonly">{L3({"en": "WhatsApp messages only, please.", "te": "దయచేసి వాట్సాప్ మెసేజ్ మాత్రమే చేయండి.", "hi": "कृपया केवल व्हाट्सऐप मैसेज करें।"})}</p>'
+            f'<ul class="ctlist">{rows}</ul>')
 
 def help_page():
     """How to use this site – short steps in Telugu, English and Hindi, with pictures of the real buttons."""
