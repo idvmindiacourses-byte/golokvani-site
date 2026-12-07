@@ -812,7 +812,7 @@ def help_page():
 <ol class="hsteps">{items}</ol>
 <section class="hsupport" id="support">
 <h2>Website support</h2>
-<p><b>Website support: Priya Potti.</b></p>
+<p><b>Website support: Priya Potti</b></p>
 {''.join(f'<p lang="{lg}" class="{lg}">{t}</p>' for lg, t in {'en': 'If something on the website isn’t working, or you’d like to help with it, write to us at the email in <a href="connect.html#contact">Contact</a>, or reach us on WhatsApp.',
      'te': 'Website లో ఏదైనా సరిగా పనిచేయకపోయినా, లేదా Website కి సహాయం చేయాలనుకున్నా, <a href="connect.html#contact">Contact</a> లో ఉన్న email కి రాయండి, లేదా WhatsApp లో మెసేజ్ చేయండి.',
      'hi': 'Website में कुछ ठीक से काम न करे, या आप Website में मदद करना चाहें, तो <a href="connect.html#contact">Contact</a> में दिए गए email पर लिखें, या WhatsApp पर मैसेज करें।'}.items())}
