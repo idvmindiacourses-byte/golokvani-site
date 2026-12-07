@@ -1022,8 +1022,9 @@ def sitemap(out_root):
                 rel = os.path.relpath(os.path.join(dp, f), out_root).replace(os.sep, '/')
                 urls.append(SITE + ('' if rel == 'index.html' else rel))
     urls.sort(key=lambda u: (u.count('/'), u))
+    clean = lambda u: u[:-10] if u.endswith('index.html') else (u[:-5] if u.endswith('.html') else u)
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + ''.join(f'<url><loc>{html.escape(u)}</loc></url>\n' for u in urls) + '</urlset>\n')
+           + ''.join(f'<url><loc>{html.escape(clean(u))}</loc></url>\n' for u in urls) + '</urlset>\n')
     open(os.path.join(out_root, 'sitemap.xml'), 'w', encoding='utf-8').write(xml)
     # one canonical address per page, so ?lang=te / ?lang=hi links count as the same page for Google
     for u in urls:
@@ -1031,7 +1032,7 @@ def sitemap(out_root):
         fp = os.path.join(out_root, rel)
         t = open(fp, encoding='utf-8').read()
         if 'rel="canonical"' not in t:
-            open(fp, 'w', encoding='utf-8').write(t.replace('</head>', f'<link rel="canonical" href="{u}">\n</head>', 1))
+            open(fp, 'w', encoding='utf-8').write(t.replace('</head>', f'<link rel="canonical" href="{clean(u)}">\n</head>', 1))
     # short links for channel descriptions: golokvani.com/te and golokvani.com/hi open the site in that language
     for lg in ('te', 'hi'):
         os.makedirs(os.path.join(out_root, lg), exist_ok=True)
