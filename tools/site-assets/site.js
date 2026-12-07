@@ -112,19 +112,28 @@
     a.removeAttribute('target');
   });
 })();
-// "Keep on my phone": Chrome's own install box, shown only where the phone supports it.
+// "Keep on my phone": Chrome's own install box, shown only where the phone supports it
+// and only if Golok Vani is not already installed on this phone.
 (function () {
   var ev = null, wraps = document.querySelectorAll('[data-install-wrap]');
   if (!wraps.length) return;
   if (window.matchMedia && matchMedia('(display-mode: standalone)').matches) return;
+  var done = false;
+  try { done = localStorage.getItem('installed') === '1'; } catch (e) {}
+  if (done) return;
+  function mark() { try { localStorage.setItem('installed', '1'); } catch (e) {} }
   function show(on) { wraps.forEach(function (w) { w.hidden = !on; }); }
-  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; show(true); });
-  window.addEventListener('appinstalled', function () { ev = null; show(false); });
+  var check = navigator.getInstalledRelatedApps ? navigator.getInstalledRelatedApps().then(function (a) { return a && a.length > 0; }, function () { return false; }) : Promise.resolve(false);
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault(); ev = e;
+    check.then(function (installed) { if (installed) { mark(); show(false); } else show(true); });
+  });
+  window.addEventListener('appinstalled', function () { ev = null; mark(); show(false); });
   document.querySelectorAll('[data-install]').forEach(function (b) {
     b.addEventListener('click', function () {
       if (!ev) return;
       ev.prompt();
-      ev.userChoice.then(function (r) { if (r.outcome === 'accepted') show(false); ev = null; });
+      ev.userChoice.then(function (r) { if (r.outcome === 'accepted') { mark(); show(false); } ev = null; });
     });
   });
 })();

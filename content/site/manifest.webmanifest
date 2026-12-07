@@ -1,4 +1,5 @@
 {
+ "id": "/",
  "name": "Golok Vani",
  "short_name": "Golok Vani",
  "description": "The teachings of our ācāryas, as presented by HG Venu Gopal Prabhuji",
@@ -18,6 +19,12 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any maskable"
+  }
+ ],
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://golokvani.com/manifest.webmanifest"
   }
  ]
 }
