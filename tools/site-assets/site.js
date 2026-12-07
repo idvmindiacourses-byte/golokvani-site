@@ -112,3 +112,19 @@
     a.removeAttribute('target');
   });
 })();
+// "Keep on my phone": Chrome's own install box, shown only where the phone supports it.
+(function () {
+  var ev = null, wraps = document.querySelectorAll('[data-install-wrap]');
+  if (!wraps.length) return;
+  if (window.matchMedia && matchMedia('(display-mode: standalone)').matches) return;
+  function show(on) { wraps.forEach(function (w) { w.hidden = !on; }); }
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; show(true); });
+  window.addEventListener('appinstalled', function () { ev = null; show(false); });
+  document.querySelectorAll('[data-install]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!ev) return;
+      ev.prompt();
+      ev.userChoice.then(function (r) { if (r.outcome === 'accepted') show(false); ev = null; });
+    });
+  });
+})();

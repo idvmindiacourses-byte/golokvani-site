@@ -84,10 +84,10 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <footer class="foot"><div class="wrap">
   <div class="footorg">
     <img src="{root}/assets/iskcon-logo.png" alt="ISKCON" width="86" height="70">
-    <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span>Courses offered by ISKCON Daiva Varṇāśrama Ministry – India</span></p>
+    <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span class="offered">Courses offered by<br><span class="orgname">ISKCON Daiva Varṇāśrama Ministry&nbsp;– India</span></span></p>
     <img class="idvm" src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="72">
   </div>
-  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">Courses</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">Material</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">Material</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">About</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a></nav></div>
+  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">Courses</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">Material</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">Material</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">About</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support">Website support</a></nav></div>
 </div></footer>
 <script src="{root}/assets/site.js"></script>
 </body>
@@ -703,6 +703,7 @@ def home_page():
        'te': 'హరే కృష్ణ! ఇక్కడ ప్రభుజీ కోర్సులు – తరగతి నోట్స్, ఆచార్యుల వ్యాఖ్యలతో అనువదించిన మూల గ్రంథాలు, తరగతి వీడియోలు – అన్నీ లభిస్తాయి. కొత్త తరగతులు, వ్యాసాల కోసం మీ భాషలోని WhatsApp channelను Follow అవ్వండి.',
        'hi': 'हरे कृष्ण! यहाँ प्रभुजी के courses मिलेंगे – कक्षा नोट्स, आचार्यों की टीकाओं सहित अनूदित ग्रंथ, और कक्षाओं के वीडियो। नई कक्षाओं और लेखों के लिए अपनी भाषा का WhatsApp channel Follow करें।'}, 'p', 'hero-intro')}
   <p class="newhere"><a href="help.html">{L3({"en": "New here? See how to use this site →", "te": "కొత్తగా వచ్చారా? ఈ సైట్‌ను ఎలా వాడాలో చూడండి →", "hi": "पहली बार आए हैं? देखें इस साइट का उपयोग कैसे करें →"})}</a></p>
+  <p class="installbox" data-install-wrap hidden><button type="button" class="btn solid" data-install>📲 {L3({"en": "Keep on my phone", "te": "ఫోన్‌లో ఉంచుకోండి", "hi": "फ़ोन पर रखें"})}</button></p>
 </section>
 <div class="orn" aria-hidden="true"><span></span>◆<span></span></div>
 <section class="dedication">
@@ -795,9 +796,10 @@ def help_page():
           'te': 'బ్రౌజర్‌లోని షేర్ ద్వారా పేజీని పంపండి. మీరు చదువుతున్న భాషలోనే ఆ లింక్ తెరుచుకుంటుంది. తెలుగుకు చిన్న లింక్: golokvani.com/te',
           'hi': 'ब्राउज़र के शेयर से पेज भेजें। लिंक उसी भाषा में खुलेगा जिसमें आप पढ़ रहे हैं। हिंदी के लिए छोटा लिंक: golokvani.com/hi'}, ''),
         ({'en': 'Keep the site on your phone', 'te': 'సైట్‌ను ఫోన్‌లో ఉంచుకోండి', 'hi': 'साइट को फ़ोन पर रखें'},
-         {'en': 'In Chrome, tap ⋮ and choose "Add to home screen". On iPhone, tap Share and "Add to Home Screen". Golok Vani then opens like an app.',
-          'te': 'Chromeలో ⋮ నొక్కి "Add to home screen" ఎంచుకోండి. iPhoneలో Share నొక్కి "Add to Home Screen" ఎంచుకోండి. అప్పుడు గోలోక్ వాణి యాప్‌లా తెరుచుకుంటుంది.',
-          'hi': 'Chrome में ⋮ दबाकर "Add to home screen" चुनें। iPhone में Share दबाकर "Add to Home Screen" चुनें। फिर गोलोक वाणी ऐप की तरह खुलेगी।'}, ''),
+         {'en': 'If you see the "Keep on my phone" button below, tap it. Or in Chrome, tap ⋮ and choose "Install app" (on some phones it says "Install and create shortcut" or "Add to Home screen"). If you opened the link from WhatsApp, first tap ⋮ and "Open in Chrome". On iPhone, open the site in Safari, tap Share and choose "Add to Home Screen". Golok Vani then opens like an app.',
+          'te': 'కింద "ఫోన్‌లో ఉంచుకోండి" button కనిపిస్తే, దాన్ని నొక్కండి. లేదా Chromeలో ⋮ నొక్కి "Install app" ఎంచుకోండి (కొన్ని ఫోన్లలో "Install and create shortcut" లేదా "Add to Home screen" అని ఉంటుంది). WhatsApp నుండి లింక్ తెరిచినట్లయితే, ముందుగా ⋮ నొక్కి "Open in Chrome" ఎంచుకోండి. iPhoneలో Safariలో సైట్ తెరిచి, Share నొక్కి "Add to Home Screen" ఎంచుకోండి. అప్పుడు గోలోక్ వాణి యాప్‌లా తెరుచుకుంటుంది.',
+          'hi': 'नीचे "फ़ोन पर रखें" बटन दिखे, तो उसे दबाएँ। या Chrome में ⋮ दबाकर "Install app" चुनें (कुछ फ़ोन में "Install and create shortcut" या "Add to Home screen" लिखा होता है)। अगर लिंक WhatsApp से खोला है, तो पहले ⋮ दबाकर "Open in Chrome" चुनें। iPhone में साइट Safari में खोलें, Share दबाकर "Add to Home Screen" चुनें। फिर गोलोक वाणी ऐप की तरह खुलेगी।'},
+         '<span data-install-wrap hidden><button type="button" class="btn solid small" data-install>📲 ' + L3({"en": "Keep on my phone", "te": "ఫోన్‌లో ఉంచుకోండి", "hi": "फ़ोन पर रखें"}) + '</button></span>'),
         ({'en': 'Questions?', 'te': 'సందేహాలా?', 'hi': 'कोई प्रश्न?'},
          {'en': 'The Connect page has WhatsApp contacts and the IDVM email.',
           'te': 'సంప్రదించండి పేజీలో WhatsApp నంబర్లు, IDVM Email ఉన్నాయి.',
@@ -807,7 +809,14 @@ def help_page():
     items = ''.join(f'<li class="hstep"><h2>{L3(t)}</h2>{L3(d, "p")}{f"<div class=hdemo>{x}</div>" if x else ""}</li>' for t, d, x in steps)
     body = f"""<p class="eyebrow">{L3({'en': 'Help', 'te': 'సహాయం', 'hi': 'सहायता'})}</p>
 <h1 class="page-title">{L3({'en': 'How to use this site', 'te': 'ఈ సైట్‌ను ఎలా వాడాలి', 'hi': 'इस साइट का उपयोग कैसे करें'})}</h1>
-<ol class="hsteps">{items}</ol>"""
+<ol class="hsteps">{items}</ol>
+<section class="hsupport" id="support">
+<h2>Website support</h2>
+<p><b>Website support: Priya Potti.</b></p>
+{''.join(f'<p lang="{lg}" class="{lg}">{t}</p>' for lg, t in {'en': 'If something on the website isn’t working, or you’d like to help with it, write to us at the email in <a href="connect.html#contact">Contact</a>, or reach us on WhatsApp.',
+     'te': 'Website లో ఏదైనా సరిగా పనిచేయకపోయినా, లేదా Website కి సహాయం చేయాలనుకున్నా, <a href="connect.html#contact">Contact</a> లో ఉన్న email కి రాయండి, లేదా WhatsApp లో మెసేజ్ చేయండి.',
+     'hi': 'Website में कुछ ठीक से काम न करे, या आप Website में मदद करना चाहें, तो <a href="connect.html#contact">Contact</a> में दिए गए email पर लिखें, या WhatsApp पर मैसेज करें।'}.items())}
+</section>"""
     return shell('How to use this site', 'How to use golokvani.com: languages, classes, notes, quizzes, search and sharing.', body, root='.', has_hi=True)
 
 def connect_page():
