@@ -60,7 +60,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{root}/index.html"><span class="dot"></span>Golok Vani</a>
-    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">Home</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">Home</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">Courses</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">Material</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">Material</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">About</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
+    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
     <div class="tools">
       <a class="icon" href="{root}/help.html" aria-label="How to use this site" title="How to use this site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.4-2.7 4.1"/><circle cx="12" cy="17.6" r=".6" fill="currentColor"/></svg></a>
       <a class="icon" href="{root}/search.html" aria-label="Search" title="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
@@ -87,7 +87,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
     <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span class="offered">Courses offered by<br><span class="orgname">ISKCON Daiva Varṇāśrama Ministry&nbsp;– India</span></span></p>
     <img class="idvm" src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="72">
   </div>
-  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">Courses</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">Material</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">Material</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">About</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support">Website support</a></nav></div>
+  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support"><span lang="te" class="te">వెబ్‌సైట్ సపోర్ట్</span><span lang="en" class="en">Website support</span><span lang="hi" class="hi">वेबसाइट सपोर्ट</span></a></nav></div>
 </div></footer>
 <script src="{root}/assets/site.js"></script>
 </body>
@@ -555,6 +555,7 @@ def material_page():
     body = f"""<p class="eyebrow big">{L3({'en': 'STUDY MATERIAL', 'te': 'Study material', 'hi': 'Study material'})}</p>
 <h1 class="page-title">{L3({'en': 'Study material', 'te': 'Study material', 'hi': 'Study material'})}</h1>
 <p class="subtitle">{L3({'en': 'Books and notes from the classes of HG Venu Gopal Prabhuji, free to read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల పుస్తకాలు, నోట్స్ – ఉచితంగా చదవండి, Download చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं की पुस्तकें और नोट्स – मुफ़्त पढ़ें और Download करें'})}</p>
+<p class="vnote">{L3({'en': 'Notes are shared topic-wise and may be from another batch of the same course.', 'te': 'నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి; అవి అదే కోర్సు యొక్క వేరే బ్యాచ్ నుండి కావచ్చు.', 'hi': 'नोट्स विषय के अनुसार दिए गए हैं और उसी course के किसी अन्य बैच से हो सकते हैं।'})}</p>
 {L3(TEACH, 'p', 'teach')}
 {empty}
 <nav class="mjump" aria-label="Sections">{jump}</nav>
@@ -640,7 +641,6 @@ def videos_page():
 <h1 class="page-title">{L3({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'})}</h1>
 <p class="subtitle">{L3({'en': 'Courses by HG Venu Gopal Prabhuji on YouTube', 'te': 'HG Venu Gopal Prabhuji కోర్సులు – YouTubeలో', 'hi': 'HG Venu Gopal Prabhuji के courses – YouTube पर'})}</p>
 <div class="cbtns"><a class="btn solid" href="{k['youtube']}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube-white.png" alt="" width="26" height="18"> {L3({'en': 'Golok Vani YouTube channel', 'te': 'గోలోక్ వాణి YouTube channel', 'hi': 'गोलोक वाणी YouTube channel'})}</a>{(chr(60) + 'a class="btn ghost" href="' + k["youtube_second"]["url"] + '" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> ' + esc(k["youtube_second"]["name"]) + '</a>') if k.get("youtube_second") else ""}</div>{L3(YT2_DESC, "p", "ytsecond") if k.get("youtube_second") else ""}
-<p class="vnote">{L3({'en': 'Notes are shared topic-wise and may be from another batch of the same course.', 'te': 'నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి; అవి అదే కోర్సు యొక్క వేరే బ్యాచ్ నుండి కావచ్చు.', 'hi': 'नोट्स विषय के अनुसार दिए गए हैं और उसी course के किसी अन्य बैच से हो सकते हैं।'})}</p>
 {youtube_list(load_videos() or c.get('youtube_courses', []))}
 <div style="height:40px"></div>"""
     return shell('Class videos', 'Courses by HG Venu Gopal Prabhuji on YouTube', body, root='.', wide=True, has_hi=True)
@@ -665,7 +665,7 @@ def courses_page():
 TEACH = {'en': "What we learn here is meant to be shared. Let's study well and help others learn too.",
          'te': 'ఇక్కడ మనం నేర్చుకునేది అందరితో పంచుకోవడానికే. బాగా అధ్యయనం చేద్దాం, ఇతరులు నేర్చుకోవడానికీ సహాయపడదాం.',
          'hi': 'यहाँ हम जो सीखते हैं, वह बाँटने के लिए है। आइए अच्छी तरह अध्ययन करें और दूसरों को भी सीखने में मदद करें।'}
-YT2_DESC = {'en': 'Our secondary channel: shorts and other content from the main channel, shared for wider reach.', 'te': 'మా secondary channel – main channel లోని shorts, చిన్న videos ఇక్కడ ఉంటాయి, ఇంకా ఎక్కువ మందికి చేరాలని.', 'hi': 'हमारा secondary channel – main channel के shorts और छोटे videos यहाँ हैं, ताकि ज़्यादा लोगों तक पहुँचें।'}
+YT2_DESC = {'en': 'Our secondary channel – where content from the main channel is presented as shorts or shorter videos to reach more people.', 'te': 'మా secondary channel – main channel లోని content ను shorts లేదా చిన్న videos రూపంలో ఇక్కడ అందిస్తాము, మరింత మందికి చేరాలనే ఉద్దేశంతో.', 'hi': 'हमारा secondary channel – जहाँ main channel के content को shorts और छोटे videos के रूप में प्रस्तुत किया जाता है, ताकि वे अधिक से अधिक लोगों तक पहुँच सकें।'}
 
 def channel_tiles():
     """YouTube + the reader's own WhatsApp channel as tiles; the other WhatsApp channels as a small 'also in' line."""
@@ -865,7 +865,7 @@ def not_found_page():
   <h1 class="hero-title" style="font-size:44px">{L3({'en': 'Page not found', 'te': 'ఈ పేజీ దొరకలేదు', 'hi': 'पृष्ठ नहीं मिला'})}</h1>
   {L3({'en': 'The link may be old or mistyped. These may help:', 'te': 'లింక్ పాతది కావచ్చు లేదా తప్పుగా టైప్ అయి ఉండవచ్చు. ఇవి ఉపయోగపడవచ్చు:', 'hi': 'लिंक पुराना या गलत हो सकता है। ये मदद कर सकते हैं:'}, 'p', 'hero-intro')}
   <div class="cbtns" style="justify-content:center">
-    <a class="btn solid" href="/index.html">{L3({'en': 'Home', 'te': 'Home', 'hi': 'Home'})}</a>
+    <a class="btn solid" href="/index.html">{L3({'en': 'Home', 'te': 'హోమ్', 'hi': 'होम'})}</a>
     <a class="btn ghost" href="/courses.html">{L3({'en': 'Courses', 'te': 'కోర్సులు', 'hi': 'course'})}</a>
     <a class="btn ghost" href="/search.html">{L3({'en': 'Search', 'te': 'వెతకండి', 'hi': 'खोजें'})}</a>
   </div>
@@ -875,7 +875,7 @@ def not_found_page():
 def about_page():
     a = json.load(open('content/site/about.json', encoding='utf-8'))
     def L(d, tag='span'): return ''.join(f'<{tag} lang="{lg}" class="{lg}">{esc(d[lg])}</{tag}>' for lg in ('te', 'en', 'hi') if d.get(lg))
-    body = f"""<p class="eyebrow big">{L({'te': 'మా గురించి', 'en': 'ABOUT', 'hi': 'About'})}</p>
+    body = f"""<p class="eyebrow big">{L({'te': 'మా గురించి', 'en': 'ABOUT', 'hi': 'हमारे बारे में'})}</p>
 <section class="about">
   <img class="about-photo" src="assets/prabhuji.jpg" alt="HG Venu Gopal Prabhuji" width="800" height="1000">
   <div class="about-text">
