@@ -29,9 +29,23 @@ def tl(te, en):
     """Telugu / English pair of inline labels."""
     return f'<span lang="te" class="te">{te}</span><span lang="en" class="en">{en}</span>'
 
+NEWS = json.load(open('content/site/news.json', encoding='utf-8')) if os.path.exists('content/site/news.json') else []
+NEW_DAYS = 30   # "New" labels and the homepage strip hide themselves this many days after the date
+NEWW = {'te': 'కొత్తది', 'en': 'New', 'hi': 'नया'}
+def new_pill(key):
+    """A small "New" label, shown only for NEW_DAYS after the news item's date (site.js hides it later)."""
+    for n in NEWS:
+        if key in n.get('pill', []):
+            return f' <span class="newpill" data-new="{n["date"]}" hidden>{L3(NEWW)}</span>'
+    return ''
+def news_strip():
+    items = ''.join(f'<li class="{" ".join("has-" + lg for lg in n["text"])}" data-new="{n["date"]}" hidden><a href="{n["href"]}"><b>{L3({lg: NEWW[lg] + ":" for lg in n["text"]})}</b> {L3(n["text"])} →</a></li>'
+                    for n in sorted(NEWS, key=lambda n: n['date'], reverse=True))
+    return f'<ul class="newsstrip" hidden>{items}</ul>' if items else ''
+
 def shell(title, desc, body, root='..', wide=False, has_hi=False):
     return f'''<!doctype html>
-<html lang="en" data-lang="te" data-view="default">
+<html lang="en" data-lang="te" data-view="advanced">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -50,7 +64,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <link rel="icon" type="image/png" sizes="192x192" href="{root}/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="{root}/assets/icons/icon-180.png">
 <link rel="manifest" href="{root}/manifest.webmanifest">
-<script>try{{var d=document.documentElement,s=localStorage;if(s.getItem('theme')==='dark')d.setAttribute('data-theme','dark');var q=location.search.match(/[?&]lang=(te|en|hi)\\b/);if(q){{d.setAttribute('data-lang',q[1]);s.setItem('lang',q[1]);}}else if(s.getItem('lang'))d.setAttribute('data-lang',s.getItem('lang'));else d.setAttribute('data-first','1');if(s.getItem('view'))d.setAttribute('data-view',s.getItem('view'));JSON.parse(s.getItem('hide')||'[]').forEach(function(k){{d.classList.add('hide-'+k)}});}}catch(e){{}}</script>
+<script>try{{var d=document.documentElement,s=localStorage;if(s.getItem('theme')==='dark')d.setAttribute('data-theme','dark');var q=location.search.match(/[?&]lang=(te|en|hi)\\b/);if(q){{d.setAttribute('data-lang',q[1]);s.setItem('lang',q[1]);}}else if(s.getItem('lang'))d.setAttribute('data-lang',s.getItem('lang'));else d.setAttribute('data-first','1');if(s.getItem('view2'))d.setAttribute('data-view',s.getItem('view2'));JSON.parse(s.getItem('hide')||'[]').forEach(function(k){{d.classList.add('hide-'+k)}});}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;1,400&family=Noto+Serif+Telugu:wght@400;500&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}/assets/site.css">
@@ -60,7 +74,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{root}/index.html"><span class="dot"></span>Golok Vani</a>
-    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
+    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span>{new_pill("commentaries")}</a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
     <div class="tools">
       <a class="icon" href="{root}/help.html" aria-label="How to use this site" title="How to use this site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.4-2.7 4.1"/><circle cx="12" cy="17.6" r=".6" fill="currentColor"/></svg></a>
       <a class="icon" href="{root}/search.html" aria-label="Search" title="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
@@ -87,20 +101,21 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
     <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span class="offered">Courses offered by<br><span class="orgname">ISKCON Daiva Varṇāśrama Ministry&nbsp;– India</span></span></p>
     <img class="idvm" src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="72">
   </div>
-  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support"><span lang="te" class="te">వెబ్‌సైట్ సపోర్ట్</span><span lang="en" class="en">Website support</span><span lang="hi" class="hi">वेबसाइट सपोर्ट</span></a></nav></div>
+  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support"><span lang="te" class="te">వెబ్‌సైట్ సపోర్ట్</span><span lang="en" class="en">Website support</span><span lang="hi" class="hi">वेबसाइट सपोर्ट</span></a></nav></div>
 </div></footer>
 <script src="{root}/assets/site.js"></script>
 </body>
 </html>'''
 
-SECTIONS = [('verse', 'శ్లోకం', 'Verse'), ('mula', 'మూలం', 'Mūla'),
-            ('meaning', 'భావార్థం', 'Translation'), ('comm', 'వ్యాఖ్య', 'Commentary')]
+SECTIONS = [('verse', 'శ్లోకం', 'Verse', 'श्लोक'), ('mula', 'మూలం', 'Mūla', 'मूल'),
+            ('meaning', 'భావార్థం', 'Translation', 'भावार्थ'), ('comm', 'వ్యాఖ్య', 'Commentary', 'टीका')]
+_l3 = lambda te, en, hi: f'<span lang="te" class="te">{te}</span><span lang="en" class="en">{en}</span><span lang="hi" class="hi">{hi}</span>'
 VIEW_SWITCH = ('<div class="viewbar"><div class="seg" role="group" aria-label="View">'
-               '<button type="button" data-set-view="default">Default view</button>'
-               '<button type="button" data-set-view="advanced">Advanced view</button></div>'
+               '<button type="button" data-set-view="advanced">' + _l3('వ్యాఖ్యతో', 'With commentary', 'टीका सहित') + '</button>'
+               '<button type="button" data-set-view="default">' + _l3('శ్లోకం, భావార్థం', 'Verse &amp; translation', 'श्लोक और भावार्थ') + '</button></div>'
                '</div><div class="display" role="group" aria-label="Show">'
-               '<span class="show-label"><span lang="te" class="te">చూపించు:</span><span lang="en" class="en">Show:</span></span>'
-               + ''.join(f'<label class="chip"><input type="checkbox" data-show="{k}" checked><span lang="te" class="te">{te}</span><span lang="en" class="en">{en}</span></label>' for k, te, en in SECTIONS)
+               '<span class="show-label">' + _l3('చూపించు:', 'Show:', 'दिखाएँ:') + '</span>'
+               + ''.join(f'<label class="chip"><input type="checkbox" data-show="{k}" checked>{_l3(te, en, hi)}</label>' for k, te, en, hi in SECTIONS)
                + '</div></div>')
 
 def verse_text(v):
@@ -555,6 +570,7 @@ def material_page():
     body = f"""<p class="eyebrow big">{L3({'en': 'STUDY MATERIAL', 'te': 'Study material', 'hi': 'Study material'})}</p>
 <h1 class="page-title">{L3({'en': 'Study material', 'te': 'Study material', 'hi': 'Study material'})}</h1>
 <p class="subtitle">{L3({'en': 'Books and notes from the classes of HG Venu Gopal Prabhuji, free to read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల పుస్తకాలు, నోట్స్ – ఉచితంగా చదవండి, Download చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं की पुस्तकें और नोट्स – मुफ़्त पढ़ें और Download करें'})}</p>
+<p class="postsline"><a href="posts.html">{L3({'en': 'Teachings shared as images on our WhatsApp channels are all kept in Posts →', 'te': 'మా WhatsApp channels లో images గా పంచుకున్న బోధనలు అన్నీ పోస్ట్‌లు లో ఉన్నాయి →', 'hi': 'हमारे WhatsApp channels पर images के रूप में साझा की गई शिक्षाएँ पोस्ट में रखी हैं →'})}</a></p>
 {L3(TEACH, 'p', 'teach')}
 {empty}
 <nav class="mjump" aria-label="Sections">{jump}</nav>
@@ -703,6 +719,7 @@ def home_page():
        'te': 'హరే కృష్ణ! ఇక్కడ ప్రభుజీ కోర్సులు – తరగతి నోట్స్, ఆచార్యుల వ్యాఖ్యలతో అనువదించిన మూల గ్రంథాలు, తరగతి వీడియోలు – అన్నీ లభిస్తాయి. కొత్త తరగతులు, వ్యాసాల కోసం మీ భాషలోని WhatsApp channelను Follow అవ్వండి.',
        'hi': 'हरे कृष्ण! यहाँ प्रभुजी के courses मिलेंगे – कक्षा नोट्स, आचार्यों की टीकाओं सहित अनूदित ग्रंथ, और कक्षाओं के वीडियो। नई कक्षाओं और लेखों के लिए अपनी भाषा का WhatsApp channel Follow करें।'}, 'p', 'hero-intro')}
   <p class="newhere"><a href="help.html">{L3({"en": "New here? See how to use this site →", "te": "కొత్తగా వచ్చారా? ఈ సైట్‌ను ఎలా వాడాలో చూడండి →", "hi": "पहली बार आए हैं? देखें इस साइट का उपयोग कैसे करें →"})}</a></p>
+  {news_strip()}
   <p class="installbox" data-install-wrap hidden><button type="button" class="btn solid" data-install>📲 {L3({"en": "Keep on my phone", "te": "ఫోన్‌లో ఉంచుకోండి", "hi": "फ़ोन पर रखें"})}</button></p>
 </section>
 <div class="orn" aria-hidden="true"><span></span>◆<span></span></div>
@@ -994,6 +1011,8 @@ def site_pages(out_root='public', slugs=('brs',)):
     site_search_index(out_root)
     open(os.path.join(out_root, 'material.html'), 'w', encoding='utf-8').write(material_page())
     posts_pages(out_root)
+    bg_pages(out_root)
+    open(os.path.join(out_root, 'commentaries.html'), 'w', encoding='utf-8').write(commentaries_page())
     if os.path.isdir('content/site/material'):
         shutil.copytree('content/site/material', os.path.join(out_root, 'material'), dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns('README.md'))
@@ -1010,6 +1029,135 @@ def site_pages(out_root='public', slugs=('brs',)):
     shutil.copy('tools/site-assets/view.html', os.path.join(out_root, 'view.html'))       # the PDF reader
     sitemap(out_root)
     shutil.copytree('tools/site-assets/pdfjs', os.path.join(out_root, 'assets', 'pdfjs'), dirs_exist_ok=True)
+
+# ---------- Bhagavad-gītā with Śrīla Viśvanātha Cakravartī Ṭhākura's Sārārtha-varṣiṇī (content/bg-vct/text.json, made by tools/bg_parse.py) ----------
+BG_DIR = 'content/bg-vct'
+LGS = ('te', 'en', 'hi')
+VCT_H = {'te': 'శ్రీల విశ్వనాథ చక్రవర్తి ఠాకుర వ్యాఖ్య', 'en': 'Commentary of Śrīla Viśvanātha Cakravartī Ṭhākura', 'hi': 'श्रील विश्वनाथ चक्रवर्ती ठाकुर की टीका'}
+BG_T = {'te': 'శ్రీమద్భగవద్గీత', 'en': 'Śrīmad Bhagavad-gītā', 'hi': 'श्रीमद्भगवद्गीता'}
+BG_SUB = {'te': '1–6 అధ్యాయాలు · శ్రీల విశ్వనాథ చక్రవర్తి ఠాకుర సారార్థవర్షిణీ వ్యాఖ్యతో',
+          'en': 'Chapters 1–6 · with the Sārārtha-varṣiṇī commentary of Śrīla Viśvanātha Cakravartī Ṭhākura',
+          'hi': 'अध्याय 1–6 · श्रील विश्वनाथ चक्रवर्ती ठाकुर की सारार्थवर्षिणी टीका सहित'}
+BG_DRAFT = {'en': '<b>Draft translation</b> – not yet fully reviewed. It will be finalised when Prabhuji teaches this text in the upcoming course.',
+            'te': '<b>ప్రాథమిక అనువాదం</b> – ఇంకా పూర్తిగా సరిచూడబడలేదు. రాబోయే కోర్సులో ప్రభుజీ ఈ గ్రంథాన్ని బోధించేటప్పుడు ఖరారు చేయబడుతుంది.',
+            'hi': '<b>प्रारंभिक अनुवाद</b> – अभी पूरी तरह जाँचा नहीं गया है। आगामी course में प्रभुजी के पढ़ाते समय इसे अंतिम रूप दिया जाएगा।'}
+def bg_draft(cls='draftnote'):
+    return f'<div class="{cls}">' + ''.join(f'<p lang="{lg}" class="{lg}">{t}</p>' for lg, t in BG_DRAFT.items()) + '</div>'
+def bg_fn(vid): return vid.replace('–', '-')
+def _br(t): return esc(t).replace('\n', '<br>')
+def bg_blocks(V):
+    en = V['en']
+    verse = (f'<div class="sec-verse"><p lang="te" class="te-verse te">{_br(V["te"]["script"])}</p>'
+             f'<p lang="hi" class="hi-verse hi">{_br(V["hi"]["script"])}</p><p lang="sa-Latn" class="iast en">{_br(en["iast"])}</p></div>')
+    meaning = '<div class="sec-meaning">' + ''.join(f'<div lang="{lg}" class="{lg}">{paras(V[lg]["meaning"].split(chr(10)))}</div>' for lg in LGS) + '</div>'
+    if en['sa'] or any(V[lg]['comm'] for lg in LGS):
+        sa = (f'<div class="sec-sanskrit sanskrit"><p class="part">{L3({"te": "మూలం (సంస్కృతం)", "en": "Mūla (Sanskrit)", "hi": "मूल (संस्कृत)"})}</p>'
+              + ''.join(f'<p>{_br(t)}</p>' for t in en['sa']) + '</div>')
+        cm = (f'<div class="sec-comm"><p class="part">{L3({"te": "వ్యాఖ్య భావార్థం", "en": "Commentary (translation)", "hi": "टीका का भावार्थ"})}</p>'
+              + ''.join(f'<div lang="{lg}" class="{lg}">' + ''.join(f'<p>{_br(t)}</p>' for t in V[lg]['comm']) + '</div>' for lg in LGS) + '</div>')
+    else:
+        sa = ''
+        cm = f'<div class="sec-comm"><p class="nocomm">{L3({"te": "ఈ శ్లోకానికి వ్యాఖ్య లేదు.", "en": "There is no commentary on this verse.", "hi": "इस श्लोक पर टीका नहीं है।"})}</p></div>'
+    return verse, meaning, sa, cm
+
+def bg_pages(out_root):
+    if not os.path.exists(f'{BG_DIR}/text.json'): return
+    d = json.load(open(f'{BG_DIR}/text.json', encoding='utf-8'))
+    out = os.path.join(out_root, 'bg'); os.makedirs(out, exist_ok=True)
+    if os.path.isdir(f'{BG_DIR}/pdf'): shutil.copytree(f'{BG_DIR}/pdf', out, dirs_exist_ok=True)
+    chs = d['en']['chapters']
+    flat = [(ci, vi) for ci, c in enumerate(chs) for vi in range(len(c['verses']))]
+    V = lambda ci, vi: {lg: d[lg]['chapters'][ci]['verses'][vi] for lg in LGS}
+    ctitle = lambda ci: {lg: d[lg]['chapters'][ci]['title'] for lg in LGS}
+    crumbs = lambda ci: f'<p class="crumbs"><a href="index.html">{L3(BG_T)}</a> · <a href="chapter-{ci+1}.html">{L3(ctitle(ci))}</a></p>'
+    TXT = {'te': 'శ్లోకం', 'en': 'TEXT', 'hi': 'श्लोक'}
+    W = lambda f, html_: open(os.path.join(out, f), 'w', encoding='utf-8').write(html_)
+    for k, (ci, vi) in enumerate(flat):
+        x = V(ci, vi); vid = x['en']['id']
+        verse, meaning, sa, cm = bg_blocks(x)
+        prev = flat[k-1] if k else None; nxt = flat[k+1] if k + 1 < len(flat) else None
+        pv = (f'<a class="btn ghost" href="{bg_fn(V(*prev)["en"]["id"])}.html">← {V(*prev)["en"]["id"]}</a>' if prev else f'<a class="btn ghost" href="index.html">↑ {L3(BG_T)}</a>')
+        nx = (f'<a class="btn solid" href="{bg_fn(V(*nxt)["en"]["id"])}.html">{L3({"te": "తదుపరి", "en": "Next", "hi": "आगे"})} · {V(*nxt)["en"]["id"]} →</a>' if nxt else '<span></span>')
+        body = f"""{crumbs(ci)}
+{VIEW_SWITCH}
+<p class="eyebrow big">{L3({lg: f"{TXT[lg]} {vid}" for lg in LGS})}</p>
+<section class="verse sec-versebox">{verse}</section>
+<section class="meaning sec-meaningwrap"><h2>{L3({"te": "భావార్థం", "en": "Translation", "hi": "भावार्थ"})}</h2>{meaning}</section>
+<section class="commentary sec-commwrap"><h2>{L3(VCT_H)}</h2><p class="work">Sārārtha-varṣiṇī</p>{sa}{cm}</section>
+{bg_draft("draftnote small")}
+<nav class="pager">{pv}{nx}</nav>"""
+        W(f'{bg_fn(vid)}.html', shell(f"Bhagavad-gītā {vid}", x['en']['meaning'], body, has_hi=True))
+    for ci, c in enumerate(chs):
+        rows = []
+        for vi in range(len(c['verses'])):
+            x = V(ci, vi); vid = x['en']['id']; verse, meaning, sa, cm = bg_blocks(x)
+            rows.append(f"""<article class="row" id="v{bg_fn(vid)}"><a class="num" href="{bg_fn(vid)}.html">{L3({lg: f"{TXT[lg]} {vid}" for lg in LGS})}</a>
+<div class="row-verse">{verse}</div>{meaning}<div class="row-comm"><p class="mini">{L3(VCT_H)}</p>{sa}{cm}</div></article>""")
+        n = ci + 1
+        pv = f'<a class="btn ghost" href="chapter-{n-1}.html">← {L3({"te": "మునుపటి అధ్యాయం", "en": "Previous chapter", "hi": "पिछला अध्याय"})}</a>' if n > 1 else '<span></span>'
+        nx = f'<a class="btn solid" href="chapter-{n+1}.html">{L3({"te": "తదుపరి అధ్యాయం", "en": "Next chapter", "hi": "अगला अध्याय"})} →</a>' if n < len(chs) else '<span></span>'
+        body = f"""<p class="crumbs"><a href="index.html">{L3(BG_T)}</a></p>
+<p class="eyebrow big">{L3({"te": f"{n}వ అధ్యాయం", "en": f"CHAPTER {n}", "hi": f"अध्याय {n}"})} · {len(c['verses'])} {L3({"te": "శ్లోక భాగాలు", "en": "sections", "hi": "श्लोक-खण्ड"})}</p>
+<h1 class="page-title">{L3(ctitle(ci))}</h1>
+<p class="subtitle">{esc(c['sub'])}</p>
+{bg_draft('draftnote small')}
+{VIEW_SWITCH}
+<div class="rows">{''.join(rows)}</div>
+<nav class="pager">{pv}{nx}</nav>"""
+        W(f'chapter-{n}.html', shell(f"Bhagavad-gītā · {c['title']}", c['sub'], body, has_hi=True))
+    cards = ''.join(f"""<a class="lcard" href="chapter-{ci+1}.html"><span class="small">{L3({"te": f"{ci+1}వ అధ్యాయం", "en": f"Chapter {ci+1}", "hi": f"अध्याय {ci+1}"})} · {c['verses'][0]['id'].split('–')[0]} – {c['verses'][-1]['id'].split('.')[0]}.{c['verses'][-1]['id'].split('.')[1].split('–')[-1]}</span>
+<span class="ltitle">{L3(ctitle(ci))}</span><span class="small">{esc(c['sub'])}</span></a>""" for ci, c in enumerate(chs))
+    note = {lg: d[lg]['front'][-1] for lg in LGS}
+    body = f"""<header class="bookhead">
+<p class="eyebrow big">ŚRĪLA VIŚVANĀTHA CAKRAVARTĪ ṬHĀKURA</p>
+<h1 class="page-title">{L3(BG_T)}</h1>
+<p class="subtitle">{L3(BG_SUB)}</p>
+{course_status("bg-1-6", "../courses.html")}
+{bg_draft()}
+{L3({"te": "ప్రతి శ్లోకం: మూలం, భావార్థం, సారార్థవర్షిణీ వ్యాఖ్య (సంస్కృతం, భావార్థం). ఒక అధ్యాయం ఎంచుకోండి, లేదా శ్లోకం సంఖ్య నొక్కి ఒక్కో శ్లోకం చదవండి.", "en": "Each verse: the text, its translation, and the Sārārtha-varṣiṇī commentary (Sanskrit and translation). Choose a chapter, or tap a verse number to read one verse at a time.", "hi": "हर श्लोक: मूल, भावार्थ और सारार्थवर्षिणी टीका (संस्कृत और भावार्थ)। कोई अध्याय चुनें, या एक-एक श्लोक पढ़ने के लिए श्लोक संख्या दबाएँ।"}, 'p', 'sect-note')}
+<div class="cbtns">{bg_pdf_buttons('')}</div>
+</header>
+<div class="lgrid">{cards}</div>
+{L3(note, 'p', 'srcnote')}"""
+    W('index.html', shell('Bhagavad-gītā · Sārārtha-varṣiṇī', BG_SUB['en'], body, has_hi=True))
+
+def course_status(cid, course_href):
+    """Status pill for a text's course, read from catalog.json courses (upcoming / ongoing / public = completed)."""
+    st = {x['id']: x.get('status') for x in json.load(open('content/site/catalog.json', encoding='utf-8')).get('courses', [])}.get(cid)
+    if st == 'upcoming':
+        return (f'<p class="tstatus soon"><span class="pill">{L3({"te": "కోర్సు త్వరలో", "en": "Course coming soon", "hi": "Course जल्द ही"})}</span> '
+                f'{L3({"te": "గ్రంథం ఇప్పుడే చదవవచ్చు – తరగతులు మొదలయ్యే ముందు సిద్ధం కావచ్చు.", "en": "The text is open to read now, so you can prepare before the classes begin.", "hi": "ग्रंथ अभी पढ़ सकते हैं – कक्षाएँ शुरू होने से पहले तैयारी कर सकते हैं।"})}</p>')
+    if st == 'ongoing':
+        return (f'<p class="tstatus live"><span class="pill">{L3({"te": "కోర్సు జరుగుతోంది", "en": "Course ongoing", "hi": "Course चल रहा है"})}</span> '
+                f'<a href="{course_href}">{L3({"te": "తరగతుల్లో చేరండి →", "en": "Join the classes →", "hi": "कक्षाओं से जुड़ें →"})}</a></p>')
+    if st in ('public', 'completed'):
+        return (f'<p class="tstatus done"><span class="pill">{L3({"te": "కోర్సు పూర్తయింది", "en": "Course completed", "hi": "Course पूरा हुआ"})}</span> '
+                f'<a href="{course_href}">{L3({"te": "తరగతి వీడియోలు, నోట్స్ →", "en": "Class videos and notes →", "hi": "कक्षा वीडियो और नोट्स →"})}</a></p>')
+    return ''
+
+BG_PDF = {'te': ('పూర్తి గ్రంథం (PDF · 116 పేజీలు)', 116), 'en': ('Full text (PDF · 103 pages)', 103), 'hi': ('पूरा ग्रंथ (PDF · 110 पृष्ठ)', 110)}
+def bg_pdf_buttons(prefix):
+    """Read / Download buttons for the whole BG 1–6 book, one pair per language tab."""
+    return ''.join(read_dl(f'{prefix}bhagavad-gita-1-6-vct-{lg}.pdf', 'Bhagavad-gītā 1–6 · Sārārtha-varṣiṇī', f'📖 {BG_PDF[lg][0]}', cls='btn solid', lg=lg, small=True)
+                   for lg in LGS if os.path.exists(f'{BG_DIR}/pdf/bhagavad-gita-1-6-vct-{lg}.pdf'))
+
+def commentaries_page():
+    btn = lambda href, d: f'<a class="btn solid small" href="{href}">{L3(d)}</a>'
+    READ = {'te': 'శ్లోకం వారీగా చదవండి →', 'en': 'Read verse by verse →', 'hi': 'श्लोक-दर-श्लोक पढ़ें →'}
+    bg = ''
+    if os.path.exists(f'{BG_DIR}/text.json'):
+        chips = ''.join(f'<a class="btn ghost small" href="bg/chapter-{n}.html">{L3({"te": f"అధ్యాయం {n}", "en": f"Chapter {n}", "hi": f"अध्याय {n}"})}</a>' for n in range(1, 7))
+        bg = f"""<article class="tcard"><h2>{L3(BG_T)}{new_pill('bg')}</h2>{L3(BG_SUB, 'p', 'csub')}
+{course_status('bg-1-6', 'courses.html')}{bg_draft('draftnote small')}<p class="cmeta">తెలుగు · English · हिन्दी</p><div class="cbtns">{btn('bg/index.html', READ)}{bg_pdf_buttons('bg/').replace('btn solid', 'btn ghost')}</div><div class="cbtns chaps">{chips}</div></article>"""
+    brs = f"""<article class="tcard"><h2>{L3({"te": "భక్తిరసామృతసింధు · పూర్వ విభాగం", "en": "Bhakti-rasāmṛta-sindhu · Pūrva-vibhāga", "hi": "भक्तिरसामृतसिन्धु · पूर्व विभाग"})}</h2>
+{L3({"te": "శ్రీల రూప గోస్వామి · శ్రీల విశ్వనాథ చక్రవర్తి ఠాకుర భక్తిసారప్రదర్శినీ వ్యాఖ్యతో", "en": "Śrīla Rūpa Gosvāmī · with the Bhakti-sāra-pradarśinī commentary of Śrīla Viśvanātha Cakravartī Ṭhākura", "hi": "श्रील रूप गोस्वामी · श्रील विश्वनाथ चक्रवर्ती ठाकुर की भक्तिसारप्रदर्शिनी टीका सहित"}, 'p', 'csub')}
+{course_status('brs-purva-2026', 'brs/index.html#notes')}<p class="cmeta">తెలుగు · English</p><div class="cbtns">{btn('brs/lahari-1.html', READ)}<a class="btn ghost small" href="brs/index.html">{L3({"te": "కోర్సు పేజీ", "en": "Course page", "hi": "course पेज"})}</a></div>
+<div class="cbtns chaps">{''.join(f'<a class="btn ghost small" href="brs/lahari-{n}.html">{L3({"te": f"{n}వ లహరి", "en": f"Laharī {n}", "hi": f"लहरी {n}"})}</a>' for n in range(1, 5))}</div></article>"""
+    body = f"""<p class="eyebrow big">{L3({'en': 'COMMENTARIES', 'te': 'వ్యాఖ్యలు', 'hi': 'टीकाएँ'})}</p>
+<h1 class="page-title">{L3({'en': 'Śāstra with the ācāryas’ commentaries', 'te': 'ఆచార్యుల వ్యాఖ్యలతో శాస్త్రం', 'hi': 'आचार्यों की टीकाओं सहित शास्त्र'})}</h1>
+<p class="subtitle">{L3({'en': 'Read the texts verse by verse, with the commentary of our ācāryas – Sanskrit and translation.', 'te': 'మన ఆచార్యుల వ్యాఖ్యతో – సంస్కృతం, భావార్థంతో – గ్రంథాలను శ్లోకం వారీగా చదవండి.', 'hi': 'हमारे आचार्यों की टीका के साथ – संस्कृत और भावार्थ सहित – ग्रंथों को श्लोक-दर-श्लोक पढ़ें।'})}</p>
+<div class="tcards">{bg}{brs}</div>"""
+    return shell('Commentaries', 'Śāstra with the commentaries of our ācāryas, verse by verse', body, root='.', has_hi=True)
 
 SITE = 'https://golokvani.com/'
 
