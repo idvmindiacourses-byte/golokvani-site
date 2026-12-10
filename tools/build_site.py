@@ -901,11 +901,12 @@ def about_page():
   </div>
 </section>"""
     person = {'@context': 'https://schema.org', '@type': 'Person', 'name': 'HG Venu Gopal Prabhuji',
-              'alternateName': ['Venu Gopal Prabhuji', 'Venu Gopal Das', 'Venugopal Das', 'HG Venu Gopal Das', 'Venugopal Prabhu'],
-              'description': a['bio']['en'].split(chr(10))[0][:300], 'image': SITE + 'assets/prabhuji.jpg', 'url': SITE + 'about.html',
+              'alternateName': ['Venu Gopal Prabhuji', 'Venu Gopal Prabhu', 'HG Venu Gopal Prabhu', 'Venu Gopal Das', 'HG Venu Gopal Das', 'Venugopal Das', 'Venugopal Prabhu', 'Venugopal Prabhuji',
+                                'వేణు గోపాల్ ప్రభుజీ', 'వేణు గోపాల్ దాస్', 'వేణుగోపాల్ ప్రభు', 'वेणु गोपाल प्रभुजी', 'वेणु गोपाल दास', 'वेणुगोपाल प्रभु'],
+              'description': a['bio']['en'].split(chr(10))[0][:300], 'image': SITE + 'assets/prabhuji.jpg', 'url': SITE + 'about',
               'jobTitle': 'Co-Minister and Director of Education, ISKCON Daiva Varnasrama Ministry',
               'alumniOf': ['Banaras Hindu University', 'National Sanskrit University, Tirupati', 'Jadavpur University'],
-              'sameAs': [json.load(open('content/site/links.json', encoding='utf-8'))['youtube']]}
+              'sameAs': [u for u in ((lambda L: [L.get('youtube'), (L.get('youtube_second') or {}).get('url')])(json.load(open('content/site/links.json', encoding='utf-8')))) if u]}
     body += '<script type="application/ld+json">' + json.dumps(person, ensure_ascii=False) + '</script>'
     return shell('HG Venu Gopal Prabhuji (Venu Gopal Das)', a['bio']['en'], body, root='.', wide=True, has_hi=True)
 
