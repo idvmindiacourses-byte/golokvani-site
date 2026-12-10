@@ -707,3 +707,33 @@ details.others a { margin: 0; }
 .hsupport { margin: 36px 0 0; padding: 18px 20px; border: 1px solid var(--line, #e3dccd); border-radius: 12px; }
 .hsupport h2 { margin: 0 0 8px; font-size: 1.1rem; }
 .hsupport p { margin: 6px 0; }
+
+/* Commentaries tab, Bhagavad-gītā verses in Devanagari, Posts line */
+.hi-verse { margin: 0; font-family: "Noto Sans Devanagari", serif; font-weight: 500; font-size: 24px; line-height: 1.85; color: var(--ink); }
+@media (max-width: 560px) { .hi-verse { font-size: 20px; } }
+.srcnote { margin: 32px 0 0; font-size: 13.5px; color: var(--muted); }
+.postsline { margin: 6px 0 0; }
+.postsline a { color: var(--accent, #b5652a); text-decoration: none; font-weight: 500; }
+.tcards { display: grid; gap: 18px; margin: 28px 0 48px; }
+.tcard { padding: 22px 22px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.tcard h2 { margin: 0 0 6px; }
+.tcard .csub { margin: 0 0 6px; color: var(--muted); }
+.tcard .cbtns.chaps { margin-top: 10px; }
+.viewbar .seg button span:not(.te):not(.en):not(.hi) { display: inline; }
+.tstatus { margin: 8px 0 10px; font-size: 14.5px; color: var(--muted); line-height: 1.6; }
+.tstatus .pill { display: inline-block; margin-right: 6px; padding: 2px 10px; border-radius: 99px; font-size: 12.5px; font-weight: 600; letter-spacing: .02em; }
+.tstatus.soon .pill { background: #f6e7c8; color: #7a4d00; }
+.tstatus.live .pill { background: #d7efdc; color: #1d6b34; }
+.tstatus.done .pill { background: var(--band); color: var(--ink); }
+.tstatus a { color: var(--accent, #b5652a); text-decoration: none; font-weight: 500; }
+.newpill { display: inline-block; margin-left: 5px; padding: 1px 7px; border-radius: 99px; background: #c0392b; color: #fff; font-size: 10.5px; font-weight: 700; letter-spacing: .03em; vertical-align: 2px; }
+.newpill[hidden], .newsstrip[hidden], .newsstrip li[hidden] { display: none !important; }
+.newsstrip { list-style: none; margin: 16px auto 0; padding: 0; max-width: 640px; display: grid; gap: 8px; }
+.newsstrip li a { display: block; padding: 10px 14px; border: 1px solid var(--line); border-left: 4px solid #c0392b; border-radius: 10px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 15px; line-height: 1.5; text-align: left; }
+.newsstrip li a b { color: #c0392b; }
+[data-lang="te"] .newsstrip li:not(.has-te), [data-lang="en"] .newsstrip li:not(.has-en), [data-lang="hi"] .newsstrip li:not(.has-hi) { display: none; }
+.draftnote { margin: 12px 0 16px; padding: 10px 14px; border-left: 4px solid #d4a017; background: #fbf3dc; border-radius: 8px; color: #5c4a12; }
+.draftnote p { margin: 0; font-size: 14.5px; line-height: 1.6; }
+.draftnote.small { padding: 7px 12px; }
+.draftnote.small p { font-size: 13px; }
+[data-theme="dark"] .draftnote { background: #3a3220; color: #f0dfb0; }

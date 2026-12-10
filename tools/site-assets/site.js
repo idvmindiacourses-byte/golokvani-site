@@ -26,12 +26,12 @@
   function setView(w) {
     root.setAttribute('data-view', w);
     document.querySelectorAll('[data-set-view]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set-view') === w ? 'true' : 'false'); });
-    try { localStorage.setItem('view', w); } catch (e) {}
+    try { localStorage.setItem('view2', w); } catch (e) {}
   }
   document.querySelectorAll('[data-set-view]').forEach(function (b) {
     b.addEventListener('click', function () { setView(b.getAttribute('data-set-view')); });
   });
-  setView(root.getAttribute('data-view') || 'default');
+  setView(root.getAttribute('data-view') || 'advanced');
   var hidden = [];
   try { hidden = JSON.parse(localStorage.getItem('hide') || '[]'); } catch (e) {}
   function applyHidden() {
@@ -135,5 +135,17 @@
       ev.prompt();
       ev.userChoice.then(function (r) { if (r.outcome === 'accepted') { mark(); show(false); } ev = null; });
     });
+  });
+})();
+// "New" labels and the homepage news strip: shown for 30 days after their date, then hidden by themselves.
+(function () {
+  var now = Date.now(), DAYS = 30;
+  document.querySelectorAll('[data-new]').forEach(function (el) {
+    var t = Date.parse(el.getAttribute('data-new') + 'T00:00:00+05:30');
+    if (!isNaN(t) && now - t < DAYS * 864e5) el.hidden = false;
+  });
+  document.querySelectorAll('.newsstrip').forEach(function (ul) {
+    var lang = document.documentElement.getAttribute('data-lang');
+    if (ul.querySelector('li:not([hidden])')) ul.hidden = false;
   });
 })();
