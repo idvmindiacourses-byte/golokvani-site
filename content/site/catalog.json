@@ -165,6 +165,503 @@
   {
    "group": "bg",
    "title": {
+    "en": "Gītā Sārārtha Leśaḥ · Part 1",
+    "te": "గీతా సారార్థ లేశః · భాగం 1",
+    "hi": "गीता सारार्थ लेशः · भाग 1"
+   },
+   "subtitle": {
+    "en": "Bhagavad-gītā, chapters 1–6 · Telugu course, May–August 2023",
+    "te": "భగవద్గీత 1–6 అధ్యాయాలు · తెలుగు కోర్సు, మే–ఆగస్టు 2023"
+   },
+   "source": {
+    "en": "Class notes of all 53 sessions",
+    "te": "53 సెషన్ల తరగతి నోట్స్"
+   },
+   "playlist": "https://www.youtube.com/playlist?list=PLcV-SllwAbfemOxyAERR_t8GOEduNHCOB",
+   "files": [
+    {
+     "title": {
+      "en": "Session 1",
+      "te": "సెషన్ 1"
+     },
+     "file": "gsl-1/session-01-te.pdf",
+     "language": "te",
+     "pages": 12
+    },
+    {
+     "title": {
+      "en": "Session 2",
+      "te": "సెషన్ 2"
+     },
+     "file": "gsl-1/session-02-te.pdf",
+     "language": "te",
+     "pages": 11
+    },
+    {
+     "title": {
+      "en": "Session 3",
+      "te": "సెషన్ 3"
+     },
+     "file": "gsl-1/session-03-te.pdf",
+     "language": "te",
+     "pages": 8
+    },
+    {
+     "title": {
+      "en": "Session 4",
+      "te": "సెషన్ 4"
+     },
+     "file": "gsl-1/session-04-te.pdf",
+     "language": "te",
+     "pages": 11
+    },
+    {
+     "title": {
+      "en": "Session 5",
+      "te": "సెషన్ 5"
+     },
+     "file": "gsl-1/session-05-te.pdf",
+     "language": "te",
+     "pages": 13
+    },
+    {
+     "title": {
+      "en": "Session 6",
+      "te": "సెషన్ 6"
+     },
+     "file": "gsl-1/session-06-te.pdf",
+     "language": "te",
+     "pages": 12
+    },
+    {
+     "title": {
+      "en": "Session 7",
+      "te": "సెషన్ 7"
+     },
+     "file": "gsl-1/session-07-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 8",
+      "te": "సెషన్ 8"
+     },
+     "file": "gsl-1/session-08-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 9",
+      "te": "సెషన్ 9"
+     },
+     "file": "gsl-1/session-09-te.pdf",
+     "language": "te",
+     "pages": 11
+    },
+    {
+     "title": {
+      "en": "Session 10",
+      "te": "సెషన్ 10"
+     },
+     "file": "gsl-1/session-10-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 11",
+      "te": "సెషన్ 11"
+     },
+     "file": "gsl-1/session-11-te.pdf",
+     "language": "te",
+     "pages": 13
+    },
+    {
+     "title": {
+      "en": "Session 12",
+      "te": "సెషన్ 12"
+     },
+     "file": "gsl-1/session-12-te.pdf",
+     "language": "te",
+     "pages": 9
+    },
+    {
+     "title": {
+      "en": "Session 13",
+      "te": "సెషన్ 13"
+     },
+     "file": "gsl-1/session-13-te.pdf",
+     "language": "te",
+     "pages": 11
+    },
+    {
+     "title": {
+      "en": "Session 14",
+      "te": "సెషన్ 14"
+     },
+     "file": "gsl-1/session-14-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 15",
+      "te": "సెషన్ 15"
+     },
+     "file": "gsl-1/session-15-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 16",
+      "te": "సెషన్ 16"
+     },
+     "file": "gsl-1/session-16-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 17",
+      "te": "సెషన్ 17"
+     },
+     "file": "gsl-1/session-17-te.pdf",
+     "language": "te",
+     "pages": 4
+    },
+    {
+     "title": {
+      "en": "Session 18",
+      "te": "సెషన్ 18"
+     },
+     "file": "gsl-1/session-18-te.pdf",
+     "language": "te",
+     "pages": 8
+    },
+    {
+     "title": {
+      "en": "Session 19",
+      "te": "సెషన్ 19"
+     },
+     "file": "gsl-1/session-19-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 20",
+      "te": "సెషన్ 20"
+     },
+     "file": "gsl-1/session-20-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 21",
+      "te": "సెషన్ 21"
+     },
+     "file": "gsl-1/session-21-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 22",
+      "te": "సెషన్ 22"
+     },
+     "file": "gsl-1/session-22-te.pdf",
+     "language": "te",
+     "pages": 11
+    },
+    {
+     "title": {
+      "en": "Session 23",
+      "te": "సెషన్ 23"
+     },
+     "file": "gsl-1/session-23-te.pdf",
+     "language": "te",
+     "pages": 28
+    },
+    {
+     "title": {
+      "en": "Session 24",
+      "te": "సెషన్ 24"
+     },
+     "file": "gsl-1/session-24-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 25",
+      "te": "సెషన్ 25"
+     },
+     "file": "gsl-1/session-25-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 26 · BG 3.6–9",
+      "te": "సెషన్ 26 · భగవద్గీత 3.6–9"
+     },
+     "file": "gsl-1/session-26-te.pdf",
+     "language": "te",
+     "pages": 5
+    },
+    {
+     "title": {
+      "en": "Session 27 · BG 3.10–13",
+      "te": "సెషన్ 27 · భగవద్గీత 3.10–13"
+     },
+     "file": "gsl-1/session-27-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 28",
+      "te": "సెషన్ 28"
+     },
+     "file": "gsl-1/session-28-te.pdf",
+     "language": "te",
+     "pages": 3
+    },
+    {
+     "title": {
+      "en": "Session 29 · BG 3.14–19",
+      "te": "సెషన్ 29 · భగవద్గీత 3.14–19"
+     },
+     "file": "gsl-1/session-29-te.pdf",
+     "language": "te",
+     "pages": 9
+    },
+    {
+     "title": {
+      "en": "Session 30 · BG 3.20–26",
+      "te": "సెషన్ 30 · భగవద్గీత 3.20–26"
+     },
+     "file": "gsl-1/session-30-te.pdf",
+     "language": "te",
+     "pages": 10
+    },
+    {
+     "title": {
+      "en": "Session 31 · BG 3.27–32",
+      "te": "సెషన్ 31 · భగవద్గీత 3.27–32"
+     },
+     "file": "gsl-1/session-31-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 32 · BG 3.33–34",
+      "te": "సెషన్ 32 · భగవద్గీత 3.33–34"
+     },
+     "file": "gsl-1/session-32-te.pdf",
+     "language": "te",
+     "pages": 9
+    },
+    {
+     "title": {
+      "en": "Session 33 · BG 3.35–43",
+      "te": "సెషన్ 33 · భగవద్గీత 3.35–43"
+     },
+     "file": "gsl-1/session-33-te.pdf",
+     "language": "te",
+     "pages": 10
+    },
+    {
+     "title": {
+      "en": "Session 34 · BG 3 · Q&A",
+      "te": "సెషన్ 34 · భగవద్గీత 3వ అధ్యాయం · Q&A"
+     },
+     "file": "gsl-1/session-34-te.pdf",
+     "language": "te",
+     "pages": 13
+    },
+    {
+     "title": {
+      "en": "Session 35 · BG 4.1–6",
+      "te": "సెషన్ 35 · భగవద్గీత 4.1–6"
+     },
+     "file": "gsl-1/session-35-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 36 · BG 4.6",
+      "te": "సెషన్ 36 · భగవద్గీత 4.6"
+     },
+     "file": "gsl-1/session-36-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 37 · BG 4.6–9",
+      "te": "సెషన్ 37 · భగవద్గీత 4.6–9"
+     },
+     "file": "gsl-1/session-37-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 38 · BG 4.9–10",
+      "te": "సెషన్ 38 · భగవద్గీత 4.9–10"
+     },
+     "file": "gsl-1/session-38-te.pdf",
+     "language": "te",
+     "pages": 5
+    },
+    {
+     "title": {
+      "en": "Session 39 · BG 4.11–15",
+      "te": "సెషన్ 39 · భగవద్గీత 4.11–15"
+     },
+     "file": "gsl-1/session-39-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 40 · BG 4.15–24",
+      "te": "సెషన్ 40 · భగవద్గీత 4.15–24"
+     },
+     "file": "gsl-1/session-40-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 41 · BG 4.25–30",
+      "te": "సెషన్ 41 · భగవద్గీత 4.25–30"
+     },
+     "file": "gsl-1/session-41-te.pdf",
+     "language": "te",
+     "pages": 8
+    },
+    {
+     "title": {
+      "en": "Session 42 · BG 4.31–42",
+      "te": "సెషన్ 42 · భగవద్గీత 4.31–42"
+     },
+     "file": "gsl-1/session-42-te.pdf",
+     "language": "te",
+     "pages": 8
+    },
+    {
+     "title": {
+      "en": "Session 43",
+      "te": "సెషన్ 43"
+     },
+     "file": "gsl-1/session-43-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 44 · BG 5.1–12",
+      "te": "సెషన్ 44 · భగవద్గీత 5.1–12"
+     },
+     "file": "gsl-1/session-44-te.pdf",
+     "language": "te",
+     "pages": 9
+    },
+    {
+     "title": {
+      "en": "Session 45 · BG 5.13–17",
+      "te": "సెషన్ 45 · భగవద్గీత 5.13–17"
+     },
+     "file": "gsl-1/session-45-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 46 · BG 5.18–20",
+      "te": "సెషన్ 46 · భగవద్గీత 5.18–20"
+     },
+     "file": "gsl-1/session-46-te.pdf",
+     "language": "te",
+     "pages": 9
+    },
+    {
+     "title": {
+      "en": "Session 47 · BG 5.21–29",
+      "te": "సెషన్ 47 · భగవద్గీత 5.21–29"
+     },
+     "file": "gsl-1/session-47-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 48 · BG 6.1–8",
+      "te": "సెషన్ 48 · భగవద్గీత 6.1–8"
+     },
+     "file": "gsl-1/session-48-te.pdf",
+     "language": "te",
+     "pages": 7
+    },
+    {
+     "title": {
+      "en": "Session 49 · BG 6.9–15",
+      "te": "సెషన్ 49 · భగవద్గీత 6.9–15"
+     },
+     "file": "gsl-1/session-49-te.pdf",
+     "language": "te",
+     "pages": 5
+    },
+    {
+     "title": {
+      "en": "Session 50 · BG 6.16–25",
+      "te": "సెషన్ 50 · భగవద్గీత 6.16–25"
+     },
+     "file": "gsl-1/session-50-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 51 · BG 6.26–35",
+      "te": "సెషన్ 51 · భగవద్గీత 6.26–35"
+     },
+     "file": "gsl-1/session-51-te.pdf",
+     "language": "te",
+     "pages": 6
+    },
+    {
+     "title": {
+      "en": "Session 52 · BG 6.36–44",
+      "te": "సెషన్ 52 · భగవద్గీత 6.36–44"
+     },
+     "file": "gsl-1/session-52-te.pdf",
+     "language": "te",
+     "pages": 5
+    },
+    {
+     "title": {
+      "en": "Session 53 · BG 6.45–47",
+      "te": "సెషన్ 53 · భగవద్గీత 6.45–47"
+     },
+     "file": "gsl-1/session-53-te.pdf",
+     "language": "te",
+     "pages": 3
+    }
+   ],
+   "id": "gsl-1"
+  },
+  {
+   "group": "bg",
+   "title": {
     "en": "Gītā Sārārtha Leśaḥ · Part 3",
     "te": "గీతా సారార్థ లేశః · భాగం 3",
     "hi": "गीता सारार्थ लेशः · भाग 3"
