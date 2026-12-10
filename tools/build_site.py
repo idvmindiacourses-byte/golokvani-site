@@ -555,7 +555,6 @@ def material_page():
     body = f"""<p class="eyebrow big">{L3({'en': 'STUDY MATERIAL', 'te': 'Study material', 'hi': 'Study material'})}</p>
 <h1 class="page-title">{L3({'en': 'Study material', 'te': 'Study material', 'hi': 'Study material'})}</h1>
 <p class="subtitle">{L3({'en': 'Books and notes from the classes of HG Venu Gopal Prabhuji, free to read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల పుస్తకాలు, నోట్స్ – ఉచితంగా చదవండి, Download చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं की पुस्तकें और नोट्स – मुफ़्त पढ़ें और Download करें'})}</p>
-<p class="vnote">{L3({'en': 'Notes are shared topic-wise and may be from another batch of the same course.', 'te': 'నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి; అవి అదే కోర్సు యొక్క వేరే బ్యాచ్ నుండి కావచ్చు.', 'hi': 'नोट्स विषय के अनुसार दिए गए हैं और उसी course के किसी अन्य बैच से हो सकते हैं।'})}</p>
 {L3(TEACH, 'p', 'teach')}
 {empty}
 <nav class="mjump" aria-label="Sections">{jump}</nav>
@@ -641,6 +640,7 @@ def videos_page():
 <h1 class="page-title">{L3({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'})}</h1>
 <p class="subtitle">{L3({'en': 'Courses by HG Venu Gopal Prabhuji on YouTube', 'te': 'HG Venu Gopal Prabhuji కోర్సులు – YouTubeలో', 'hi': 'HG Venu Gopal Prabhuji के courses – YouTube पर'})}</p>
 <div class="cbtns"><a class="btn solid" href="{k['youtube']}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube-white.png" alt="" width="26" height="18"> {L3({'en': 'Golok Vani YouTube channel', 'te': 'గోలోక్ వాణి YouTube channel', 'hi': 'गोलोक वाणी YouTube channel'})}</a>{(chr(60) + 'a class="btn ghost" href="' + k["youtube_second"]["url"] + '" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> ' + esc(k["youtube_second"]["name"]) + '</a>') if k.get("youtube_second") else ""}</div>{L3(YT2_DESC, "p", "ytsecond") if k.get("youtube_second") else ""}
+<p class="vnote">{L3({'en': 'Some videos have notes linked with them. The notes are arranged by topic, so they may come from a different batch of the same course.', 'te': 'కొన్ని వీడియోలకు నోట్స్ కూడా జతచేయబడ్డాయి. ఈ నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి, కాబట్టి అవి అదే కోర్సు యొక్క వేరే బ్యాచ్‌వి కావచ్చు.', 'hi': 'कुछ वीडियो के साथ नोट्स भी दिए गए हैं। ये नोट्स विषय के अनुसार हैं, इसलिए ये उसी course के किसी दूसरे बैच के हो सकते हैं।'})}</p>
 {youtube_list(load_videos() or c.get('youtube_courses', []))}
 <div style="height:40px"></div>"""
     return shell('Class videos', 'Courses by HG Venu Gopal Prabhuji on YouTube', body, root='.', wide=True, has_hi=True)
