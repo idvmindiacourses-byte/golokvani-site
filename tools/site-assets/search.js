@@ -78,10 +78,10 @@
     });
     // courses on the Videos page and books on the Study material page (titles in Roman, Telugu or Hindi)
     site.forEach(function (x) {
-      var hay = roman ? x.t.en + ' ' + (x.s || '') : (x.t.te || '') + ' ' + (x.t.hi || '');
+      var hay = roman ? (x.t.en || '') + ' ' + (x.s || '') : (x.t.te || '') + ' ' + (x.t.hi || '');
       if (find(hay, roman ? term : tterm, roman) < 0) return;
-      var own = x.t[lang()], title = own && own !== x.t.en ? own + ' · ' + x.t.en : x.t.en;
-      var kind = x.k === 'video' ? { te: 'తరగతి వీడియోలు', en: 'Class videos', hi: 'कक्षा वीडियो' } : { te: 'Study material', en: 'Study material', hi: 'Study material' };
+      var own = x.t[lang()], title = x.k === 'article' ? (own || x.t.en) : (own && own !== x.t.en ? own + ' · ' + x.t.en : x.t.en);
+      var kind = x.k === 'video' ? { te: 'తరగతి వీడియోలు', en: 'Class videos', hi: 'कक्षा वीडियो' } : x.k === 'article' ? { te: 'వ్యాసాలు', en: 'Articles', hi: 'लेख' } : { te: 'Study material', en: 'Study material', hi: 'Study material' };
       var meta = t(kind) + (x.l && x.l.length ? ' · ' + x.l.map(function (l) { return LN[l]; }).join(', ') : '') + (x.m ? ' · ' + x.m : '');
       res.push({ score: 30, html: row(x.u, title, meta, '', x.s ? esc(x.s) : '') });
     });

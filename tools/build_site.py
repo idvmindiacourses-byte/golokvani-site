@@ -74,7 +74,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{root}/index.html"><span class="dot"></span>Golok Vani</a>
-    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span>{new_pill("commentaries")}</a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
+    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span>{new_pill("commentaries")}</a><a href="{root}/articles.html"><span lang="te" class="te">వ్యాసాలు</span><span lang="en" class="en">Articles</span><span lang="hi" class="hi">लेख</span>{new_pill("articles")}</a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
     <div class="tools">
       <a class="icon" href="{root}/help.html" aria-label="How to use this site" title="How to use this site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.4-2.7 4.1"/><circle cx="12" cy="17.6" r=".6" fill="currentColor"/></svg></a>
       <a class="icon" href="{root}/search.html" aria-label="Search" title="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
@@ -101,7 +101,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
     <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span class="offered">Courses offered by<br><span class="orgname">ISKCON Daiva Varṇāśrama Ministry&nbsp;– India</span></span></p>
     <img class="idvm" src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="72">
   </div>
-  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support"><span lang="te" class="te">వెబ్‌సైట్ సపోర్ట్</span><span lang="en" class="en">Website support</span><span lang="hi" class="hi">वेबसाइट सपोर्ट</span></a></nav></div>
+  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span></a><a href="{root}/articles.html"><span lang="te" class="te">వ్యాసాలు</span><span lang="en" class="en">Articles</span><span lang="hi" class="hi">लेख</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support"><span lang="te" class="te">వెబ్‌సైట్ సపోర్ట్</span><span lang="en" class="en">Website support</span><span lang="hi" class="hi">वेबसाइट सपोर्ट</span></a></nav></div>
 </div></footer>
 <script src="{root}/assets/site.js"></script>
 </body>
@@ -636,6 +636,113 @@ def posts_pages(out_root):
     open(os.path.join(out_root, 'posts.html'), 'w', encoding='utf-8').write(
         shell('Posts', 'Posts from the Golok Vani WhatsApp channels', body, root='.', wide=True, has_hi=True))
 
+# ---------- Articles tab (content/articles/: one folder per article with en/te/hi Word files) ----------
+ART = 'content/articles'
+ARTW = {'en': 'Articles', 'te': 'వ్యాసాలు', 'hi': 'लेख'}
+ART_SUB = {'en': 'Short, simple reads based on the classes of HG Venu Gopal Prabhuji',
+           'te': 'HG Venu Gopal Prabhuji classes ఆధారంగా చిన్న, సులభమైన వ్యాసాలు',
+           'hi': 'HG Venu Gopal Prabhuji की classes पर आधारित छोटे, सरल लेख'}
+ART_MORE = {'en': 'Read →', 'te': 'చదవండి →', 'hi': 'पढ़ें →'}
+
+def docx_article(path):
+    """A Word file → {'title', 'paras': [html], 'kinds': ['p'|'h'|'q']}. Standard library only (no Word needed)."""
+    import zipfile, xml.etree.ElementTree as ET
+    W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
+    root = ET.fromstring(zipfile.ZipFile(path).read('word/document.xml'))
+    title, out = '', []
+    for p in root.iter(W + 'p'):
+        st = p.find(f'{W}pPr/{W}pStyle')
+        style = st.get(W + 'val') if st is not None else ''
+        h = ''
+        for r in p.iter(W + 'r'):
+            rp = r.find(W + 'rPr')
+            b = rp is not None and rp.find(W + 'b') is not None and rp.find(W + 'b').get(W + 'val') not in ('0', 'false')
+            i = rp is not None and rp.find(W + 'i') is not None and rp.find(W + 'i').get(W + 'val') not in ('0', 'false')
+            for el in r:
+                if el.tag == W + 't':
+                    t = html.escape(el.text or '', quote=False)
+                    if i: t = f'<i>{t}</i>'
+                    if b: t = f'<b>{t}</b>'
+                    h += t
+                elif el.tag == W + 'br': h += '<br>'
+                elif el.tag == W + 'tab': h += ' '
+        h = h.replace('</i><i>', '').replace('</b><b>', '').strip()
+        if not h: continue
+        if style in ('Heading1', 'Title') and not title:
+            title = re.sub(r'<[^>]+>', '', h); continue
+        if not title and 'Simple reads' in h: continue          # the "Golok Vani · Simple reads" kicker line
+        kind = 'h' if style.startswith('Heading') else ('q' if style in ('BlockText', 'Quote', 'IntenseQuote') else 'p')
+        out.append((kind, h))
+    return {'title': html.unescape(title), 'blocks': out}
+
+def load_articles():
+    if not os.path.exists(f'{ART}/articles.json'): return []
+    arts = []
+    for a in json.load(open(f'{ART}/articles.json', encoding='utf-8'))['articles']:
+        langs = {lg: docx_article(f'{ART}/{a["slug"]}/{lg}.docx') for lg in ('te', 'en', 'hi') if os.path.exists(f'{ART}/{a["slug"]}/{lg}.docx')}
+        if langs: arts.append({**a, 'langs': langs})
+    return arts
+
+def article_body(doc, n_source):
+    blocks = doc['blocks']
+    main, src = (blocks[:-n_source], blocks[-n_source:]) if n_source else (blocks, [])
+    out, quote = '', []
+    def flush():
+        nonlocal out, quote
+        if quote: out += '<blockquote>' + ''.join(f'<p>{q}</p>' for q in quote) + '</blockquote>'; quote = []
+    for kind, h in main:
+        if kind == 'q': quote.append(h); continue
+        flush()
+        out += f'<h2>{h}</h2>' if kind == 'h' else f'<p>{h}</p>'
+    flush()
+    if src: out += '<div class="artsource">' + ''.join(f'<p>{h}</p>' for _, h in src) + '</div>'
+    return out
+
+def article_summary(doc):
+    p = next((h for k, h in doc['blocks'] if k == 'p'), '')
+    return html.unescape(re.sub(r'<[^>]+>', '', p))
+
+def articles_pages(out_root):
+    arts = load_articles()
+    os.makedirs(os.path.join(out_root, 'articles'), exist_ok=True)
+    cards = ''
+    for a in arts:
+        L = a['langs']; d = nice_date(a['date'])
+        has = ' '.join('has-' + lg for lg in L)
+        cards += (f'<article class="tcard artcard {has}">' + ''.join(
+            f'<div class="{lg}" lang="{lg}"><h2><a href="articles/{a["slug"]}.html">{esc(L[lg]["title"])}</a></h2>'
+            f'<p class="csub">{esc(article_summary(L[lg]))}</p><p class="cmeta">{d[lg]}</p>'
+            f'<div class="cbtns"><a class="btn solid small" href="articles/{a["slug"]}.html">{ART_MORE[lg]}</a></div></div>'
+            for lg in L) + '</article>')
+        # the article page: each language tab shows its own text
+        page = (f'<p class="crumbs"><a href="../articles.html">{L3(ARTW)}</a></p>'
+                + ''.join(f'<div class="{lg}" lang="{lg}"><h1 class="page-title">{esc(L[lg]["title"])}</h1><p class="subtitle">{d[lg]}</p>'
+                          f'<div class="notes-body article">{article_body(L[lg], a.get("source_paras", 0))}</div></div>' for lg in L)
+                + f'<p class="artback"><a class="btn ghost small" href="../articles.html">← {L3(ARTW)}</a></p>')
+        missing = [lg for lg in ('te', 'en', 'hi') if lg not in L]
+        if missing:   # a tab without this article: say so and offer the others
+            page += ''.join(f'<div class="{lg} mempty" lang="{lg}"><p>{ {"te": "ఈ వ్యాసం తెలుగులో ఇంకా లేదు.", "en": "This article is not yet in English.", "hi": "यह लेख अभी हिन्दी में नहीं है।"}[lg] }</p>'
+                            + ''.join(f'<a class="btn ghost small" href="#" data-set-lang="{o}">{LANG_NAMES[o]}</a>' for o in L) + '</div>' for lg in missing)
+        en = L.get('en') or next(iter(L.values()))
+        url = f'{SITE}articles/{a["slug"]}'
+        ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en['title'][:110], 'description': article_summary(en)[:300],
+              'inLanguage': [{'te': 'te-IN', 'en': 'en', 'hi': 'hi-IN'}[lg] for lg in L],
+              'alternativeHeadline': [d['title'] for lg, d in L.items() if d is not en],
+              'datePublished': a['date'], 'dateModified': a.get('updated', a['date']), 'url': url, 'mainEntityOfPage': url,
+              'image': f'{SITE}assets/og-image.jpg',
+              'author': {'@type': 'Person', 'name': 'HG Venu Gopal Prabhuji', 'url': f'{SITE}about'},
+              'publisher': {'@type': 'Organization', 'name': 'Golok Vani', 'url': SITE, 'logo': {'@type': 'ImageObject', 'url': f'{SITE}assets/icons/icon-512.png'}}}
+        page += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
+        out = shell(en['title'], article_summary(en), page, root='..', has_hi=True)
+        out = out.replace('<meta property="og:type" content="website">', f'<meta property="og:type" content="article">\n<meta property="article:published_time" content="{a["date"]}">', 1)
+        open(os.path.join(out_root, 'articles', f'{a["slug"]}.html'), 'w', encoding='utf-8').write(out)
+    body = f"""<p class="eyebrow big">{L3({k: v.upper() if k == 'en' else v for k, v in ARTW.items()})}</p>
+<h1 class="page-title">{L3(ARTW)}</h1>
+<p class="subtitle">{L3(ART_SUB)}</p>
+<div class="tcards">{cards}</div>"""
+    open(os.path.join(out_root, 'articles.html'), 'w', encoding='utf-8').write(
+        shell('Articles', ART_SUB['en'], body, root='.', has_hi=True))
+
 def site_search_index(out_root):
     """assets/search-site.json: Videos courses and Study material books, searchable in all three languages."""
     c = json.load(open('content/site/catalog.json', encoding='utf-8'))
@@ -647,6 +754,9 @@ def site_search_index(out_root):
         langs = sorted({f.get('language') for f in m.get('files', []) if f.get('language')})
         items.append({'k': 'material', 'u': 'material.html', 't': m['title'], 'l': langs,
                       's': (m.get('subtitle') or {}).get('en', '')})
+    for a in load_articles():
+        items.append({'k': 'article', 'u': f'articles/{a["slug"]}.html', 't': {lg: d['title'] for lg, d in a['langs'].items()},
+                      'l': sorted(a['langs']), 's': article_summary(a['langs'].get('en') or next(iter(a['langs'].values())))[:160]})
     json.dump(items, open(os.path.join(out_root, 'assets', 'search-site.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 def videos_page():
@@ -1012,6 +1122,7 @@ def site_pages(out_root='public', slugs=('brs',)):
     site_search_index(out_root)
     open(os.path.join(out_root, 'material.html'), 'w', encoding='utf-8').write(material_page())
     posts_pages(out_root)
+    articles_pages(out_root)
     bg_pages(out_root)
     open(os.path.join(out_root, 'commentaries.html'), 'w', encoding='utf-8').write(commentaries_page())
     if os.path.isdir('content/site/material'):

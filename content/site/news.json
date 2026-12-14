@@ -1,8 +1,34 @@
 [
- {"date": "2026-12-10", "href": "bg/index.html", "pill": ["commentaries", "bg"],
-  "text": {"en": "Bhagavad-gītā chapters 1–6 with Śrīla Viśvanātha Cakravartī Ṭhākura’s commentary",
-           "te": "శ్రీల విశ్వనాథ చక్రవర్తి ఠాకుర వ్యాఖ్యతో భగవద్గీత 1–6 అధ్యాయాలు",
-           "hi": "श्रील विश्वनाथ चक्रवर्ती ठाकुर की टीका सहित भगवद्गीता अध्याय 1–6"}},
- {"date": "2026-12-10", "href": "material.html#gsl-1",
-  "text": {"te": "గీతా సారార్థ లేశః భాగం 1 – 53 సెషన్ల తరగతి నోట్స్"}}
+ {
+  "date": "2026-12-14",
+  "href": "articles/taking-shelter-of-krishna.html",
+  "pill": [
+   "articles"
+  ],
+  "text": {
+   "en": "Article – What does it really mean to take shelter of Kṛṣṇa?",
+   "te": "వ్యాసం – కృష్ణుని శరణు పొందడం అంటే అసలు అర్థం ఏమిటి?",
+   "hi": "लेख – कृष्ण की शरण लेने का वास्तव में क्या अर्थ है?"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "href": "bg/index.html",
+  "pill": [
+   "commentaries",
+   "bg"
+  ],
+  "text": {
+   "en": "Bhagavad-gītā chapters 1–6 with Śrīla Viśvanātha Cakravartī Ṭhākura’s commentary",
+   "te": "శ్రీల విశ్వనాథ చక్రవర్తి ఠాకుర వ్యాఖ్యతో భగవద్గీత 1–6 అధ్యాయాలు",
+   "hi": "श्रील विश्वनाथ चक्रवर्ती ठाकुर की टीका सहित भगवद्गीता अध्याय 1–6"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "href": "material.html#gsl-1",
+  "text": {
+   "te": "గీతా సారార్థ లేశః భాగం 1 – 53 సెషన్ల తరగతి నోట్స్"
+  }
+ }
 ]

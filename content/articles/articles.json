@@ -1,0 +1,6 @@
+{
+ "_help": "Articles tab. One folder per article in content/articles/<slug>/ with en.docx, te.docx, hi.docx (any that exist). The Word file's Heading 1 is the title, the first paragraph the summary; a first line 'Golok Vani · Simple reads' is skipped. 'source_paras': how many paragraphs at the end are the source / about-the-teacher notes (shown small). Newest first.",
+ "articles": [
+  {"slug": "taking-shelter-of-krishna", "date": "2026-12-14", "source_paras": 2}
+ ]
+}
