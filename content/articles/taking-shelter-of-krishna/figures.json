@@ -1,0 +1,160 @@
+{
+ "_help": "Diagrams for this article, in each language. type hub = one centre with items around it; type exchange = two boxes with an arrow. Put one where the Word file has a line [diagram: <id>], or use before_heading (n-th heading, 1 = first) or at: end.",
+ "figures": [
+  {
+   "id": "six-signs",
+   "type": "hub",
+   "before_heading": 3,
+   "center": {
+    "en": {
+     "k": "4 · the heart (aṅgī)",
+     "t": "Choosing Him as my only protector",
+     "s": "goptṛtve varaṇam"
+    },
+    "te": {
+     "k": "4 · హృదయం (అంగీ)",
+     "t": "ఆయన్నే ఏకైక రక్షకుడిగా ఎంచుకోవడం",
+     "s": "గోప్తృత్వే వరణమ్"
+    },
+    "hi": {
+     "k": "4 · हृदय (अंगी)",
+     "t": "केवल उन्हीं को अपना रक्षक चुनना",
+     "s": "गोप्तृत्वे वरणम्"
+    }
+   },
+   "items": [
+    {
+     "n": "1",
+     "t": {
+      "en": "Doing what pleases Him",
+      "te": "భగవంతునికి ఇష్టమైనది చేయడం",
+      "hi": "भगवान को जो प्रिय हो, वही करना"
+     },
+     "s": {
+      "en": "ānukūlyasya saṅkalpaḥ",
+      "te": "ఆనుకూల్యస్య సంకల్పః",
+      "hi": "आनुकूल्यस्य सङ्कल्पः"
+     }
+    },
+    {
+     "n": "2",
+     "t": {
+      "en": "Rejecting what displeases Him",
+      "te": "ఆయనకు నచ్చనిది విడిచిపెట్టడం",
+      "hi": "जो उन्हें अप्रिय हो, उसका त्याग"
+     },
+     "s": {
+      "en": "prātikūlyasya varjanam",
+      "te": "ప్రాతికూల్యస్య వర్జనమ్",
+      "hi": "प्रातिकूल्यस्य वर्जनम्"
+     }
+    },
+    {
+     "n": "3",
+     "t": {
+      "en": "Faith He will protect",
+      "te": "ఆయన రక్షిస్తారనే విశ్వాసం",
+      "hi": "यह विश्वास कि वे रक्षा करेंगे"
+     },
+     "s": {
+      "en": "rakṣiṣyatīti viśvāsaḥ",
+      "te": "రక్షిష్యతీతి విశ్వాసః",
+      "hi": "रक्षिष्यतीति विश्वासः"
+     }
+    },
+    {
+     "n": "5",
+     "t": {
+      "en": "Offering ourselves fully",
+      "te": "మనల్ని మనం పూర్తిగా అర్పించుకోవడం",
+      "hi": "स्वयं को पूरी तरह अर्पित करना"
+     },
+     "s": {
+      "en": "ātma-nikṣepaḥ",
+      "te": "ఆత్మనిక్షేపః",
+      "hi": "आत्मनिक्षेपः"
+     }
+    },
+    {
+     "n": "6",
+     "t": {
+      "en": "Humility",
+      "te": "దైన్యం",
+      "hi": "दीनता"
+     },
+     "s": {
+      "en": "kārpaṇyam",
+      "te": "కార్పణ్యమ్",
+      "hi": "कार्पण्यम्"
+     }
+    }
+   ],
+   "caption": {
+    "en": "Śaraṇāgati has one heart and five limbs. The heart is choosing Kṛṣṇa as our protector.",
+    "te": "శరణాగతికి ఒక హృదయం, ఐదు అంగాలు. కృష్ణుని మన రక్షకుడిగా ఎంచుకోవడమే ఆ హృదయం.",
+    "hi": "शरणागति का एक हृदय है और पाँच अंग। कृष्ण को अपना रक्षक चुनना ही वह हृदय है।"
+   }
+  },
+  {
+   "id": "exchange",
+   "type": "exchange",
+   "at": "end",
+   "left": {
+    "k": {
+     "en": "OUR PART",
+     "te": "మన వంతు",
+     "hi": "हमारा काम"
+    },
+    "t": {
+     "en": "Choose Him, and Him alone, as our protector",
+     "te": "ఆయన్ని, ఆయన్నొక్కరినే, మన రక్షకుడిగా ఎంచుకోవడం",
+     "hi": "उन्हें, और केवल उन्हीं को, अपना रक्षक चुनना"
+    },
+    "s": {
+     "en": "mām ekaṁ śaraṇaṁ vraja",
+     "te": "మామేకం శరణం వ్రజ",
+     "hi": "मामेकं शरणं व्रज"
+    }
+   },
+   "right": {
+    "k": {
+     "en": "HIS PART",
+     "te": "ఆయన వంతు",
+     "hi": "उनका काम"
+    },
+    "items": {
+     "en": [
+      "Maintaining us",
+      "Freeing us from sin",
+      "Bringing us to Him"
+     ],
+     "te": [
+      "మనల్ని పోషించడం",
+      "పాపాల నుండి విముక్తి చేయడం",
+      "మనల్ని తన దగ్గరికి చేర్చుకోవడం"
+     ],
+     "hi": [
+      "हमारा पालन",
+      "पापों से मुक्ति",
+      "हमें अपने पास ले जाना"
+     ]
+    },
+    "s": {
+     "en": "“All this is My responsibility”",
+     "te": "“ఇదంతా నా బాధ్యత”",
+     "hi": "“यह सब मेरी ज़िम्मेदारी है”"
+    }
+   },
+   "foot": {
+    "en": "mā śucaḥ · Do not fear",
+    "te": "మా శుచః · భయపడకు",
+    "hi": "मा शुचः · डरो मत"
+   },
+   "caption": {
+    "en": "Kṛṣṇa’s last instruction (BG 18.66) as one simple exchange.",
+    "te": "కృష్ణుని చివరి ఉపదేశం (భ.గీ. 18.66) – ఒక చిన్న ఇచ్చిపుచ్చుకోవడం.",
+    "hi": "कृष्ण का अंतिम उपदेश (भ.गी. 18.66) – एक सीधा-सा लेन-देन।"
+   }
+  }
+ ]
+}
