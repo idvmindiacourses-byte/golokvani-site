@@ -789,3 +789,7 @@ figure.dgm figcaption { margin-top: 12px; text-align: center; font-size: 14px; c
 }
 /* Study material: Posts line lines up with the title and subtitle */
 .wide > .postsline { max-width: 1040px; margin-left: auto; margin-right: auto; }
+
+/* Videos: a class taught in Sanskrit (shown in every language tab) */
+.sa-tag { display: inline-block; margin-left: 6px; padding: 2px 9px; border-radius: 99px; background: #f6e7d3; color: #8a4b12; font-family: Inter, sans-serif; font-size: 11.5px; font-weight: 600; vertical-align: middle; }
+

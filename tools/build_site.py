@@ -375,17 +375,18 @@ def course_card(x, root="."):
   {L3(x['offered_by'], 'p', 'coffered') if has('offered_by') else ''}
 </article>"""
 
+SA_TAG = {'en': 'In Sanskrit', 'te': 'సంస్కృతంలో', 'hi': 'संस्कृत में'}
 YT_STATUS = {'completed': {'en': 'Completed', 'te': 'పూర్తయింది', 'hi': 'Completed'},
              'ongoing': {'en': 'Ongoing', 'te': 'కొనసాగుతోంది', 'hi': 'Ongoing'}}
 
 def load_videos():
     """content/site/videos.csv – one row per playlist (edit in Google Sheets / Excel).
-    Columns: status (Completed / Ongoing), course, course_te, course_hi, month (e.g. Aug 2025), language (Telugu / English / Hindi),
+    Columns: status (Completed / Ongoing), course, course_te, course_hi, month (e.g. Aug 2025), language (Telugu / English / Hindi / Sanskrit – a Sanskrit class shows in every tab with an "In Sanskrit" label),
     link, notes (link to class notes on this site, optional), material (file names in content/site/material/, separated by ;).
     Rows with the same course name become one entry with a ▶ button per language."""
     path = 'content/site/videos.csv'
     if not os.path.exists(path): return None
-    LG = {'telugu': 'te', 'english': 'en', 'hindi': 'hi'}
+    LG = {'telugu': 'te', 'english': 'en', 'hindi': 'hi', 'sanskrit': 'sa'}   # Sanskrit: shown in every tab, with a label
     MON = {m: i for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], 1)}
     out = {}
     for r in csv.DictReader(open(path, encoding='utf-8-sig')):
@@ -396,7 +397,12 @@ def load_videos():
                                   'playlists': {}, 'material': [], 'notes': '', 'date': (0, 0), 'month': ''})
         for k, col in (('te', 'course_te'), ('hi', 'course_hi')):
             if (r.get(col) or '').strip(): e['title'][k] = r[col].strip()
-        e['playlists'][lg] = r['link'].strip().split('&si=')[0].split('?si=')[0]
+        link = r['link'].strip().split('&si=')[0].split('?si=')[0]
+        if lg == 'sa':
+            e['sanskrit'] = True
+            for t in ('te', 'en', 'hi'): e['playlists'].setdefault(t, link)
+        else:
+            e['playlists'][lg] = link
         nv = (r.get('notes') or '').strip()
         mn = re.match(r'^(te|en|hi):(.+)$', nv)   # "en:material.html#x" = notes exist only in English
         if mn: e['notes'], e['notes_langs'], e['notes_only'] = mn.group(2).strip(), [mn.group(1)], mn.group(1)
@@ -415,7 +421,11 @@ def load_videos():
         if mm:
             d = (int(mm.group(2)), MON.get(mm.group(1).lower(), 0))
             if d > e['date']: e['date'], e['month'] = d, f'{mm.group(1).title()} {mm.group(2)}'
-            e.setdefault('dates', {})[lg] = d          # each language tab shows its own recording's month
+            ds = e.setdefault('dates', {})
+            if lg == 'sa':
+                for t in ('te', 'en', 'hi'): ds.setdefault(t, d)
+            else:
+                ds[lg] = d                                 # each language tab shows its own recording's month
     items = list(out.values())
     items.sort(key=lambda x: x['date'], reverse=True)      # newest first
     return items
@@ -481,7 +491,7 @@ def youtube_list(items):
             files = (f'<details class="ytmat"><summary>{L3({"en": "Material", "te": "Material", "hi": "Material"})}</summary>'
                      f'<ul>{"".join(item(m) for m in mats)}</ul></details>')
         return f"""<div class="ytrow {" ".join("has-" + lg for lg in langs)}">
-  <div class="ytmain"><span class="yttitle">{L3(x['title'])}{f' <span class="ongoing-tag">{L3(YT_STATUS["ongoing"])}</span>' if x.get('status') == 'ongoing' else ''}</span>{roman_sub(x['title'])}{''.join(f'<span class="ytmeta {lg}" lang="{lg}">{MONTHS[lg][x["dates"][lg][1] - 1] + " " if x["dates"][lg][1] else ""}{x["dates"][lg][0]}</span>' for lg in langs if (x.get('dates') or {}).get(lg))}{files}{others}</div>
+  <div class="ytmain"><span class="yttitle">{L3(x['title'])}{f' <span class="ongoing-tag">{L3(YT_STATUS["ongoing"])}</span>' if x.get('status') == 'ongoing' else ''}{f' <span class="sa-tag">{L3(SA_TAG)}</span>' if x.get('sanskrit') else ''}</span>{roman_sub(x['title'])}{''.join(f'<span class="ytmeta {lg}" lang="{lg}">{MONTHS[lg][x["dates"][lg][1] - 1] + " " if x["dates"][lg][1] else ""}{x["dates"][lg][0]}</span>' for lg in langs if (x.get('dates') or {}).get(lg))}{files}{others}</div>
   <div class="ytbtns">{watch}{notes}</div>
 </div>"""
     out = ''
