@@ -787,3 +787,5 @@ figure.dgm figcaption { margin-top: 12px; text-align: center; font-size: 14px; c
   .hub-i { border-radius: 14px; }
   .xch { grid-template-columns: 1fr; } .xch-a { transform: rotate(90deg); justify-self: center; }
 }
+/* Study material: Posts line lines up with the title and subtitle */
+.wide > .postsline { max-width: 1040px; margin-left: auto; margin-right: auto; }
