@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-15",
+  "href": "videos.html",
+  "pill": [],
+  "text": {
+   "en": "Bhagavad-gītā with Sārārtha-varṣiṇī – a class in Sanskrit (National Sanskrit University)",
+   "te": "సారార్థ వర్షిణితో భగవద్గీత – సంస్కృతంలో తరగతి (National Sanskrit University)",
+   "hi": "सारार्थ-वर्षिणी सहित भगवद्गीता – संस्कृत में कक्षा (National Sanskrit University)"
+  }
+ },
+ {
   "date": "2026-12-14",
   "href": "articles/taking-shelter-of-krishna.html",
   "pill": [
@@ -9,6 +19,18 @@
    "en": "Article – What does it really mean to take shelter of Kṛṣṇa?",
    "te": "వ్యాసం – కృష్ణుని శరణు పొందడం అంటే అసలు అర్థం ఏమిటి?",
    "hi": "लेख – कृष्ण की शरण लेने का वास्तव में क्या अर्थ है?"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "href": "material.html",
+  "pill": [
+   "material"
+  ],
+  "text": {
+   "en": "Class notes of 17 more courses and talks, in English, Telugu and Hindi",
+   "te": "మరో 17 courses, ప్రవచనాల తరగతి నోట్స్ – తెలుగు, English, హిందీలో",
+   "hi": "17 और courses और प्रवचनों के कक्षा नोट्स – हिंदी, English और तेलुगु में"
   }
  },
  {
