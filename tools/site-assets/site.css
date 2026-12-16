@@ -799,3 +799,14 @@ figure.dgm figcaption { margin-top: 12px; text-align: center; font-size: 14px; c
 .menu a { white-space: nowrap; }
 @media (max-width: 1260px) { .menu { gap: 4px 13px; } .top .bar { gap: 14px 18px; } }
 
+/* Articles: label (From the classes / Reflection), byline, and the source list */
+.artlabel { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 99px; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .02em; }
+.artlabel.classes { background: #f6e7d3; color: #8a4b12; }
+.artlabel.reflection { background: #e3ecf4; color: #2b4a6b; }
+.artby { margin: 4px 0 6px; font-size: 14px; color: var(--maroon); font-style: italic; }
+h1.page-title + .artby { font-size: 15.5px; margin-top: 8px; }
+.notes-body.article h3 { font-size: 18px; margin: 22px 0 6px; }
+.artsource .srchead { font-weight: 600; font-size: 15px !important; color: var(--ink); margin-bottom: 4px; }
+.artsource .srcsub { font-weight: 600; margin: 14px 0 2px; }
+.artsource ul { margin: 2px 0 6px 18px; padding: 0; }
+.artsource li { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 2px 0; }

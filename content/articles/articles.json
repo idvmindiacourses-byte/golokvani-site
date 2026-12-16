@@ -1,6 +1,32 @@
 {
- "_help": "Articles tab. One folder per article in content/articles/<slug>/ with en.docx, te.docx, hi.docx (any that exist). The Word file's Heading 1 is the title, the first paragraph the summary; a first line 'Golok Vani · Simple reads' is skipped. Pictures inside the Word file are shown in the article. 'source_paras': how many paragraphs at the end are the source / about-the-teacher notes (shown small). 'cover': a picture in the article folder (best 1600×838, about 1.9:1), shown on the list, at the top and when the link is shared; without it a title band is shown. 'cover_alt': a short description of the picture. Diagrams: figures.json in the article folder. Newest first.",
+ "_help": "Articles tab. One folder per article in content/articles/<slug>/ with en.docx, te.docx, hi.docx (any that exist). The Word file's Heading 1 is the title, the first paragraph the summary; a first line 'Golok Vani · Simple reads' is skipped. Pictures inside the Word file are shown in the article. 'source_paras': how many paragraphs at the end are the source / about-the-teacher notes (shown small). 'cover': a picture in the article folder (best 1600×838, about 1.9:1), shown on the list, at the top and when the link is shared; without it a title band is shown. 'cover_alt': a short description of the picture. Diagrams: figures.json in the article folder. Newest first. 'kind': 'classes' (label \"From the classes\", byline \"From the classes of HG Venu Gopal Prabhuji\") or 'reflection' (label \"Reflection\"; give 'byline' per language and 'author'). 'summary': the card's short text per language (else the first paragraph). 'topics': optional list of topic words, for filters later. A heading containing the word \"Sources\" starts the small-print source list; its sub-headings are Heading 3 and its items a bullet list.",
  "articles": [
+  {
+   "slug": "choosing-krishna-as-our-only-protector",
+   "date": "2026-12-16",
+   "kind": "reflection",
+   "author": "Priya Potti",
+   "byline": {
+    "en": "By Priya Potti · reviewed by HG Venu Gopal Prabhuji",
+    "te": "రచన: Priya Potti · సమీక్ష: HG Venu Gopal Prabhuji",
+    "hi": "लेखिका: Priya Potti · समीक्षा: HG Venu Gopal Prabhuji"
+   },
+   "summary": {
+    "en": "Taking shelter is not just a feeling. It is a choice: to depend on Kṛṣṇa alone. And it shows in how we live.",
+    "te": "శరణు పొందడం అంటే కేవలం ఒక భావన కాదు. అది ఒక ఎంపిక: కృష్ణుడిపైనే ఆధారపడటం. అది మనం జీవించే తీరులో కనిపిస్తుంది.",
+    "hi": "शरण लेना केवल एक भावना नहीं है। यह एक चुनाव है: केवल कृष्ण पर निर्भर रहना। और यह हमारे जीने के ढंग में दिखता है।"
+   },
+   "topics": [
+    "śaraṇāgati",
+    "daily life"
+   ],
+   "cover": "cover.jpg",
+   "cover_alt": {
+    "en": "A small child's hand held safely in a parent's hand on a busy Indian street",
+    "te": "రద్దీ వీధిలో తల్లిదండ్రుల చేతిలో సురక్షితంగా ఉన్న చిన్న పిల్లల చేయి",
+    "hi": "भीड़ भरी गली में माता-पिता के हाथ में सुरक्षित एक छोटे बच्चे का हाथ"
+   }
+  },
   {
    "slug": "taking-shelter-of-krishna",
    "date": "2026-12-14",
@@ -10,7 +36,8 @@
     "en": "A small sparrow carrying a drop of water at the ocean shore, as Garuḍa flies to help her",
     "te": "సముద్ర తీరంలో నీటి బిందువు మోస్తున్న చిన్న పిచ్చుక, ఆమెకు సహాయం చేయడానికి ఎగిరి వస్తున్న గరుడుడు",
     "hi": "समुद्र तट पर पानी की एक बूँद लिए छोटी गौरैया, और उसकी सहायता के लिए उड़कर आते गरुड़"
-   }
+   },
+   "kind": "classes"
   }
  ]
 }

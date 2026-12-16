@@ -665,8 +665,8 @@ ART_SUB = {'en': 'Short, simple reads based on the classes of HG Venu Gopal Prab
 ART_MORE = {'en': 'Read →', 'te': 'చదవండి →', 'hi': 'पढ़ें →'}
 
 def docx_article(path):
-    """A Word file → {'title', 'blocks': [(kind, html)]}; kind p | h | q (quote) | img (picture in the file) | fig (a [diagram: id] line).
-    Standard library only (no Word needed)."""
+    """A Word file → {'title', 'blocks': [(kind, html)]}; kind p | h | h3 | li (list item) | q (quote) | img (picture in the file)
+    | fig (a [diagram: id] line). Links in the Word file stay links. Standard library only (no Word needed)."""
     import zipfile, posixpath, xml.etree.ElementTree as ET
     W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
     A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
@@ -676,23 +676,33 @@ def docx_article(path):
     rels = {}
     if 'word/_rels/document.xml.rels' in z.namelist():
         for r in ET.fromstring(z.read('word/_rels/document.xml.rels')):
-            rels[r.get('Id')] = posixpath.normpath(posixpath.join('word', r.get('Target', '')))
+            rels[r.get('Id')] = r.get('Target', '') if r.get('TargetMode') == 'External' else posixpath.normpath(posixpath.join('word', r.get('Target', '')))
     on = lambda rp, tag: rp is not None and rp.find(W + tag) is not None and rp.find(W + tag).get(W + 'val') not in ('0', 'false')
     title, out = '', []
     for p in root.iter(W + 'p'):
         st = p.find(f'{W}pPr/{W}pStyle')
         style = st.get(W + 'val') if st is not None else ''
+        def runs(node):
+            h = ''
+            for r in node.iter(W + 'r'):
+                rp = r.find(W + 'rPr'); b, i = on(rp, 'b'), on(rp, 'i')
+                for el in r:
+                    if el.tag == W + 't':
+                        t = html.escape(el.text or '', quote=False)
+                        if i: t = f'<i>{t}</i>'
+                        if b: t = f'<b>{t}</b>'
+                        h += t
+                    elif el.tag == W + 'br': h += '<br>'
+                    elif el.tag == W + 'tab': h += ' '
+            return h
         h = ''
-        for r in p.iter(W + 'r'):
-            rp = r.find(W + 'rPr'); b, i = on(rp, 'b'), on(rp, 'i')
-            for el in r:
-                if el.tag == W + 't':
-                    t = html.escape(el.text or '', quote=False)
-                    if i: t = f'<i>{t}</i>'
-                    if b: t = f'<b>{t}</b>'
-                    h += t
-                elif el.tag == W + 'br': h += '<br>'
-                elif el.tag == W + 'tab': h += ' '
+        for child in p:
+            if child.tag == W + 'r': h += runs(child)
+            elif child.tag == W + 'hyperlink':                 # a link in the Word file
+                href = rels.get(child.get(R + 'id'), '')
+                inner = runs(child).replace('</i><i>', '').replace('</b><b>', '')
+                if href.startswith(SITE): href = '/' + href[len(SITE):]     # links to our own site stay on the site
+                h += f'<a href="{html.escape(href)}">{inner}</a>' if href else inner
         for blip in p.iter(A + 'blip'):                      # pictures pasted into the Word file
             target = rels.get(blip.get(R + 'embed'))
             if target and target in z.namelist(): out.append(('img', target))
@@ -704,7 +714,9 @@ def docx_article(path):
         if not title and 'Simple reads' in h: continue          # the "Golok Vani · Simple reads" kicker line
         m = re.fullmatch(r'\s*\[\s*diagram\s*:\s*([\w-]+)\s*\]\s*', plain, re.I)
         if m: out.append(('fig', m.group(1))); continue
-        kind = 'h' if style.startswith('Heading') else ('q' if style in ('BlockText', 'Quote', 'IntenseQuote') else 'p')
+        is_list = p.find(f'{W}pPr/{W}numPr') is not None or style == 'ListParagraph'
+        kind = ('h3' if style in ('Heading3', 'Heading4') else 'h' if style.startswith('Heading') else
+                'li' if is_list else 'q' if style in ('BlockText', 'Quote', 'IntenseQuote') else 'p')
         out.append((kind, h))
     return {'title': html.unescape(title), 'blocks': out, 'zip': path}
 
@@ -740,23 +752,31 @@ def figure_html(f, lg):
 def article_body(a, lg, out_dir):
     doc = a['langs'][lg]; n_source = a.get('source_paras', 0)
     blocks = doc['blocks']
-    texty = [k for k, (kind, _) in enumerate(blocks) if kind in ('p', 'h', 'q')]
-    cut = texty[-n_source] if n_source and len(texty) >= n_source else len(blocks)
-    main, src = blocks[:cut], [h for kind, h in blocks[cut:] if kind == 'p']
+    srch = next((k for k, (kind, h) in enumerate(blocks) if kind == 'h' and 'Sources' in h), None)
+    if srch is not None:                       # a "Sources" heading: everything after it is the small-print source list
+        main, srcblocks = blocks[:srch], blocks[srch:]
+    else:
+        texty = [k for k, (kind, _) in enumerate(blocks) if kind in ('p', 'h', 'q')]
+        cut = texty[-n_source] if n_source and len(texty) >= n_source else len(blocks)
+        main, srcblocks = blocks[:cut], [(k, h) for k, h in blocks[cut:] if k == 'p']
     figs = {f.get('id'): f for f in a.get('figures', [])}
     placed = {k for k, _ in main if k == 'fig'} and {h for k, h in main if k == 'fig'}
     before = {f['before_heading']: f for f in a.get('figures', []) if f.get('before_heading') and f.get('id') not in placed}
-    out, quote, nh, nimg = '', [], 0, 0
+    out, quote, items, nh, nimg = '', [], [], 0, 0
     def flush():
-        nonlocal out, quote
+        nonlocal out, quote, items
         if quote: out += '<blockquote>' + ''.join(f'<p>{q}</p>' for q in quote) + '</blockquote>'; quote = []
+        if items: out += '<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'; items = []
     for kind, h in main:
         if kind == 'q': quote.append(h); continue
+        if kind == 'li': items.append(h); continue
         flush()
         if kind == 'h':
             nh += 1
             if nh in before: out += figure_html(before[nh], lg)
             out += f'<h2>{h}</h2>'
+        elif kind == 'h3':
+            out += f'<h3>{h}</h3>'
         elif kind == 'fig':
             if h in figs: out += figure_html(figs[h], lg)
         elif kind == 'img':
@@ -769,12 +789,34 @@ def article_body(a, lg, out_dir):
             out += f'<p>{h}</p>'
     flush()
     out += ''.join(figure_html(f, lg) for f in a.get('figures', []) if f.get('at') == 'end' and f.get('id') not in placed)
-    if src: out += '<div class="artsource">' + ''.join(f'<p>{h}</p>' for h in src) + '</div>'
+    if srcblocks:
+        src, lst = '', []
+        for kind, h in srcblocks + [('end', '')]:
+            if kind == 'li': lst.append(h); continue
+            if lst: src += '<ul>' + ''.join(f'<li>{x}</li>' for x in lst) + '</ul>'; lst = []
+            if kind == 'h': src += f'<p class="srchead">{h}</p>'
+            elif kind == 'h3': src += f'<p class="srcsub">{h}</p>'
+            elif kind == 'p': src += f'<p>{h}</p>'
+        out += f'<div class="artsource">{src}</div>'
     return out
 
-def article_summary(doc):
+def article_summary(doc, a=None, lg='en'):
+    """The card's short text: articles.json 'summary' if given, else the article's first paragraph."""
+    if a and (a.get('summary') or {}).get(lg): return a['summary'][lg]
     p = next((h for k, h in doc['blocks'] if k == 'p'), '')
     return html.unescape(re.sub(r'<[^>]+>', '', p))
+
+ART_KIND = {'classes': {'en': 'From the classes', 'te': 'తరగతుల నుండి', 'hi': 'कक्षाओं से'},
+            'reflection': {'en': 'Reflection', 'te': 'ఆలోచనలు', 'hi': 'विचार'}}
+ART_BY_CLASSES = {'en': 'From the classes of HG Venu Gopal Prabhuji', 'te': 'HG Venu Gopal Prabhuji తరగతుల నుండి',
+                  'hi': 'HG Venu Gopal Prabhuji की कक्षाओं से'}
+def art_label(a, lg):
+    k = a.get('kind', 'classes')
+    return f'<span class="artlabel {k}">{ART_KIND.get(k, ART_KIND["classes"])[lg]}</span>'
+def art_byline(a, lg):
+    b = a.get('byline') or (ART_BY_CLASSES if a.get('kind', 'classes') == 'classes' else {})
+    t = b.get(lg) or b.get('en', '')
+    return f'<p class="artby">{esc(t)}</p>' if t else ''
 
 def cover_html(a, lg, prefix, cls):
     """The article's picture, or – when it has none – a title band in the site's colours."""
@@ -793,13 +835,13 @@ def articles_pages(out_root):
         has = ' '.join('has-' + lg for lg in L)
         cards += (f'<article class="tcard artcard {has}">' + ''.join(
             f'<div class="{lg}" lang="{lg}"><a class="artthumb" href="articles/{a["slug"]}.html" tabindex="-1">{cover_html(a, lg, "articles/", "artcover small")}</a>'
-            f'<h2><a href="articles/{a["slug"]}.html">{esc(L[lg]["title"])}</a></h2>'
-            f'<p class="csub">{esc(article_summary(L[lg]))}</p><p class="cmeta">{d[lg]}</p>'
+            f'{art_label(a, lg)}<h2><a href="articles/{a["slug"]}.html">{esc(L[lg]["title"])}</a></h2>{art_byline(a, lg)}'
+            f'<p class="csub">{esc(article_summary(L[lg], a, lg))}</p><p class="cmeta">{d[lg]}</p>'
             f'<div class="cbtns"><a class="btn solid small" href="articles/{a["slug"]}.html">{ART_MORE[lg]}</a></div></div>'
             for lg in L) + '</article>')
         # the article page: each language tab shows its own text
         page = (f'<p class="crumbs"><a href="../articles.html">{L3(ARTW)}</a></p>'
-                + ''.join(f'<div class="{lg}" lang="{lg}"><h1 class="page-title">{esc(L[lg]["title"])}</h1><p class="subtitle">{d[lg]}</p>'
+                + ''.join(f'<div class="{lg}" lang="{lg}">{art_label(a, lg)}<h1 class="page-title">{esc(L[lg]["title"])}</h1>{art_byline(a, lg)}<p class="subtitle">{d[lg]}</p>'
                           f'{cover_html(a, lg, "", "artcover")}<div class="notes-body article">{article_body(a, lg, adir)}</div></div>' for lg in L)
                 + f'<p class="artback"><a class="btn ghost small" href="../articles.html">← {L3(ARTW)}</a></p>')
         missing = [lg for lg in ('te', 'en', 'hi') if lg not in L]
@@ -809,14 +851,15 @@ def articles_pages(out_root):
         en = L.get('en') or next(iter(L.values()))
         url = f'{SITE}articles/{a["slug"]}'
         img = f'{SITE}articles/{a["slug"]}-{a["cover"]}' if a.get('cover') else f'{SITE}assets/og-image.jpg'
-        ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en['title'][:110], 'description': article_summary(en)[:300],
+        enlg = 'en' if 'en' in L else next(iter(L))
+        ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en['title'][:110], 'description': article_summary(en, a, enlg)[:300],
               'inLanguage': [{'te': 'te-IN', 'en': 'en', 'hi': 'hi-IN'}[lg] for lg in L],
               'alternativeHeadline': [x['title'] for x in L.values() if x is not en],
               'datePublished': a['date'], 'dateModified': a.get('updated', a['date']), 'url': url, 'mainEntityOfPage': url, 'image': img,
-              'author': {'@type': 'Person', 'name': 'HG Venu Gopal Prabhuji', 'url': f'{SITE}about'},
+              'author': ({'@type': 'Person', 'name': a['author']} if a.get('author') else {'@type': 'Person', 'name': 'HG Venu Gopal Prabhuji', 'url': f'{SITE}about'}),
               'publisher': {'@type': 'Organization', 'name': 'Golok Vani', 'url': SITE, 'logo': {'@type': 'ImageObject', 'url': f'{SITE}assets/icons/icon-512.png'}}}
         page += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
-        out = shell(en['title'], article_summary(en), page, root='..', has_hi=True)
+        out = shell(en['title'], article_summary(en, a, enlg), page, root='..', has_hi=True)
         out = out.replace('<meta property="og:type" content="website">', f'<meta property="og:type" content="article">\n<meta property="article:published_time" content="{a["date"]}">', 1)
         if a.get('cover'):
             out = out.replace('<meta property="og:image" content="https://golokvani.com/assets/og-image.jpg">\n<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
@@ -842,7 +885,7 @@ def site_search_index(out_root):
                       's': (m.get('subtitle') or {}).get('en', '')})
     for a in load_articles():
         items.append({'k': 'article', 'u': f'articles/{a["slug"]}.html', 't': {lg: d['title'] for lg, d in a['langs'].items()},
-                      'l': sorted(a['langs']), 's': article_summary(a['langs'].get('en') or next(iter(a['langs'].values())))[:160]})
+                      'l': sorted(a['langs']), 's': article_summary(a['langs'].get('en') or next(iter(a['langs'].values())), a, 'en')[:160]})
     json.dump(items, open(os.path.join(out_root, 'assets', 'search-site.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 def videos_page():
