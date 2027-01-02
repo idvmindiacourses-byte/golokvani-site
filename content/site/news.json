@@ -1,5 +1,17 @@
 [
  {
+  "date": "2027-01-02",
+  "href": "library.html",
+  "pill": [
+   "library"
+  ],
+  "text": {
+   "en": "New Library – class videos and notes together, by topic and batch, with 15 new courses",
+   "te": "కొత్త గ్రంథాలయం – తరగతి వీడియోలు, నోట్స్ కలిపి, అంశాలు, batches వారీగా; 15 కొత్త కోర్సులతో",
+   "hi": "नया संग्रह – कक्षा वीडियो और नोट्स एक साथ, विषय और batch के अनुसार; 15 नए courses के साथ"
+  }
+ },
+ {
   "date": "2026-12-16",
   "href": "articles/choosing-krishna-as-our-only-protector.html",
   "pill": [
@@ -13,7 +25,7 @@
  },
  {
   "date": "2026-12-15",
-  "href": "videos.html",
+  "href": "library.html#t-bg-nsu",
   "pill": [],
   "text": {
    "en": "Bhagavad-gītā with Sārārtha-varṣiṇī – a class in Sanskrit (National Sanskrit University)",
@@ -35,9 +47,9 @@
  },
  {
   "date": "2026-12-14",
-  "href": "material.html",
+  "href": "library.html",
   "pill": [
-   "material"
+   "library"
   ],
   "text": {
    "en": "Class notes of 16 more courses and talks, in English, Telugu and Hindi",
@@ -60,9 +72,10 @@
  },
  {
   "date": "2026-12-10",
-  "href": "material.html#gsl-1",
+  "href": "library.html#gsl-1",
   "text": {
    "te": "గీతా సారార్థ లేశః భాగం 1 – 53 సెషన్ల తరగతి నోట్స్"
-  }
+  },
+  "pill": []
  }
 ]

@@ -25,7 +25,7 @@ Accounts: the team email signs in to both GitHub and Cloudflare. Keep that passw
 | What you want to change | File |
 |---|---|
 | Course cards (Courses page, "Coming soon" / live) | `content/site/catalog.json` → `courses` |
-| Videos page (class recordings, old and new) | `content/site/videos.csv` – a spreadsheet, one row per playlist |
+| Library page (class videos + notes, by topic and batch) | `content/site/library.json` – one block per topic, with its batches (see `_help` at the top of the file) |
 | Prabhuji's bio and photo | `content/site/about.json`, `content/site/prabhuji.jpg` |
 | WhatsApp / YouTube links, feedback form | `content/site/links.json` |
 | One course: settings (title, dates, playlist, quiz note) | `content/<course>/book.json` |
@@ -141,8 +141,9 @@ Until `"publish": true`, the course is not built into the website at all, even t
 | Replace Prabhuji's photo | upload a square-ish JPG as `content/site/prabhuji.jpg` |
 | Announce a course as "Coming soon" | `catalog.json` → `"status": "upcoming"` |
 | Hide a course card completely | `catalog.json` → `"status": "hidden"` |
-| Add a recording to the Videos page | add a row to `content/site/videos.csv` (open in Google Sheets): group (bg / sb / acarya / other), status (Completed / Ongoing), course, course_te, course_hi, month (e.g. Aug 2025), language (Telugu / English / Hindi, or Sanskrit – a Sanskrit class shows in every language tab with an "In Sanskrit" label), link, notes (optional: a link such as `material.html#sb-3-25-29`; if the notes exist only in English, write `en:material.html#sb-1-3-5` and the other language tabs get a "Notes (English)" button), material (optional file names, separated by ;). The same course name in two languages becomes one entry with two ▶ buttons. Newest appear first. |
-| (old way, no longer used) | in `catalog.json` → `youtube_courses`, copy one block `{ … }`, put a comma between blocks, and change: `title` (en/te/hi), `playlist` (link), `language` (`te`/`en`/`hi`), `status` (`completed`/`ongoing`), `notes` (link to class notes on the site, or `""`) |
+| Add a new batch (playlist, notes, or both) | `content/site/library.json` → find the topic → add a block to its `batches` (id, label en/te/hi, when YYYY-MM, playlists, files). A playlist without notes is fine; add the notes to the same batch later. PDFs go in `content/site/material/<folder>/`. |
+| Mark something Recommended | add `"recommended": true` to the batch (or to the topic). It gets the ★ Recommended badge and a gold border inside its topic card. |
+| Books / curated notes for a whole topic | the topic's `compiled` list (shown at the top of the card, only if present) |
 | Fix a typo in a verse / translation | best: fix the Word file and re-run the converter (developer). Quick fix: edit `verses.json` directly — search for the verse number, e.g. `"id": "1.2.8"` |
 | Change the homepage darśana photos | replace `content/site/radha-madhava.jpg` / `nrsimha.jpg` (square, about 600×600) |
 | Change the logo / site icon | replace the PNGs in `content/site/icons/` (same names and sizes) |
@@ -173,4 +174,4 @@ If stuck: revert the last change (§2) — the site goes back to how it was — 
 ## All channel playlists (internal record)
 `content/site/playlists-all.csv` lists every playlist on the Golok Vani channel (from Google Takeout, 6 Dec 2026) and what the site does with it: **On site**, **Other recordings** (an older batch of a topic, shown under "▸ Other recordings" on the Videos page) or **Not on site** (with the reason). The site does not read this file; it is for the team.
 
-Rule: one playlist per topic per language on the Videos page — Prabhuji's choice first, otherwise the newest complete batch. Older batches go in the `others` column of `videos.csv` as `label|link;;label|link` (label = place · month).
+Rule (Jan 2027): every batch is shown separately, with its own playlist (Prabhuji's wish). Prabhuji's picks are marked Recommended. videos.html and material.html now open the Library (old links keep working).
