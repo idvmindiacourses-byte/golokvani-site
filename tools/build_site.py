@@ -353,7 +353,7 @@ def L3(d, tag='span', cls=''):
         if t: out.append(f'<{tag} lang="{lg}" class="{(lg + " " + cls).strip()}">{esc(t)}</{tag}>')
     return ''.join(out)
 
-LANG_NAMES = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी'}
+LANG_NAMES = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी', 'sa': 'संस्कृतम् (Sanskrit)'}
 STATUS = {'public': {'en': 'Completed', 'te': 'పూర్తయింది', 'hi': 'Completed'},
           'upcoming': {'en': 'Coming soon', 'te': 'త్వరలో', 'hi': 'जल्द ही'}}
 
