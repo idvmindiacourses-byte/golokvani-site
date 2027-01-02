@@ -1,6 +1,18 @@
 [
  {
   "date": "2027-01-02",
+  "href": "library.html#bg-nsu-2026",
+  "pill": [
+   "library"
+  ],
+  "text": {
+   "en": "Notes – Bhagavad-gītā with Sārārtha-varṣiṇī (NSU), Days 1–8, in four languages incl. Sanskrit",
+   "te": "నోట్స్ – సారార్థ వర్షిణితో భగవద్గీత (NSU), దినాలు 1–8, సంస్కృతంతో సహా నాలుగు భాషల్లో",
+   "hi": "नोट्स – सारार्थ-वर्षिणी सहित भगवद्गीता (NSU), दिन 1–8, संस्कृत सहित चार भाषाओं में"
+  }
+ },
+ {
+  "date": "2027-01-02",
   "href": "library.html",
   "pill": [
    "library"

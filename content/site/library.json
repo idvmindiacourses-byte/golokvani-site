@@ -1,5 +1,5 @@
 {
- "_help": "Library = one page for class videos and notes. One block per TOPIC. group: bg | sb | acarya | other. compiled: books / booklets / curated notes for the whole topic (shown at the top of the card, only if present). batches: one per run of a course (place, time, class language), newest first; a Recommended batch is listed first and opens first. A batch has: id (also the #link), label {en,te,hi}, when (YYYY-MM, for sorting), playlists {te|en|hi|sa: link} (sa = Sanskrit class, shown in every tab), files [{title, file (in content/site/material/) or href, language, pages, added}], optional: recommended true, note {..}, status 'ongoing', page (course page). A batch with only a playlist is fine (notes come later). Topic-level 'recommended': true marks the whole topic.",
+ "_help": "Library = one page for class videos and notes. One block per TOPIC. group: bg | sb | acarya | other. compiled: books / booklets / curated notes for the whole topic (shown at the top of the card, only if present). batches: one per run of a course (place, time, class language), newest first; a Recommended batch is listed first and opens first. A batch has: id (also the #link), label {en,te,hi}, when (YYYY-MM, for sorting), playlists {te|en|hi|sa: link} (sa = Sanskrit class, shown in every tab), files [{title, file (in content/site/material/) or href, language (te | en | hi, or sa = Sanskrit: shown in every tab), pages, added}], optional: recommended true, note {..}, status 'ongoing', page (course page). A batch with only a playlist is fine (notes come later). Topic-level 'recommended': true marks the whole topic.",
  "topics": [
   {
    "id": "gsl",
@@ -1549,18 +1549,324 @@
    },
    "batches": [
     {
-     "id": "bg-nsu-bhagavad-gt-srrtha-vari-national-sanskrit-university-2026-12",
+     "id": "bg-nsu-2026",
      "label": {
-      "en": "Bhagavad-gītā · Sārārtha-varṣiṇī (National Sanskrit University)",
-      "te": "భగవద్గీత · సారార్థ వర్షిణి (National Sanskrit University)",
-      "hi": "भगवद्गीता · सारार्थ-वर्षिणी (National Sanskrit University)"
+      "en": "National Sanskrit University, Śāstrī · from 14 December 2026",
+      "te": "National Sanskrit University, Śāstrī · 14 డిసెంబర్ 2026 నుండి",
+      "hi": "National Sanskrit University, Śāstrī · 14 दिसंबर 2026 से"
      },
      "when": "2026-12",
      "sanskrit": true,
      "playlists": {
       "sa": "https://www.youtube.com/playlist?list=PLCvC7fa6ip_8"
      },
-     "status": "ongoing"
+     "status": "ongoing",
+     "files": [
+      {
+       "title": {
+        "en": "Day 1 · BG 3.1–2 · Why Karma, If Bhakti Is Best?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-01-en.pdf",
+       "language": "en",
+       "pages": 15,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 1 · గీత 3.1–2 · భక్తి శ్రేష్ఠమైతే, కర్మ ఎందుకు?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-01-te.pdf",
+       "language": "te",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 1 · गीता 3.1–2 · भक्ति श्रेष्ठ है, तो कर्म क्यों?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-01-hi.pdf",
+       "language": "hi",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 1 · BG 3.1–2 · Why Karma, If Bhakti Is Best? (Sanskrit)",
+        "te": "దినం 1 · గీత 3.1–2 · భక్తి శ్రేష్ఠమైతే, కర్మ ఎందుకు? (సంస్కృతం)",
+        "hi": "दिन 1 · गीता 3.1–2 · भक्ति श्रेष्ठ है, तो कर्म क्यों? (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-01-sa.pdf",
+       "language": "sa",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 2 · BG 3.2 · Words That Only Seem Mixed"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-02-en.pdf",
+       "language": "en",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 2 · గీత 3.2 · కలిసినట్లు అనిపించే మాటలు"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-02-te.pdf",
+       "language": "te",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 2 · गीता 3.2 · केवल मिले-जुले लगने वाले वचन"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-02-hi.pdf",
+       "language": "hi",
+       "pages": 11,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 2 · BG 3.2 · Words That Only Seem Mixed (Sanskrit)",
+        "te": "దినం 2 · గీత 3.2 · కలిసినట్లు అనిపించే మాటలు (సంస్కృతం)",
+        "hi": "दिन 2 · गीता 3.2 · केवल मिले-जुले लगने वाले वचन (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-02-sa.pdf",
+       "language": "sa",
+       "pages": 11,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 3 · BG 3.3 · One Path, Two Stages"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-03-en.pdf",
+       "language": "en",
+       "pages": 15,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 3 · గీత 3.3 · ఒకే మార్గం, రెండు దశలు"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-03-te.pdf",
+       "language": "te",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 3 · गीता 3.3 · एक मार्ग, दो अवस्थाएँ"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-03-hi.pdf",
+       "language": "hi",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 3 · BG 3.3 · One Path, Two Stages (Sanskrit)",
+        "te": "దినం 3 · గీత 3.3 · ఒకే మార్గం, రెండు దశలు (సంస్కృతం)",
+        "hi": "दिन 3 · गीता 3.3 · एक मार्ग, दो अवस्थाएँ (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-03-sa.pdf",
+       "language": "sa",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 4 · BG 3.4–8 · Who Can Give Up Karma?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-04-en.pdf",
+       "language": "en",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 4 · గీత 3.4–8 · కర్మను ఎవరు వదలగలరు?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-04-te.pdf",
+       "language": "te",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 4 · गीता 3.4–8 · कर्म कौन छोड़ सकता है?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-04-hi.pdf",
+       "language": "hi",
+       "pages": 11,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 4 · BG 3.4–8 · Who Can Give Up Karma? (Sanskrit)",
+        "te": "దినం 4 · గీత 3.4–8 · కర్మను ఎవరు వదలగలరు? (సంస్కృతం)",
+        "hi": "दिन 4 · गीता 3.4–8 · कर्म कौन छोड़ सकता है? (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-04-sa.pdf",
+       "language": "sa",
+       "pages": 11,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 5 · BG 3.9–10 · Work for Yajña Does Not Bind"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-05-en.pdf",
+       "language": "en",
+       "pages": 14,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 5 · గీత 3.9–10 · యజ్ఞం కోసం చేసే కర్మ బంధించదు"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-05-te.pdf",
+       "language": "te",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 5 · गीता 3.9–10 · यज्ञ के लिए किया कर्म नहीं बाँधता"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-05-hi.pdf",
+       "language": "hi",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 5 · BG 3.9–10 · Work for Yajña Does Not Bind (Sanskrit)",
+        "te": "దినం 5 · గీత 3.9–10 · యజ్ఞం కోసం చేసే కర్మ బంధించదు (సంస్కృతం)",
+        "hi": "दिन 5 · गीता 3.9–10 · यज्ञ के लिए किया कर्म नहीं बाँधता (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-05-sa.pdf",
+       "language": "sa",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 6 · BG 3.11–13 · First Offer, Then Eat"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-06-en.pdf",
+       "language": "en",
+       "pages": 14,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 6 · గీత 3.11–13 · ముందు అర్పించు, తర్వాత తిను"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-06-te.pdf",
+       "language": "te",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 6 · गीता 3.11–13 · पहले अर्पण, फिर भोजन"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-06-hi.pdf",
+       "language": "hi",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 6 · BG 3.11–13 · First Offer, Then Eat (Sanskrit)",
+        "te": "దినం 6 · గీత 3.11–13 · ముందు అర్పించు, తర్వాత తిను (సంస్కృతం)",
+        "hi": "दिन 6 · गीता 3.11–13 · पहले अर्पण, फिर भोजन (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-06-sa.pdf",
+       "language": "sa",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 7 · BG 3.14–15 · Yajña Keeps the World Turning"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-07-en.pdf",
+       "language": "en",
+       "pages": 18,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 7 · గీత 3.14–15 · యజ్ఞం ప్రపంచాన్ని నడిపిస్తుంది"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-07-te.pdf",
+       "language": "te",
+       "pages": 16,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 7 · गीता 3.14–15 · यज्ञ से संसार चलता है"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-07-hi.pdf",
+       "language": "hi",
+       "pages": 17,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 7 · BG 3.14–15 · Yajña Keeps the World Turning (Sanskrit)",
+        "te": "దినం 7 · గీత 3.14–15 · యజ్ఞం ప్రపంచాన్ని నడిపిస్తుంది (సంస్కృతం)",
+        "hi": "दिन 7 · गीता 3.14–15 · यज्ञ से संसार चलता है (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-07-sa.pdf",
+       "language": "sa",
+       "pages": 15,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 8 · BG 3.16–17 · Whose Life Is in Vain?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-08-en.pdf",
+       "language": "en",
+       "pages": 15,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "te": "దినం 8 · గీత 3.16–17 · ఎవరి జీవితం వ్యర్థం?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-08-te.pdf",
+       "language": "te",
+       "pages": 13,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "hi": "दिन 8 · गीता 3.16–17 · किसका जीवन व्यर्थ है?"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-08-hi.pdf",
+       "language": "hi",
+       "pages": 12,
+       "added": "2027-01-02"
+      },
+      {
+       "title": {
+        "en": "Day 8 · BG 3.16–17 · Whose Life Is in Vain? (Sanskrit)",
+        "te": "దినం 8 · గీత 3.16–17 · ఎవరి జీవితం వ్యర్థం? (సంస్కృతం)",
+        "hi": "दिन 8 · गीता 3.16–17 · किसका जीवन व्यर्थ है? (संस्कृत)"
+       },
+       "file": "bg-nsu-sarartha-varsini/day-08-sa.pdf",
+       "language": "sa",
+       "pages": 12,
+       "added": "2027-01-02"
+      }
+     ]
     }
    ],
    "subtitle": {
