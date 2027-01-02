@@ -74,7 +74,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{root}/index.html"><span class="dot"></span>Golok Vani</a>
-    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span>{new_pill("material")}</a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span>{new_pill("commentaries")}</a><a href="{root}/articles.html"><span lang="te" class="te">వ్యాసాలు</span><span lang="en" class="en">Articles</span><span lang="hi" class="hi">लेख</span>{new_pill("articles")}</a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
+    <nav class="menu" id="menu"><a href="{root}/index.html"><span lang="te" class="te">హోమ్</span><span lang="en" class="en">Home</span><span lang="hi" class="hi">होम</span></a><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/library.html"><span lang="te" class="te">గ్రంథాలయం</span><span lang="en" class="en">Library</span><span lang="hi" class="hi">संग्रह</span>{new_pill("library")}</a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span>{new_pill("commentaries")}</a><a href="{root}/articles.html"><span lang="te" class="te">వ్యాసాలు</span><span lang="en" class="en">Articles</span><span lang="hi" class="hi">लेख</span>{new_pill("articles")}</a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a></nav>
     <div class="tools">
       <a class="icon" href="{root}/help.html" aria-label="How to use this site" title="How to use this site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.4-2.7 4.1"/><circle cx="12" cy="17.6" r=".6" fill="currentColor"/></svg></a>
       <a class="icon" href="{root}/search.html" aria-label="Search" title="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
@@ -101,7 +101,7 @@ def shell(title, desc, body, root='..', wide=False, has_hi=False):
     <p lang="en">International Society for Krishna Consciousness<br><span>Founder-Ācārya: His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</span><br><span class="offered">Courses offered by<br><span class="orgname">ISKCON Daiva Varṇāśrama Ministry&nbsp;– India</span></span></p>
     <img class="idvm" src="{root}/assets/idvm-seal.png" alt="ISKCON Daiva Varṇāśrama Ministry (India)" width="72" height="72">
   </div>
-  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/videos.html"><span lang="te" class="te">వీడియోలు</span><span lang="en" class="en">Videos</span><span lang="hi" class="hi">वीडियो</span></a><a href="{root}/material.html"><span lang="te" class="te">మెటీరియల్</span><span lang="en" class="en">Material</span><span lang="hi" class="hi">मटीरियल</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span></a><a href="{root}/articles.html"><span lang="te" class="te">వ్యాసాలు</span><span lang="en" class="en">Articles</span><span lang="hi" class="hi">लेख</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support"><span lang="te" class="te">వెబ్‌సైట్ సపోర్ట్</span><span lang="en" class="en">Website support</span><span lang="hi" class="hi">वेबसाइट सपोर्ट</span></a></nav></div>
+  <div class="footrow"><span>Golok Vani · golokvani.com</span><nav><a href="{root}/courses.html"><span lang="te" class="te">కోర్సులు</span><span lang="en" class="en">Courses</span><span lang="hi" class="hi">कोर्स</span></a><a href="{root}/library.html"><span lang="te" class="te">గ్రంథాలయం</span><span lang="en" class="en">Library</span><span lang="hi" class="hi">संग्रह</span></a><a href="{root}/commentaries.html"><span lang="te" class="te">వ్యాఖ్యలు</span><span lang="en" class="en">Commentaries</span><span lang="hi" class="hi">टीकाएँ</span></a><a href="{root}/articles.html"><span lang="te" class="te">వ్యాసాలు</span><span lang="en" class="en">Articles</span><span lang="hi" class="hi">लेख</span></a><a href="{root}/posts.html"><span lang="te" class="te">పోస్ట్‌లు</span><span lang="en" class="en">Posts</span><span lang="hi" class="hi">पोस्ट</span></a><a href="{root}/about.html"><span lang="te" class="te">మా గురించి</span><span lang="en" class="en">About</span><span lang="hi" class="hi">हमारे बारे में</span></a><a href="{root}/connect.html"><span lang="te" class="te">సంప్రదించండి</span><span lang="en" class="en">Connect</span><span lang="hi" class="hi">जुड़ें</span></a><a href="{root}/help.html"><span lang="te" class="te">సైట్ ఎలా వాడాలి</span><span lang="en" class="en">How to use this site</span><span lang="hi" class="hi">उपयोग कैसे करें</span></a><a href="{root}/help.html#support"><span lang="te" class="te">వెబ్‌సైట్ సపోర్ట్</span><span lang="en" class="en">Website support</span><span lang="hi" class="hi">वेबसाइट सपोर्ट</span></a></nav></div>
 </div></footer>
 <script src="{root}/assets/site.js"></script>
 </body>
@@ -379,57 +379,6 @@ SA_TAG = {'en': 'In Sanskrit', 'te': 'సంస్కృతంలో', 'hi': '�
 YT_STATUS = {'completed': {'en': 'Completed', 'te': 'పూర్తయింది', 'hi': 'Completed'},
              'ongoing': {'en': 'Ongoing', 'te': 'కొనసాగుతోంది', 'hi': 'Ongoing'}}
 
-def load_videos():
-    """content/site/videos.csv – one row per playlist (edit in Google Sheets / Excel).
-    Columns: status (Completed / Ongoing), course, course_te, course_hi, month (e.g. Aug 2025), language (Telugu / English / Hindi / Sanskrit – a Sanskrit class shows in every tab with an "In Sanskrit" label),
-    link, notes (link to class notes on this site, optional), material (file names in content/site/material/, separated by ;).
-    Rows with the same course name become one entry with a ▶ button per language."""
-    path = 'content/site/videos.csv'
-    if not os.path.exists(path): return None
-    LG = {'telugu': 'te', 'english': 'en', 'hindi': 'hi', 'sanskrit': 'sa'}   # Sanskrit: shown in every tab, with a label
-    MON = {m: i for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], 1)}
-    out = {}
-    for r in csv.DictReader(open(path, encoding='utf-8-sig')):
-        name = (r.get('course') or '').strip()
-        if not name or not (r.get('link') or '').strip(): continue
-        lg = LG.get((r.get('language') or '').strip().lower(), 'en')
-        e = out.setdefault(name, {'title': {'en': name}, 'group': (r.get('group') or 'other').strip().lower(), 'status': (r.get('status') or 'completed').strip().lower(),
-                                  'playlists': {}, 'material': [], 'notes': '', 'date': (0, 0), 'month': ''})
-        for k, col in (('te', 'course_te'), ('hi', 'course_hi')):
-            if (r.get(col) or '').strip(): e['title'][k] = r[col].strip()
-        link = r['link'].strip().split('&si=')[0].split('?si=')[0]
-        if lg == 'sa':
-            e['sanskrit'] = True
-            for t in ('te', 'en', 'hi'): e['playlists'].setdefault(t, link)
-        else:
-            e['playlists'][lg] = link
-        nv = (r.get('notes') or '').strip()
-        mn = re.match(r'^(te|en|hi):(.+)$', nv)   # "en:material.html#x" = notes exist only in English
-        if mn: e['notes'], e['notes_langs'], e['notes_only'] = mn.group(2).strip(), [mn.group(1)], mn.group(1)
-        elif nv: e['notes'] = nv
-        for it in (r.get('others') or '').split(';;'):   # older recordings of the same topic, this language: "label|link;;label|link"
-            if '|' in it:
-                lab, u = it.split('|', 1)
-                e.setdefault('others', {}).setdefault(lg, []).append((lab.strip(), u.strip()))
-        for f in (r.get('material') or '').split(';'):
-            f = f.strip()
-            if f:
-                m = re.search(r'-(te|en|hi)\.pdf$', f)
-                e['material'].append({'title': {'en': 'Study material (PDF)', 'te': 'Study material (PDF)', 'hi': 'study material (PDF)'},
-                                      'file': f, 'language': m.group(1) if m else None})
-        mm = re.match(r'^\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{4})', r.get('month') or '')
-        if mm:
-            d = (int(mm.group(2)), MON.get(mm.group(1).lower(), 0))
-            if d > e['date']: e['date'], e['month'] = d, f'{mm.group(1).title()} {mm.group(2)}'
-            ds = e.setdefault('dates', {})
-            if lg == 'sa':
-                for t in ('te', 'en', 'hi'): ds.setdefault(t, d)
-            else:
-                ds[lg] = d                                 # each language tab shows its own recording's month
-    items = list(out.values())
-    items.sort(key=lambda x: x['date'], reverse=True)      # newest first
-    return items
-
 def roman_sub(title):
     """Under a Telugu/Hindi title, the Roman title in small text – easier to recognise and search."""
     en = title.get('en', '')
@@ -438,83 +387,6 @@ def roman_sub(title):
 def month_label(d):
     y, m = d
     return L3({lg: (f'{MONTHS[lg][m - 1]} {y}' if m else str(y)) for lg in ('en', 'te', 'hi')})
-
-_MLANGS = None
-def material_langs():
-    """{card id: [languages its files are in]} from content/site/catalog.json, for the Videos page notes buttons."""
-    global _MLANGS
-    if _MLANGS is None:
-        _MLANGS = {}
-        for m in json.load(open('content/site/catalog.json', encoding='utf-8')).get('material', []):
-            ls = {f.get('language') for f in (m.get('files') or [m]) if f.get('language')}
-            _MLANGS[m.get('id')] = [lg for lg in ('te', 'en', 'hi') if lg in ls]
-    return _MLANGS
-
-def youtube_list(items):
-    """Videos page: one row per topic. Each language tab shows only topics with a playlist in that language,
-    and only that language's ▶ button. Rows grouped: ongoing first, then completed."""
-    ALL = ('te', 'en', 'hi')
-    def row(x):
-        pls = x.get('playlists') or ({x.get('language', 'te'): x['playlist']} if x.get('playlist') else {})
-        langs = [lg for lg in ALL if pls.get(lg)]
-        watch = ''.join(f'<a class="btn solid small {lg}" lang="{lg}" href="{pls[lg]}" target="_blank" rel="noopener">▶ {L3({"en": "Watch", "te": "చూడండి", "hi": "देखें"})}</a>'
-                        for lg in langs)
-        word = {'en': 'Class notes', 'te': 'తరగతి నోట్స్', 'hi': 'कक्षा नोट्स'}
-        notes = ''
-        if x.get('notes'):
-            # Which languages are the notes in? From the "en:" prefix, else from the Study material card, else Telugu + English (BRS).
-            m_id = x['notes'].split('#', 1)[1] if x['notes'].startswith('material.html#') else None
-            avail = [x['notes_only']] if x.get('notes_only') else (material_langs().get(m_id) or ['te', 'en']) if m_id else ['te', 'en']
-            other = 'en' if 'en' in avail else avail[0]
-            cross = {'en': {'en': 'Notes (English)', 'te': 'నోట్స్ (ఇంగ్లీష్)', 'hi': 'नोट्स (अंग्रेज़ी)'},
-                     'te': {'en': 'Notes (Telugu)', 'te': 'నోట్స్ (తెలుగు)', 'hi': 'नोट्स (तेलुगु)'},
-                     'hi': {'en': 'Notes (Hindi)', 'te': 'నోట్స్ (హిందీ)', 'hi': 'नोट्स (हिंदी)'}}[other]
-            base, _, frag = x['notes'].partition('#')
-            href_other = base + ('&' if '?' in base else '?') + 'lang=' + other + ('#' + frag if frag else '')
-            for lg in langs:
-                if lg in avail:
-                    notes += f'<a class="btn ghost small {lg}" lang="{lg}" href="{x["notes"]}">{word[lg]}</a>'
-                else:   # deliberate exception: no notes in this tab's language, so the button says which language they are in
-                    notes += f'<a class="btn ghost small {lg}" lang="{lg}" href="{href_other}">{cross[lg]}</a>'
-        oth = x.get('others') or {}
-        OR = {'en': 'Other class videos', 'te': 'ఇతర తరగతి వీడియోలు', 'hi': 'अन्य कक्षा वीडियो'}
-        others = ''.join(f'<details class="others {lg}" lang="{lg}"><summary>{OR[lg]} ({len(oth[lg])})</summary>'
-                         + '<ul>' + ''.join(f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(lab)}</a></li>' for lab, u in oth[lg]) + '</ul>'
-                         + '</details>' for lg in langs if oth.get(lg))
-        mats = x.get('material') or []
-        files = ''
-        if mats:
-            def item(m):
-                lg = m.get('language')
-                cls = ' '.join('fl-' + l for l in ((lg,) if lg in ALL else ALL))
-                return f'<li class="{cls}"><a href="material/{m["file"]}" target="_blank" rel="noopener">{L3(m["title"])}</a></li>'
-            files = (f'<details class="ytmat"><summary>{L3({"en": "Material", "te": "Material", "hi": "Material"})}</summary>'
-                     f'<ul>{"".join(item(m) for m in mats)}</ul></details>')
-        return f"""<div class="ytrow {" ".join("has-" + lg for lg in langs)}">
-  <div class="ytmain"><span class="yttitle">{L3(x['title'])}{f' <span class="ongoing-tag">{L3(YT_STATUS["ongoing"])}</span>' if x.get('status') == 'ongoing' else ''}{f' <span class="sa-tag">{L3(SA_TAG)}</span>' if x.get('sanskrit') else ''}</span>{roman_sub(x['title'])}{''.join(f'<span class="ytmeta {lg}" lang="{lg}">{MONTHS[lg][x["dates"][lg][1] - 1] + " " if x["dates"][lg][1] else ""}{x["dates"][lg][0]}</span>' for lg in langs if (x.get('dates') or {}).get(lg))}{files}{others}</div>
-  <div class="ytbtns">{watch}{notes}</div>
-</div>"""
-    out = ''
-    VGROUPS = [('bg', {'en': 'Bhagavad-gītā', 'te': 'భగవద్గీత', 'hi': 'भगवद्गीता'}),
-               ('sb', {'en': 'Śrīmad-Bhāgavatam', 'te': 'శ్రీమద్భాగవతం', 'hi': 'श्रीमद्भागवतम्'}),
-               ('acarya', {'en': 'Works of the Gosvāmīs and ācāryas', 'te': 'గోస్వాముల, ఆచార్యుల గ్రంథాలు', 'hi': 'गोस्वामियों और आचार्यों के ग्रंथ'}),
-               ('other', {'en': 'Other topics', 'te': 'ఇతర అంశాలు', 'hi': 'अन्य विषय'})]
-    for key, label in VGROUPS:
-        group = [x for x in items if x.get('group', 'other') == key]
-        if not group: continue
-        group.sort(key=lambda x: (x.get('status') != 'ongoing', [-v for v in x.get('date', (0, 0))]))
-        gl = sorted({lg for x in group for lg in ALL if (x.get('playlists') or {}).get(lg)})
-        out += (f'<div class="ytsec {" ".join("has-" + lg for lg in gl)}"><h2 class="sect">{L3(label)}</h2>'
-                f'<div class="ytlist">{"".join(row(x) for x in group)}</div></div>')
-    present = {lg for x in items for lg in ALL if (x.get('playlists') or {}).get(lg)}
-    names = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी'}
-    EMPTY = {'te': 'తెలుగులో తరగతి వీడియోలు త్వరలో ఇక్కడ చేర్చబడతాయి.', 'en': 'Class videos in English will be listed here soon.',
-             'hi': 'हिन्दी में कक्षा वीडियो जल्द ही यहाँ जोड़े जाएँगे।'}
-    for lg in ALL:
-        if lg not in present:
-            others = ''.join(f'<a class="btn ghost small" href="#" data-set-lang="{o}">{names[o]}</a>' for o in ALL if o in present)
-            out += f'<div class="mempty {lg}" lang="{lg}"><p>{EMPTY[lg]}</p><div class="cbtns">{others}</div></div>'
-    return out
 
 ADDEDW = {'en': 'Added: ', 'te': 'చేర్చిన తేదీ: ', 'hi': 'जोड़ने की तारीख: '}
 def added_line(files):
@@ -525,77 +397,178 @@ def added_line(files):
         if ds: out += f'<span lang="{lg}" class="{lg}">{ADDEDW[lg]}{nice_date(max(ds))[lg]}</span>'
     return f'<p class="cmeta madded">{out}</p>' if out else ''
 
-def material_page():
-    """Study material. Each tab (te / en / hi) shows only material in that language; a file with no language shows everywhere."""
-    c = json.load(open('content/site/catalog.json', encoding='utf-8'))
-    ALL = ('te', 'en', 'hi')
-    flangs = lambda f: (f['language'],) if f.get('language') in ALL else ALL
-    dl = L3({'en': 'Download', 'te': 'Download', 'hi': 'Download'})
+# ---------------- Library: one page for class videos and notes (content/site/library.json) ----------------
+LIB_NAME = {'en': 'Library', 'te': 'గ్రంథాలయం', 'hi': 'संग्रह'}
+REC = {'en': 'Recommended', 'te': 'సిఫార్సు చేయబడింది', 'hi': 'अनुशंसित'}
+LANGW = {'te': {'en': 'Telugu', 'te': 'తెలుగు', 'hi': 'तेलुगु'}, 'en': {'en': 'English', 'te': 'ఇంగ్లీష్', 'hi': 'अंग्रेज़ी'},
+         'hi': {'en': 'Hindi', 'te': 'హిందీ', 'hi': 'हिंदी'}, 'sa': {'en': 'Sanskrit', 'te': 'సంస్కృతం', 'hi': 'संस्कृत'}}
+LGROUPS = [('bg', {'en': 'Bhagavad-gītā', 'te': 'భగవద్గీత', 'hi': 'भगवद्गीता'}),
+           ('sb', {'en': 'Śrīmad-Bhāgavatam', 'te': 'శ్రీమద్భాగవతం', 'hi': 'श्रीमद्भागवतम्'}),
+           ('acarya', {'en': 'Works of the Gosvāmīs and ācāryas', 'te': 'గోస్వాముల, ఆచార్యుల గ్రంథాలు', 'hi': 'गोस्वामियों और आचार्यों के ग्रंथ'}),
+           ('other', {'en': 'Other topics', 'te': 'ఇతర అంశాలు', 'hi': 'अन्य विषय'})]
+
+def load_library():
+    return json.load(open('content/site/library.json', encoding='utf-8'))['topics']
+
+def lib_flangs(f):
+    return (f['language'],) if f.get('language') in ('te', 'en', 'hi') else ('te', 'en', 'hi')
+
+def lib_batch_langs(b):
+    ls = {lg for f in b.get('files', []) for lg in lib_flangs(f)}
+    pl = b.get('playlists') or {}
+    ls |= {lg for lg in pl if lg in ('te', 'en', 'hi')}
+    if 'sa' in pl: ls |= {'te', 'en', 'hi'}
+    return [lg for lg in ('te', 'en', 'hi') if lg in ls]
+
+def lib_topic_langs(t):
+    ls = {lg for f in t.get('compiled', []) for lg in lib_flangs(f)}
+    for b in t.get('batches', []): ls |= set(lib_batch_langs(b))
+    return [lg for lg in ('te', 'en', 'hi') if lg in ls]
+
+def lib_when(b):
+    w = b.get('when') or ''
+    m = re.match(r'^(\d{4})-(\d{2})$', w)
+    if not m: return ''
+    y, mo = int(m.group(1)), int(m.group(2))
+    return L3({lg: (f'{MONTHS[lg][mo - 1]} {y}' if mo else str(y)) for lg in ('en', 'te', 'hi')})
+
+def lib_files(files, title_en, fold_over=15):
+    if not files: return ''
     def pg(f): return f' · {f["pages"]} {L3({"en": "pages", "te": "పేజీలు", "hi": "पृष्ठ"})}' if f.get('pages') else ''
     def url(f): return f.get('href') or f'material/{f["file"]}'
-    def card(m):
-        has = lambda k: any((m.get(k) or {}).values())
-        files = m.get('files', [])
-        langs = sorted({lg for f in files for lg in flangs(f)})
-        rel = (f'<a class="btn ghost small" href="{m["playlist"]}" target="_blank" rel="noopener">▶ {L3({"en": "Related classes", "te": "సంబంధిత తరగతులు", "hi": "संबंधित कक्षाएँ"})}</a>'
-               if m.get('playlist') else '')
-        if m.get('page'):
-            rel = f'<a class="btn ghost small" href="{m["page"]}">{L3({"en": "Course page", "te": "కోర్సు పేజీ", "hi": "course पृष्ठ"})}</a>' + rel
-        one_per_lang = len(files) > 1 and len({f.get('language') for f in files}) == len(files)
-        if len(files) == 1 or one_per_lang:
-            # one book, possibly in several languages: each tab shows its own download button
-            body = ''.join(f'<div class="mone {" ".join("fl-" + lg for lg in flangs(f))}"><p class="cmeta">PDF · {LANG_NAMES.get(f.get("language", ""), "")}{pg(f)}</p>'
-                           f'<div class="cbtns">{read_dl(url(f), m["title"].get("en", ""), "📖 " + L3(READW), cls="btn solid", small=True)}{rel}</div></div>'
-                           for f in files)
-        else:
-            items = ''.join(f'<li class="{" ".join("fl-" + lg for lg in flangs(f))}"><div class="mfinfo"><span class="mfn">{L3(f["title"])}</span>'
-                            f'<span class="mfm">PDF · {LANG_NAMES.get(f.get("language", ""), "")}{pg(f)}</span></div>'
-                            f'<div class="mfbtns">{read_dl(url(f), m["title"].get("en", "") + " · " + f["title"].get("en", ""), "📖 " + L3(READW), small=True)}</div></li>'
-                            for f in files)
-            ul = f'<ul class="mfiles">{items}</ul>'
-            nlg = {lg: sum(1 for f in files if lg in flangs(f)) for lg in ('te', 'en', 'hi')}   # files visible in each tab
-            if max(nlg.values()) > 6:   # long session lists stay folded so the page stays short
-                ul = (f'<details class="mfold"><summary>{L3({"en": "All " + str(nlg["en"]) + " files", "te": "అన్ని " + str(nlg["te"]) + " ఫైళ్లు", "hi": "सभी " + str(nlg["hi"]) + " फ़ाइलें"})}</summary>{ul}</details>')
-            body = ul + (f'<div class="cbtns">{rel}</div>' if rel else '')
-        return f"""<article class="mcard {" ".join("has-" + lg for lg in langs)}"{f' id="{m["id"]}"' if m.get("id") else ''}>
-  <div class="mcover" aria-hidden="true"><span class="mct">{esc(m['title'].get('en', ''))}</span><span class="mcorn">◆</span><span class="mcgv">Golok Vani</span></div>
-  <div class="mbody">
-    <h3 class="ctitle">{L3(m['title'])}</h3>{roman_sub(m['title'])}
-    {L3(m['subtitle'], 'p', 'msub') if has('subtitle') else ''}
-    {L3(m['source'], 'p', 'cmeta') if has('source') else ''}
-    {added_line(files)}
-    {body}
+    items = ''.join(f'<li class="{" ".join("fl-" + lg for lg in lib_flangs(f))}"><div class="mfinfo"><span class="mfn">{L3(f["title"])}</span>'
+                    f'<span class="mfm">PDF · {LANG_NAMES.get(f.get("language", ""), "")}{pg(f)}</span></div>'
+                    f'<div class="mfbtns">{read_dl(url(f), title_en + " · " + (f["title"].get("en") or ""), "📖 " + L3(READW), small=True)}</div></li>'
+                    for f in files)
+    ul = f'<ul class="mfiles">{items}</ul>'
+    nlg = {lg: sum(1 for f in files if lg in lib_flangs(f)) for lg in ('te', 'en', 'hi')}
+    if max(nlg.values()) > fold_over:
+        ul = (f'<details class="mfold"><summary>{L3({"en": "All " + str(nlg["en"]) + " files", "te": "అన్ని " + str(nlg["te"]) + " ఫైళ్లు", "hi": "सभी " + str(nlg["hi"]) + " फ़ाइलें"})}</summary>{ul}</details>')
+    return ul
+
+def lib_batch(t, b, first):
+    langs = lib_batch_langs(b)
+    pl = b.get('playlists') or {}
+    title_en = t['title'].get('en', '')
+    watch = ''.join(f'<a class="btn solid small" href="{html.escape(pl[lg])}" target="_blank" rel="noopener">▶ '
+                    f'{L3({"en": "Class videos", "te": "తరగతి వీడియోలు", "hi": "कक्षा वीडियो"})} · {L3(LANGW[lg])}</a>'
+                    for lg in ('te', 'en', 'hi', 'sa') if pl.get(lg))
+    page = (f'<a class="btn ghost small" href="{b["page"]}">{L3({"en": "Course page", "te": "కోర్సు పేజీ", "hi": "course पृष्ठ"})}</a>' if b.get('page') else '')
+    files = b.get('files', [])
+    # a tab that shows this batch only for its video: say which languages the notes are in
+    nl = {lg for f in files for lg in lib_flangs(f)}
+    xn = ''
+    if files:
+        for lg in langs:
+            if lg not in nl:
+                others = ''.join(f'<a href="#" data-set-lang="{o}">{ {"te": "తెలుగు", "en": "English", "hi": "हिन्दी"}[o]}</a>' for o in ('te', 'en', 'hi') if o in nl)
+                msg = {'en': 'Notes of this batch are in:', 'te': 'ఈ batch నోట్స్ ఈ భాషల్లో ఉన్నాయి:', 'hi': 'इस batch के नोट्स इन भाषाओं में हैं:'}[lg]
+                xn += f'<p class="xnotes {lg}" lang="{lg}">{msg} {others}</p>'
+    tags = ''
+    if b.get('recommended'): tags += f'<span class="rec">★ {L3(REC)}</span>'
+    if b.get('status') == 'ongoing': tags += f'<span class="ongoing-tag">{L3(YT_STATUS["ongoing"])}</span>'
+    if 'sa' in pl: tags += f'<span class="sa-tag">{L3(SA_TAG)}</span>'
+    when = lib_when(b)
+    nfiles = {lg: sum(1 for f in files if lg in lib_flangs(f)) for lg in ('te', 'en', 'hi')}
+    count = ''.join(f'<span class="{lg}" lang="{lg}">{nfiles[lg]} {"PDF" if nfiles[lg] == 1 else "PDFs"}</span>' for lg in ('te', 'en', 'hi') if nfiles[lg])
+    vids = ''.join(f'<span class="lvchip">▶</span>' for _ in [1] if pl)
+    meta = ' · '.join(x for x in (when, f'<span class="lcount">{count}</span>' if count else '') if x)
+    # inside a topic, a batch label that only repeats the topic's name says the class language instead
+    lab = {}
+    for lg in ('en', 'te', 'hi'):
+        v = b['label'].get(lg) or b['label']['en']; tt = t['title'].get(lg) or t['title']['en']
+        for pre in {tt, t['title']['en']}:
+            if v == pre: v = ''
+            elif v.startswith(pre + ' · '): v = v[len(pre) + 3:]
+        if not v or re.fullmatch(r'([A-Za-z]{3} )?\d{4}', v):
+            pls = [x for x in ('te', 'en', 'hi', 'sa') if pl.get(x)]
+            if v: v = ''
+            v = ({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'}[lg] + (' · ' + ', '.join(LANGW[x][lg] for x in pls) if pls else ''))
+        lab[lg] = v
+    return f"""<details class="lbatch {" ".join("has-" + lg for lg in langs)}" id="{b['id']}"{' data-rec' if b.get('recommended') else ''}>
+  <summary><span class="lbl">{L3(lab)}</span><span class="lmeta">{tags}{vids}{f'<span class="lwhen">{meta}</span>' if meta else ''}</span></summary>
+  <div class="lbody">
+    {L3(b['note'], 'p', 'lnote') if b.get('note') else ''}
+    {f'<div class="cbtns">{watch}{page}</div>' if (watch or page) else ''}
+    {xn}
+    {lib_files(files, title_en)}
   </div>
+</details>"""
+
+def lib_topic(t):
+    langs = lib_topic_langs(t)
+    has = lambda k: any((t.get(k) or {}).values())
+    allfiles = list(t.get('compiled', [])) + [f for b in t.get('batches', []) for f in b.get('files', [])]
+    comp = ''
+    if t.get('compiled'):
+        comp = (f'<div class="lcomp"><p class="lh">📘 {L3({"en": "Compiled material", "te": "సంకలన గ్రంథాలు", "hi": "संकलित सामग्री"})}</p>'
+                f'{lib_files(t["compiled"], t["title"].get("en", ""), fold_over=10)}</div>')
+    batches = ''.join(lib_batch(t, b, i == 0) for i, b in enumerate(t.get('batches', [])))
+    nb = len(t.get('batches', []))
+    return f"""<article class="ltopic {" ".join("has-" + lg for lg in langs)}" id="t-{t['id']}">
+  <h3 class="ctitle">{L3(t['title'])}{f' <span class="rec">★ {L3(REC)}</span>' if t.get('recommended') else ''}</h3>{roman_sub(t['title'])}
+  {L3(t['subtitle'], 'p', 'msub') if has('subtitle') else ''}
+  {L3(t['note'], 'p', 'cmeta') if has('note') else ''}
+  {added_line(allfiles)}
+  {comp}
+  {f'<div class="lbatches">{batches}</div>' if nb else ''}
 </article>"""
-    mats = c.get('material', [])
-    present = {lg for m in mats for f in m.get('files', []) for lg in flangs(f)}
-    EMPTY = {'te': 'తెలుగులో Study material త్వరలో వస్తుంది. ప్రస్తుతం ఇది ఈ భాషల్లో అందుబాటులో ఉంది:',
-             'hi': 'हिन्दी में study material जल्द ही आएगा। तब तक यह इन भाषाओं में उपलब्ध है:',
-             'en': 'Study material in English is coming soon. Meanwhile it is available in:'}
+
+def library_page():
+    topics = load_library()
+    k = json.load(open('content/site/links.json', encoding='utf-8'))
+    ALL = ('te', 'en', 'hi')
+    # Recommended strip
+    recs = []
+    for t in topics:
+        if t.get('recommended'): recs.append((t, None))
+        for b in t.get('batches', []):
+            if b.get('recommended'): recs.append((t, b))
+    rec_html = ''
+    if recs:
+        items = ''.join(f'<a class="recitem {" ".join("has-" + lg for lg in (lib_batch_langs(b) if b else lib_topic_langs(t)))}" href="#{b["id"] if b else "t-" + t["id"]}">'
+                        f'<span class="rt">{L3(t["title"])}</span>' + (f'<span class="rb">{L3(b["label"])}</span>' if b else '') + '</a>'
+                        for t, b in recs)
+        rl = sorted({lg for t, b in recs for lg in (lib_batch_langs(b) if b else lib_topic_langs(t))})
+        rec_html = f'<section class="recstrip {" ".join("has-" + lg for lg in rl)}"><h2 class="sect">★ {L3(REC)}</h2><div class="recitems">{items}</div></section>'
+    present = {lg for t in topics for lg in lib_topic_langs(t)}
     NAMES = {'te': 'తెలుగు', 'en': 'English', 'hi': 'हिन्दी'}
+    EMPTY = {'te': 'తెలుగులో ఇంకా ఏమీ లేవు. ప్రస్తుతం ఇవి ఈ భాషల్లో ఉన్నాయి:', 'hi': 'हिन्दी में अभी कुछ नहीं है। तब तक ये इन भाषाओं में उपलब्ध हैं:',
+             'en': 'Nothing in English yet. Meanwhile these are available in:'}
     empty = ''.join(f'<div class="mempty {lg}" lang="{lg}"><p>{EMPTY[lg]}</p><div class="cbtns">'
                     + ''.join(f'<a class="btn solid small" href="#" data-set-lang="{o}">{NAMES[o]}</a>' for o in ALL if o in present and o != lg)
                     + '</div></div>' for lg in ALL if lg not in present)
-    GROUPS = [('bg', {'en': 'Bhagavad-gītā', 'te': 'భగవద్గీత', 'hi': 'भगवद्गीता'}),
-              ('sb', {'en': 'Śrīmad-Bhāgavatam', 'te': 'శ్రీమద్భాగవతం', 'hi': 'श्रीमद्भागवतम्'}),
-              ('acarya', {'en': 'Works of the Gosvāmīs and ācāryas', 'te': 'గోస్వాముల, ఆచార్యుల గ్రంథాలు', 'hi': 'गोस्वामियों और आचार्यों के ग्रंथ'})]
     groups = jump = ''
-    for key, label in GROUPS:
-        g = [m for m in mats if m.get('group', 'acarya') == key]
+    for key, label in LGROUPS:
+        g = [t for t in topics if t.get('group', 'other') == key]
         if not g: continue
-        gl = sorted({lg for m in g for f in m.get('files', []) for lg in flangs(f)})
+        gl = sorted({lg for t in g for lg in lib_topic_langs(t)})
         jump += f'<a class="{" ".join("has-" + lg for lg in gl)}" href="#g-{key}">{L3(label)}</a>'
         groups += (f'<section class="mgroup {" ".join("has-" + lg for lg in gl)}" id="g-{key}"><h2 class="sect">{L3(label)}</h2>'
-                   f'<div class="mgrid">{"".join(card(m) for m in g)}</div></section>')
-    body = f"""<p class="eyebrow big">{L3({'en': 'STUDY MATERIAL', 'te': 'Study material', 'hi': 'Study material'})}</p>
-<h1 class="page-title">{L3({'en': 'Study material', 'te': 'Study material', 'hi': 'Study material'})}</h1>
-<p class="subtitle">{L3({'en': 'Books and notes from the classes of HG Venu Gopal Prabhuji, free to read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల పుస్తకాలు, నోట్స్ – ఉచితంగా చదవండి, Download చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं की पुस्तकें और नोट्स – मुफ़्त पढ़ें और Download करें'})}</p>
+                   f'<div class="ltopics">{"".join(lib_topic(t) for t in g)}</div></section>')
+    yt = (f'<div class="cbtns"><a class="btn ghost small" href="{k["youtube"]}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> '
+          f'{L3({"en": "Golok Vani YouTube channel", "te": "గోలోక్ వాణి YouTube channel", "hi": "गोलोक वाणी YouTube channel"})}</a>'
+          + (f'<a class="btn ghost small" href="{k["youtube_second"]["url"]}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> {esc(k["youtube_second"]["name"])}</a>' if k.get('youtube_second') else '')
+          + '</div>')
+    body = f"""<p class="eyebrow big">{L3({'en': 'LIBRARY', 'te': 'గ్రంథాలయం', 'hi': 'संग्रह'})}</p>
+<h1 class="page-title">{L3(LIB_NAME)}</h1>
+<p class="subtitle">{L3({'en': 'Class videos and notes from the classes of HG Venu Gopal Prabhuji, by topic – free to watch, read and download', 'te': 'HG Venu Gopal Prabhuji తరగతుల వీడియోలు, నోట్స్ – అంశాల వారీగా, ఉచితంగా చూడండి, చదవండి, Download చేసుకోండి', 'hi': 'HG Venu Gopal Prabhuji की कक्षाओं के वीडियो और नोट्स – विषय के अनुसार, मुफ़्त देखें, पढ़ें और Download करें'})}</p>
+<p class="lhow">{L3({'en': 'Each topic lists its batches – each time a course was taught, with its class videos and notes. Tap a batch to open it.', 'te': 'ప్రతి అంశంలో దాని batches ఉంటాయి – కోర్సు ఒక్కోసారి చెప్పినప్పటి తరగతి వీడియోలు, నోట్స్. తెరవడానికి batch నొక్కండి.', 'hi': 'हर विषय में उसके batches हैं – हर बार जब course पढ़ाया गया, उसके कक्षा वीडियो और नोट्स। खोलने के लिए batch दबाएँ।'})}</p>
+{yt}
 <p class="postsline"><a href="posts.html">{L3({'en': 'Teachings shared as images on our WhatsApp channels are all kept in Posts →', 'te': 'మా WhatsApp channels లో images గా పంచుకున్న బోధనలు అన్నీ పోస్ట్‌లు లో ఉన్నాయి →', 'hi': 'हमारे WhatsApp channels पर images के रूप में साझा की गई शिक्षाएँ पोस्ट में रखी हैं →'})}</a></p>
 {L3(TEACH, 'p', 'teach')}
 {empty}
 <nav class="mjump" aria-label="Sections">{jump}</nav>
 {groups}"""
-    return shell('Study material', 'Books and notes from the classes of HG Venu Gopal Prabhuji', body, root='.', wide=True, has_hi=True)
+    return shell('Library', 'Class videos and notes from the classes of HG Venu Gopal Prabhuji, by topic', body, root='.', wide=True, has_hi=True)
+
+def moved_page(title):
+    """Old addresses (videos.html, material.html) now open the Library, keeping ?lang= and #links."""
+    return f"""<!doctype html><html><head><meta charset="utf-8"><title>{title} · Golok Vani</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{SITE}library">
+<meta http-equiv="refresh" content="0; url=library.html">
+<script>location.replace('library.html' + location.search + location.hash);</script></head>
+<body><p><a href="library.html">Library</a></p></body></html>"""
 
 MONTHS = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
           'te': ['జనవరి', 'ఫిబ్రవరి', 'మార్చి', 'ఏప్రిల్', 'మే', 'జూన్', 'జూలై', 'ఆగస్టు', 'సెప్టెంబర్', 'అక్టోబర్', 'నవంబర్', 'డిసెంబర్'],
@@ -873,32 +846,19 @@ def articles_pages(out_root):
         shell('Articles', ART_SUB['en'], body, root='.', has_hi=True))
 
 def site_search_index(out_root):
-    """assets/search-site.json: Videos courses and Study material books, searchable in all three languages."""
-    c = json.load(open('content/site/catalog.json', encoding='utf-8'))
+    """assets/search-site.json: Library topics and batches, and articles, searchable in all three languages."""
     items = []
-    for x in (load_videos() or []):
-        items.append({'k': 'video', 'u': 'videos.html', 't': x['title'], 'l': sorted(x['playlists']),
-                      'm': x.get('month', '')})
-    for m in c.get('material', []):
-        langs = sorted({f.get('language') for f in m.get('files', []) if f.get('language')})
-        items.append({'k': 'material', 'u': 'material.html', 't': m['title'], 'l': langs,
-                      's': (m.get('subtitle') or {}).get('en', '')})
+    for t in load_library():          # one entry per topic, one per batch (so a place or month can be searched)
+        items.append({'k': 'material', 'u': f'library.html#t-{t["id"]}', 't': t['title'], 'l': lib_topic_langs(t),
+                      's': (t.get('subtitle') or {}).get('en', '')})
+        for b in t.get('batches', []):
+            items.append({'k': 'video' if (b.get('playlists') and not b.get('files')) else 'material', 'u': f'library.html#{b["id"]}',
+                          't': {lg: f'{t["title"].get(lg) or t["title"]["en"]} · {b["label"].get(lg) or b["label"]["en"]}' for lg in ('en', 'te', 'hi')},
+                          'l': lib_batch_langs(b), 'm': b.get('when', '')})
     for a in load_articles():
         items.append({'k': 'article', 'u': f'articles/{a["slug"]}.html', 't': {lg: d['title'] for lg, d in a['langs'].items()},
                       'l': sorted(a['langs']), 's': article_summary(a['langs'].get('en') or next(iter(a['langs'].values())), a, 'en')[:160]})
     json.dump(items, open(os.path.join(out_root, 'assets', 'search-site.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-
-def videos_page():
-    c = json.load(open('content/site/catalog.json', encoding='utf-8'))
-    k = json.load(open('content/site/links.json', encoding='utf-8'))
-    body = f"""<p class="eyebrow big">{L3({'en': 'VIDEOS', 'te': 'వీడియోలు', 'hi': 'वीडियो'})}</p>
-<h1 class="page-title">{L3({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'})}</h1>
-<p class="subtitle">{L3({'en': 'Courses by HG Venu Gopal Prabhuji on YouTube', 'te': 'HG Venu Gopal Prabhuji కోర్సులు – YouTubeలో', 'hi': 'HG Venu Gopal Prabhuji के courses – YouTube पर'})}</p>
-<div class="cbtns"><a class="btn solid" href="{k['youtube']}" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube-white.png" alt="" width="26" height="18"> {L3({'en': 'Golok Vani YouTube channel', 'te': 'గోలోక్ వాణి YouTube channel', 'hi': 'गोलोक वाणी YouTube channel'})}</a>{(chr(60) + 'a class="btn ghost" href="' + k["youtube_second"]["url"] + '" target="_blank" rel="noopener"><img class="ico" src="assets/icons/youtube.png" alt="" width="26" height="18"> ' + esc(k["youtube_second"]["name"]) + '</a>') if k.get("youtube_second") else ""}</div>{L3(YT2_DESC, "p", "ytsecond") if k.get("youtube_second") else ""}
-<p class="vnote">{L3({'en': 'Some videos have notes linked with them. The notes are arranged by topic, so they may come from a different batch of the same course.', 'te': 'కొన్ని వీడియోలకు నోట్స్ కూడా జతచేయబడ్డాయి. ఈ నోట్స్ అంశాల వారీగా ఇవ్వబడ్డాయి, కాబట్టి అవి అదే కోర్సు యొక్క వేరే బ్యాచ్‌వి కావచ్చు.', 'hi': 'कुछ वीडियो के साथ नोट्स भी दिए गए हैं। ये नोट्स विषय के अनुसार हैं, इसलिए ये उसी course के किसी दूसरे बैच के हो सकते हैं।'})}</p>
-{youtube_list(load_videos() or c.get('youtube_courses', []))}
-<div style="height:40px"></div>"""
-    return shell('Class videos', 'Courses by HG Venu Gopal Prabhuji on YouTube', body, root='.', wide=True, has_hi=True)
 
 def courses_page():
     c = json.load(open('content/site/catalog.json', encoding='utf-8'))
@@ -910,10 +870,10 @@ def courses_page():
 <div class="clist">{cards}</div>
 <h2 class="sect">{L3({'en': 'Earlier courses', 'te': 'మునుపటి కోర్సులు', 'hi': 'पिछले courses'})}</h2>
 <div class="earlier">
-  {L3({'en': 'Class videos and study material from earlier courses are available here:',
-       'te': 'మునుపటి కోర్సుల తరగతి వీడియోలు, Study material ఇక్కడ అందుబాటులో ఉన్నాయి:',
-       'hi': 'पिछले courses की कक्षा वीडियो और study material यहाँ उपलब्ध है:'}, 'p', 'earlier-text')}
-  <div class="cbtns"><a class="btn solid" href="videos.html">▶ {L3({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'})}</a><a class="btn ghost" href="material.html">📚 {L3({'en': 'Study material', 'te': 'Study material', 'hi': 'Study material'})}</a></div>
+  {L3({'en': 'Class videos and notes from earlier courses are in the Library:',
+       'te': 'మునుపటి కోర్సుల తరగతి వీడియోలు, నోట్స్ గ్రంథాలయంలో ఉన్నాయి:',
+       'hi': 'पिछले courses के कक्षा वीडियो और नोट्स संग्रह में हैं:'}, 'p', 'earlier-text')}
+  <div class="cbtns"><a class="btn solid" href="library.html">📚 {L3(LIB_NAME)}</a></div>
 </div>"""
     return shell('Courses', 'Courses by HG Venu Gopal Prabhuji, with class notes and translated texts', body, root='.', has_hi=True)
 
@@ -1030,10 +990,10 @@ def help_page():
           'te': 'ప్రతి పేజీ పైభాగంలో తెలుగు, English లేదా हिन्दी నొక్కండి. మీ ఎంపికను ఈ ఫోన్ గుర్తుంచుకుంటుంది.',
           'hi': 'हर पेज के ऊपर తెలుగు, English या हिन्दी दबाएँ। आपकी पसंद इस फ़ोन पर याद रहती है।'}, LB),
         ({'en': 'Find classes', 'te': 'తరగతులు చూడండి', 'hi': 'कक्षाएँ देखें'},
-         {'en': 'Courses lists the courses with notes. Videos lists all class videos, grouped by scripture. Tap Watch to open the playlist on YouTube.',
-          'te': 'కోర్సులు పేజీలో నోట్స్‌తో ఉన్న కోర్సులు ఉంటాయి. వీడియోలు పేజీలో అన్ని తరగతి వీడియోలు గ్రంథాల వారీగా ఉంటాయి. YouTubeలో చూడటానికి చూడండి నొక్కండి.',
-          'hi': 'Courses पेज पर नोट्स सहित courses हैं। वीडियो पेज पर सभी कक्षा वीडियो ग्रंथ के अनुसार हैं। YouTube पर देखने के लिए देखें दबाएँ।'},
-         B('▶ ' + L3({'en': 'Watch', 'te': 'చూడండి', 'hi': 'देखें'}), 'solid')),
+         {'en': 'Courses lists the current courses. The Library has all class videos and notes, by topic: each topic lists its batches (each time the course was taught). Tap a batch to open it, then tap Class videos to open the playlist on YouTube.',
+          'te': 'కోర్సులు పేజీలో ప్రస్తుత కోర్సులు ఉంటాయి. గ్రంథాలయంలో అన్ని తరగతి వీడియోలు, నోట్స్ అంశాల వారీగా ఉంటాయి: ప్రతి అంశంలో దాని batches (కోర్సు ఒక్కోసారి చెప్పినది) ఉంటాయి. batch నొక్కి తెరవండి, YouTubeలో playlist కోసం తరగతి వీడియోలు నొక్కండి.',
+          'hi': 'Courses पेज पर मौजूदा courses हैं। संग्रह में सभी कक्षा वीडियो और नोट्स विषय के अनुसार हैं: हर विषय में उसके batches (हर बार जब course पढ़ाया गया) हैं। batch दबाकर खोलें, फिर YouTube पर playlist के लिए कक्षा वीडियो दबाएँ।'},
+         B('▶ ' + L3({'en': 'Class videos', 'te': 'తరగతి వీడియోలు', 'hi': 'कक्षा वीडियो'}) + ' · ' + L3(LANGW['hi']), 'solid')),
         ({'en': 'Read or download notes', 'te': 'నోట్స్ చదవండి లేదా Download చేసుకోండి', 'hi': 'नोट्स पढ़ें या Download करें'},
          {'en': 'Read opens the PDF inside the site, on any phone. Download saves it to your phone so you can read it offline.',
           'te': 'చదవండి నొక్కితే PDF ఈ సైట్‌లోనే తెరుచుకుంటుంది. Download నొక్కితే అది మీ ఫోన్‌లో సేవ్ అవుతుంది – ఇంటర్నెట్ లేకుండానూ చదవవచ్చు.',
@@ -1247,9 +1207,10 @@ def site_pages(out_root='public', slugs=('brs',)):
     open(os.path.join(out_root, 'courses.html'), 'w', encoding='utf-8').write(courses_page())
     open(os.path.join(out_root, 'connect.html'), 'w', encoding='utf-8').write(connect_page())
     open(os.path.join(out_root, 'help.html'), 'w', encoding='utf-8').write(help_page())
-    open(os.path.join(out_root, 'videos.html'), 'w', encoding='utf-8').write(videos_page())
+    open(os.path.join(out_root, 'library.html'), 'w', encoding='utf-8').write(library_page())
+    open(os.path.join(out_root, 'videos.html'), 'w', encoding='utf-8').write(moved_page('Class videos'))
+    open(os.path.join(out_root, 'material.html'), 'w', encoding='utf-8').write(moved_page('Study material'))
     site_search_index(out_root)
-    open(os.path.join(out_root, 'material.html'), 'w', encoding='utf-8').write(material_page())
     posts_pages(out_root)
     articles_pages(out_root)
     bg_pages(out_root)
@@ -1407,7 +1368,7 @@ def sitemap(out_root):
     urls = []
     for dp, _, fs in os.walk(out_root):
         for f in sorted(fs):
-            if f.endswith('.html') and f not in ('404.html', 'view.html', 'search.html'):
+            if f.endswith('.html') and f not in ('404.html', 'view.html', 'search.html', 'videos.html', 'material.html'):
                 rel = os.path.relpath(os.path.join(dp, f), out_root).replace(os.sep, '/')
                 urls.append(SITE + ('' if rel == 'index.html' else rel))
     urls.sort(key=lambda u: (u.count('/'), u))

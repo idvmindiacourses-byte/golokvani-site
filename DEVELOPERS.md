@@ -38,7 +38,7 @@ content/
     catalog.json           courses: cards (status public | upcoming | hidden);  youtube_courses: playlist list (completed | ongoing)
     about.json             Prabhuji's bio (te/en/hi)
     links.json             YouTube, WhatsApp channels, feedback form URL
-    videos.csv             Videos page: one row per playlist (status, course, titles te/hi, month, language, link, notes, material)
+    library.json           Library page: topics → compiled material + batches (playlists and notes); replaces videos.csv and catalog.json 'material'
     material/              PDFs for the Study material page (listed in catalog.json → material)
   posts/                   Posts page: <date>-<te|en|hi>.jpg images, series folders (<name>/<lang>-NN.jpg + PDFs), posts.json
     manifest.webmanifest   "Add to home screen" (PWA manifest; no service worker on purpose)
@@ -75,8 +75,9 @@ npx wrangler dev                     # optional: serve public/ locally at http:/
 | `/` | `home_page` | catalog.json (first public course), links.json |
 | `/courses.html` | `courses_page` / `course_card` | catalog.json |
 | `/about.html`, `/connect.html`, `/search.html`, `/404.html` | `about_page`, `connect_page`, `search_page`, `not_found_page` | content/site/* |
-| `/videos.html` | `videos_page`, `load_videos`, `youtube_list` | videos.csv |
-| `/material.html`, `/material/*.pdf` | `material_page` | catalog.json → material, content/site/material/ |
+| `/library.html` | `library_page`, `lib_topic`, `lib_batch` | library.json |
+| `/videos.html`, `/material.html` | `moved_page` (redirect to the Library, keeps ?lang and #links) | – |
+| `/material/*.pdf` | copied as they are | content/site/material/ |
 | `/posts.html`, `/posts/<series>.html` | `posts_pages` | content/posts/ |
 | `/assets/search-site.json` | `site_search_index` | videos + material titles |
 | `/<slug>/` | `book_index` | book.json, welcome.json, days.csv, laharīs from verses.json |

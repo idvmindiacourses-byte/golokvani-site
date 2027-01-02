@@ -810,3 +810,50 @@ h1.page-title + .artby { font-size: 15.5px; margin-top: 8px; }
 .artsource .srcsub { font-weight: 600; margin: 14px 0 2px; }
 .artsource ul { margin: 2px 0 6px 18px; padding: 0; }
 .artsource li { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 2px 0; }
+
+/* ---- Library: topics → compiled material + batches ---- */
+.wide > .recstrip, .wide > .lhow { max-width: 1040px; margin-left: auto; margin-right: auto; }
+.lhow { font-size: 14.5px; color: var(--muted); margin: 4px 0 10px; }
+.ltopics { margin: 8px 0 34px; }
+.ltopic { padding: 18px 4px 14px; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
+.mgroup .ltopic:last-child { border-bottom: 0; }
+.ltopic .ctitle { font-size: 19px; margin: 0 0 2px; }
+.ltopic .msub { font-size: 14px; margin: 0; }
+.ltopic .cmeta { font-size: 13px; margin: 2px 0 0; }
+.ltopic:target { background: rgba(224,164,88,.10); border-radius: 10px; }
+[data-lang="te"] .ltopic:not(.has-te), [data-lang="en"] .ltopic:not(.has-en), [data-lang="hi"] .ltopic:not(.has-hi),
+[data-lang="te"] .lbatch:not(.has-te), [data-lang="en"] .lbatch:not(.has-en), [data-lang="hi"] .lbatch:not(.has-hi),
+[data-lang="te"] .recitem:not(.has-te), [data-lang="en"] .recitem:not(.has-en), [data-lang="hi"] .recitem:not(.has-hi),
+[data-lang="te"] .recstrip:not(.has-te), [data-lang="en"] .recstrip:not(.has-en), [data-lang="hi"] .recstrip:not(.has-hi) { display: none; }
+.lcomp { margin: 12px 0 4px; padding: 10px 14px 4px; border-radius: 12px; background: var(--band); }
+.lcomp .lh { margin: 0; font-weight: 600; font-size: 14.5px; }
+.lcomp .mfiles li:first-child { border-top: 0; }
+.lbatches { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+details.lbatch { margin: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); scroll-margin-top: 80px; }
+details.lbatch > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 11px 14px 11px 34px; position: relative; min-height: 44px; box-sizing: border-box; }
+details.lbatch > summary::-webkit-details-marker { display: none; }
+details.lbatch > summary::before { content: "▸"; position: absolute; left: 14px; top: 11px; color: var(--accent); }
+details.lbatch[open] > summary::before { content: "▾"; }
+details.lbatch[open] > summary { border-bottom: 1px dashed var(--line); }
+details.lbatch[data-rec] { border-color: #c9962f; box-shadow: 0 0 0 1px rgba(201,150,47,.35); }
+.lbatch .lbl { flex: 1 1 320px; font-weight: 500; font-size: 15px; line-height: 1.45; }
+.lbatch .lmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); }
+.lbatch .lvchip { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #c4302b; color: #fff; font-size: 10px; }
+.lbatch .lcount span { display: none; } [data-lang="te"] .lbatch .lcount .te, [data-lang="en"] .lbatch .lcount .en, [data-lang="hi"] .lbatch .lcount .hi { display: inline; }
+.lbatch .lbody { padding: 4px 14px 12px; }
+.lbatch .lbody .cbtns { margin-top: 10px; }
+.lbatch .lnote { margin: 8px 0 0; font-size: 14px; color: var(--maroon); font-style: italic; }
+.xnotes { display: none; margin: 10px 0 0; font-size: 13.5px; color: var(--muted); }
+[data-lang="te"] .xnotes.te, [data-lang="en"] .xnotes.en, [data-lang="hi"] .xnotes.hi { display: block; }
+.xnotes a { margin-left: 8px; color: var(--accent); }
+.rec { display: inline-flex; align-items: center; gap: 3px; padding: 2px 9px; border-radius: 999px; background: #f6e7c4; color: #7a4d06; font-size: 12px; font-weight: 600; white-space: nowrap; vertical-align: middle; }
+[data-theme="dark"] .rec { background: #4a3a14; color: #f3d79a; }
+.ltopic .ctitle .rec { margin-left: 6px; font-size: 12px; }
+.recstrip { margin: 10px 0 6px; }
+.recstrip .sect { margin-bottom: 8px; }
+.recitems { display: flex; flex-wrap: wrap; gap: 10px; }
+.recitem { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border: 1px solid #c9962f; border-radius: 12px; background: var(--card); text-decoration: none; color: inherit; max-width: 360px; }
+.recitem .rt { font-weight: 600; }
+.recitem .rb { font-size: 13px; color: var(--muted); }
+.recitem:hover { background: rgba(224,164,88,.12); }
+@media (max-width: 600px) { .lbatch .lbl { flex-basis: 100%; } details.lbatch > summary { padding-right: 10px; } .recitem { max-width: none; width: 100%; } }

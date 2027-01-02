@@ -149,3 +149,18 @@
     if (ul.querySelector('li:not([hidden])')) ul.hidden = false;
   });
 })();
+
+// Library: batches stay closed; a #link (from search, news or an old Study material link) opens and shows its batch
+(function () {
+  if (!document.querySelector('.ltopic')) return;
+  function fromHash() {
+    var id = decodeURIComponent((location.hash || '').slice(1));
+    if (!id) return;
+    var el = document.getElementById(id) || document.getElementById('t-' + id);   // old Study material links (#card-id)
+    if (!el) return;
+    if (el.tagName === 'DETAILS') el.open = true;
+    setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 60);
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
